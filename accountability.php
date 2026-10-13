@@ -120,7 +120,7 @@ $councils = [
      'url' => 'https://www.southlanarkshirecommunityplanning.org/info/44/challenging_poverty/108/digital_inclusion_group',
      'checked' => 'October 2026'],
     ['name' => 'Stirling',             'status' => 'plan',
-     'note' => 'The council\'s agreed priorities include "embedding digital and physical connectivity". Its Advice Services run a Digital Inclusion Project offering free, tailored help to get online, with a Digital Inclusion Officer holding one-to-one sessions in libraries. We found no published digital inclusion strategy.',
+     'note' => 'The council\'s priorities for 2022–2027 include "embedding digital and physical connectivity and accelerating infrastructure development". A Digital & ICT Strategy 2026–2029 went to committee for approval in November 2025. It lists "Digital Inclusion and Skills: supporting staff and citizens with the tools and training needed to thrive in a digital-first world" as a principle, but the initiatives it sets out are for the council\'s own networks, cybersecurity, staff and schools. None is about residents\' connectivity, devices or affordability, and the covering report says "no external consultation was required". Delivery is to be monitored by the Head of Customer Service and Performance. In practice the council does more than the strategy says: its libraries offer volunteer-led "I.T. & ME" sessions and lend tablets with mobile Wi-Fi, its Advice Services run a Digital Inclusion Project, and it has a rural broadband programme. We found no published digital inclusion strategy.',
      'url' => 'https://www.stirling.gov.uk/community-life-and-leisure/advice-services-and-welfare-reform/',
      'checked' => 'October 2026'],
     ['name' => 'West Dunbartonshire',  'status' => 'plan',
