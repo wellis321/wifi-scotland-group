@@ -421,7 +421,7 @@ INSERT INTO schemes (slug, name, summary, who_for, what_you_get, how_to_apply, u
   'Check your address on the Scottish Government''s broadband address checker, linked from the official page. If you''re eligible, the official guidance explains how to engage a registered supplier, and what to do if a supplier contacts you first.',
   'https://digitalconnectivity.campaign.gov.scot/sbvs',
   'Scottish Government: Scottish Broadband Voucher Scheme',
-  '2026-10', 'active', 'scotland', 'Closes to new applications on 20 November 2026. Requests submitted before that date will still be processed, so apply now if you are eligible. Open for individual properties. Group applications for several properties with a gigabit-capable connection have been paused since 19 August 2024 while Project Gigabit contracts roll out.', 25
+  '2026-10', 'active', 'scotland', 'Closes to new applications on 20 November 2026. Requests submitted before that date will still be processed, so apply now if you are eligible. Open for individual properties. Group applications for several properties with a gigabit-capable connection have been paused since 19 August 2024 while Project Gigabit contracts roll out. Our thanks to Cllr Andrew Hassan of Aberdeenshire Council, who pointed us to this scheme.', 25
 )
 ON DUPLICATE KEY UPDATE name = VALUES(name);
 

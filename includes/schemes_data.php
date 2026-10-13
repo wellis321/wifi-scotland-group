@@ -133,7 +133,7 @@ function load_schemes(): array
             'updated'      => '2026-10',
             'status'       => 'active',
             'scope'        => 'scotland',
-            'note'         => 'Closes to new applications on 20 November 2026. Requests submitted before that date will still be processed, so apply now if you are eligible. Open for individual properties. Group applications for several properties with a gigabit-capable connection have been paused since 19 August 2024 while Project Gigabit contracts roll out.',
+            'note'         => 'Closes to new applications on 20 November 2026. Requests submitted before that date will still be processed, so apply now if you are eligible. Open for individual properties. Group applications for several properties with a gigabit-capable connection have been paused since 19 August 2024 while Project Gigabit contracts roll out. Our thanks to Cllr Andrew Hassan of Aberdeenshire Council, who pointed us to this scheme.',
         ],
     ];
 }
