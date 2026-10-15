@@ -347,12 +347,12 @@ function load_figures(): array
     'Community broadband networks' => [
         [
             'claim'   => 'Highland Community Broadband (HCB), the volunteer-run CIC that connected Ullapool and Wester Ross from 2017, closed in April 2026 due to rising costs — but sold its network to Scotnet, who have continued operating and upgrading it (now branded Wester Ross Broadband)',
-            'used_on' => [['label' => 'Global spotlight', 'href' => '/global-spotlight'], ['label' => 'Who is acting?', 'href' => '/accountability'], ['label' => 'Resources', 'href' => '/resources']],
+            'used_on' => [['label' => 'Global spotlight', 'href' => '/global-spotlight'], ['label' => 'Who is acting?', 'href' => '/accountability'], ['label' => 'Resources', 'href' => '/resources'], ['label' => 'News: HCB has closed', 'href' => '/news-item?slug=highland-community-broadband-has-closed-and-that-matters'], ['label' => 'News: Ullapool operator closes', 'href' => '/news-item?slug=highland-community-broadband-closure']],
             'source'  => 'Scotnet — Wester Ross rural broadband',
             'url'     => 'https://www.scotnet.co.uk/rural-broadband/wester-ross',
             'date'    => 'May 2026',
-            'note'    => 'Corrected: an earlier version of this site described HCB\'s closure as a straightforward service loss for residents ("a significant loss", "closure shows what happens without structural policy support"). HCB\'s own Company Secretary got in touch (14 Sep 2026) to clarify the network was sold onward rather than shut down — confirmed via Scotnet\'s own site, which states it bought the HCB network in May 2026 and has been "upgrading and expanding the services and coverage." The volunteer-run model still proved financially unviable (that part was accurate), but residents were not left without service.',
-            'corrected_on' => '2026-09-14',
+            'note'    => 'Corrected: an earlier version of this site described HCB\'s closure as a straightforward service loss for residents ("a significant loss", "closure shows what happens without structural policy support"). HCB\'s own Company Secretary got in touch (14 Sep 2026) to clarify the network was sold onward rather than shut down — confirmed via Scotnet\'s own site, which states it bought the HCB network in May 2026 and has been "upgrading and expanding the services and coverage." The volunteer-run model still proved financially unviable (that part was accurate), but residents were not left without service. The site pages were corrected on 14 Sep 2026; two earlier news articles on the closure ("Highland Community Broadband has closed — and that matters" and "Ullapool\'s community broadband network closes…") still described the network as shut down and were corrected on 15 Oct 2026, each with a correction note.',
+            'corrected_on' => '2026-10-15',
         ],
     ],
     'Historical & background statistics' => [

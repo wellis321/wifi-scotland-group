@@ -120,6 +120,12 @@ $navGroupIsActive = static function (array $group) use ($currentNav): bool {
 
     return false;
 };
+
+// Site-wide notice for the Scottish Broadband Voucher Scheme closure; hides itself from 21 November.
+$_londonTz        = new DateTimeZone('Europe/London');
+$_voucherDaysLeft = (int) (new DateTimeImmutable('today', $_londonTz))
+    ->diff(new DateTimeImmutable('2026-11-20', $_londonTz))
+    ->format('%r%a');
 ?>
 <!DOCTYPE html>
 <html lang="en-GB">
@@ -200,6 +206,17 @@ $navGroupIsActive = static function (array $group) use ($currentNav): bool {
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
+<?php if ($_voucherDaysLeft >= 0): ?>
+<aside class="site-notice" aria-label="Deadline notice">
+    <div class="wrap site-notice__inner">
+        <p class="site-notice__text">
+            <strong class="site-notice__when"><?= $_voucherDaysLeft === 0 ? 'Closes today' : ($_voucherDaysLeft === 1 ? '1 day left' : $_voucherDaysLeft . ' days left') ?></strong>
+            The Scottish Broadband Voucher Scheme, worth up to £5,000 towards a faster connection, closes to new applications on 20 November.
+        </p>
+        <a class="site-notice__link" href="/get-help#scottish-broadband-voucher">Check if you're eligible <span aria-hidden="true">&rarr;</span></a>
+    </div>
+</aside>
+<?php endif; ?>
 <header class="site-header">
     <div class="wrap header-inner">
         <a class="brand" href="/">
