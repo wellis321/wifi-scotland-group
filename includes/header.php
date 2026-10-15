@@ -86,6 +86,7 @@ $navStructure = [
         'items' => [
             ['id' => 'about',            'href' => '/about',             'label' => 'About WIRES'],
             ['id' => 'landscape',        'href' => '/landscape',         'label' => 'Why WIRES exists'],
+            ['id' => 'becomingorganisation', 'href' => '/becoming-an-organisation', 'label' => 'Becoming an organisation'],
             ['id' => 'fororganisations', 'href' => '/for-organisations', 'label' => 'For organisations'],
             ['id' => 'supporters',       'href' => '/supporters',        'label' => 'Supporters'],
             ['id' => 'resources',        'href' => '/resources',         'label' => 'Resources'],

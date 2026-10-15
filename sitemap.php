@@ -20,6 +20,7 @@ $static = [
     ['/',                     '1.0', 'weekly'],
     ['/about',                '0.8', 'monthly'],
     ['/landscape',            '0.8', 'monthly'],
+    ['/becoming-an-organisation', '0.7', 'monthly'],
     ['/why-it-matters',       '0.8', 'monthly'],
     ['/digital-health',       '0.8', 'monthly'],
     ['/beyond-broadband',     '0.8', 'monthly'],
