@@ -354,6 +354,14 @@ function load_figures(): array
             'note'    => 'Corrected: an earlier version of this site described HCB\'s closure as a straightforward service loss for residents ("a significant loss", "closure shows what happens without structural policy support"). HCB\'s own Company Secretary got in touch (14 Sep 2026) to clarify the network was sold onward rather than shut down — confirmed via Scotnet\'s own site, which states it bought the HCB network in May 2026 and has been "upgrading and expanding the services and coverage." The volunteer-run model still proved financially unviable (that part was accurate), but residents were not left without service. The site pages were corrected on 14 Sep 2026; two earlier news articles on the closure ("Highland Community Broadband has closed — and that matters" and "Ullapool\'s community broadband network closes…") still described the network as shut down and were corrected on 15 Oct 2026, each with a correction note.',
             'corrected_on' => '2026-10-15',
         ],
+        [
+            'claim'   => 'Highland Broadband has dropped planned full-fibre build to Caithness villages including Keiss, Reiss, John O\'Groats, Dunnet, Canisbay, Mey, Latheron and Latheronwheel (Watten and Gillock also affected); the company says it serves more than 10,500 premises in Caithness and that 14 residents were affected',
+            'used_on' => [['label' => 'News', 'href' => '/news-item?slug=highland-broadband-drops-caithness-villages']],
+            'source'  => 'John O\'Groat Journal, "Anger mounts as Highland Broadband scraps rural Caithness roll-out plans"',
+            'url'     => 'https://www.johnogroat-journal.co.uk/news/anger-mounts-as-highland-broadband-scraps-rural-caithness-ro-448623/',
+            'date'    => '28 Oct 2026',
+            'note'    => 'The "10,500 premises" and "14 residents" figures are the company\'s own, as reported; it would not say whether the 14 were orders or registrations of interest. The link to the UK voucher scheme is ISPreview\'s reading (29 Oct 2026, "appears may have been partly dependent upon"), which ISPreview corrected from SBVS to GBVS, so report it as theirs.',
+        ],
     ],
     'Historical & background statistics' => [
         [
