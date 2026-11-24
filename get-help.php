@@ -5,8 +5,10 @@ declare(strict_types=1);
 require_once __DIR__ . '/includes/bootstrap.php';
 require_once __DIR__ . '/includes/schemes_data.php';
 
-$pageTitle = 'Free & Cheap Broadband Help in Scotland';
-$pageDescription = 'Social tariffs, free SIM cards, and schemes to get connected or pay less — including options with no fixed address needed. Official sources, checked regularly.';
+// Title and description use the words people search with (Search Console, Nov 2026):
+// "broadband on universal credit", "free internet for those on benefits", "low income".
+$pageTitle = 'Cheap Broadband on Universal Credit & Benefits in Scotland';
+$pageDescription = 'On Universal Credit or another benefit? Broadband from £12.50 a month, free SIM cards with data, and what to do now Scotland\'s vouchers have closed.';
 $currentNav = 'gethelp';
 
 $sidebarRelated = [
@@ -63,8 +65,8 @@ require_once __DIR__ . '/includes/header.php';
 ?>
 <header class="page-header">
     <div class="wrap">
-        <h1>Help getting online</h1>
-        <p>These are real schemes that can help people in Scotland get connected or pay less. We link to official sources—always check there for current eligibility and amounts, as these schemes change.</p>
+        <h1>Cheaper broadband and free internet if you're on benefits</h1>
+        <p>Real schemes that can help people in Scotland get online or pay less, whether you're on Universal Credit, another benefit or a low income. We link to the official sources. Always check there for current prices and eligibility, as these schemes change.</p>
     </div>
 </header>
 
@@ -74,7 +76,31 @@ require_once __DIR__ . '/includes/header.php';
 
         <div>
 
-        <p class="section-intro">Shown most recently updated first. If you know of a scheme we have missed, <a href="/contact">let us know</a>.</p>
+        <section class="quick-answers" aria-labelledby="quick-answers-heading">
+            <h2 id="quick-answers-heading" class="quick-answers__title">Quick answers</h2>
+
+            <div class="quick-answer">
+                <h3>Can I get cheap broadband on Universal Credit?</h3>
+                <p><strong>Yes.</strong> Most big providers offer a <em>social tariff</em>: home broadband for around £12.50 to £20 a month, with no exit fees and no mid-contract price rises. You qualify if you get Universal Credit, Pension Credit, Employment and Support Allowance, Jobseeker's Allowance or Income Support. You don't have to wait for your current contract to end. Only about 1 in 12 households who qualify use one. <a href="#social-tariffs">How to get a social tariff &rarr;</a></p>
+            </div>
+
+            <div class="quick-answer">
+                <h3>Can I get free internet if I'm on a low income?</h3>
+                <p><strong>Yes, on your phone.</strong> The National Databank gives out free SIM cards with mobile data, calls and texts to people who can't afford to get online. You get them through local libraries, foodbanks and community centres, not by applying online. <a href="#national-databank">Where to get a free SIM &rarr;</a></p>
+            </div>
+
+            <div class="quick-answer">
+                <h3>Is there cheap broadband for pensioners or disabled people?</h3>
+                <p>If you get Pension Credit or Employment and Support Allowance, you qualify for most social tariffs. Each provider sets its own list of qualifying benefits, so check with the provider directly. <a href="#social-tariffs">See the social tariffs &rarr;</a></p>
+            </div>
+
+            <div class="quick-answer">
+                <h3>Is there still a grant for free broadband installation in Scotland?</h3>
+                <p><strong>Not for new applications.</strong> The Scottish Broadband Voucher Scheme, worth up to £5,000, closed on 20 November 2026. The UK Gigabit voucher closed to new projects on 31 August 2026. If your home has no decent connection, check whether R100 or Project Gigabit plans to reach it. <a href="#r100">Check R100 coverage &rarr;</a></p>
+            </div>
+        </section>
+
+        <p class="section-intro">All schemes below, with the most useful first. If you know of a scheme we have missed, <a href="/contact">let us know</a>.</p>
 
         <?php if (empty($schemes)): ?>
             <div class="callout prose">

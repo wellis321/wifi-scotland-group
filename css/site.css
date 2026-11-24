@@ -4299,3 +4299,42 @@ html.js .fade-up.is-visible {
     max-height: 420px;
     overflow-y: auto;
 }
+
+
+/* ─── Help page: quick answers (match what people search for) ───────────── */
+
+.quick-answers {
+    margin: 0 0 2.5rem;
+    border-top: 6px solid var(--ink);
+}
+
+.quick-answers__title {
+    margin: 1rem 0 0.25rem;
+    font-family: var(--font-display);
+    font-size: clamp(1.6rem, 2.6vw, 2rem);
+    font-weight: 800;
+}
+
+.quick-answer {
+    padding: 1.1rem 0;
+    border-bottom: 1px solid var(--line);
+}
+
+.quick-answer h3 {
+    margin: 0 0 0.4rem;
+    font-family: var(--font-display);
+    font-size: clamp(1.25rem, 2vw, 1.45rem);
+    font-weight: 800;
+    line-height: 1.15;
+}
+
+.quick-answer p {
+    margin: 0;
+    max-width: 65ch;
+    line-height: 1.65;
+}
+
+.quick-answer a {
+    font-weight: 700;
+    white-space: nowrap;
+}
