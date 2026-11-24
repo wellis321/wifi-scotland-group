@@ -172,7 +172,7 @@ require_once __DIR__ . '/includes/header.php';
                 ?>
                 <div class="council-entry" data-status="<?= e($c['status']) ?>">
                     <div class="council-entry__head">
-                        <strong class="council-entry__name"><?= e($c['name']) ?></strong>
+                        <strong class="council-entry__name"><a href="/council/<?= e(council_slug($c['name'])) ?>"><?= e($c['name']) ?></a></strong>
                         <span class="<?= e($sc['class']) ?>"><?= e($sc['label']) ?></span>
                         <?php if (!empty($c['checked'])): ?>
                             <span class="council-entry__date">Checked <?= e($c['checked']) ?></span>
@@ -195,7 +195,7 @@ require_once __DIR__ . '/includes/header.php';
             <div class="council-unknown-grid" id="councils-unverified">
                 <?php foreach ($unverified as $c): ?>
                 <div class="council-unknown-item">
-                    <strong><?= e($c['name']) ?></strong>
+                    <strong><a href="/council/<?= e(council_slug($c['name'])) ?>"><?= e($c['name']) ?></a></strong>
                     <?php if (!empty($c['note'])): ?>
                         <span class="council-unknown-note"><?= e($c['note']) ?></span>
                     <?php endif; ?>

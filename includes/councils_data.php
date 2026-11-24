@@ -128,3 +128,59 @@ function load_councils(): array
     ['name' => 'West Lothian',          'status' => 'unknown', 'note' => 'Customer Strategy 2023–2028 keeps face-to-face and phone channels. No digital inclusion plan found yet.',  'url' => '', 'checked' => ''],
 ];
 }
+
+/** URL slug for a council's own page, e.g. "City of Edinburgh" → "city-of-edinburgh". */
+function council_slug(string $name): string
+{
+    return trim((string) preg_replace('/[^a-z0-9]+/', '-', strtolower($name)), '-');
+}
+
+/** The council's tracker entry, looked up by its slug, or null. */
+function council_by_slug(string $slug): ?array
+{
+    foreach (load_councils() as $c) {
+        if (council_slug($c['name']) === $slug) {
+            return $c;
+        }
+    }
+    return null;
+}
+
+/**
+ * The name the campaign tables and the Ofcom stats file use for this council.
+ * They differ from the tracker in one place only.
+ */
+function council_data_name(string $name): string
+{
+    return $name === 'Na h-Eileanan Siar' ? 'Eilean Siar' : $name;
+}
+
+/**
+ * Ofcom Connected Nations fixed-broadband figures for every council, keyed by
+ * data name, each with its rank (1 = best) for gigabit coverage. Empty if the
+ * stats file is missing.
+ */
+function council_coverage_stats(): array
+{
+    static $stats = null;
+    if ($stats !== null) {
+        return $stats;
+    }
+    $stats = [];
+    $path = __DIR__ . '/../data/wifi-area-stats.json';
+    $json = is_readable($path) ? json_decode((string) file_get_contents($path), true) : null;
+    if (!is_array($json) || empty($json['by_code'])) {
+        return $stats;
+    }
+    foreach ($json['by_code'] as $row) {
+        $stats[$row['name']] = $row;
+    }
+    $byGigabit = $stats;
+    uasort($byGigabit, static fn($a, $b) => $b['gigabit_pct'] <=> $a['gigabit_pct']);
+    $rank = 0;
+    foreach (array_keys($byGigabit) as $name) {
+        $stats[$name]['gigabit_rank'] = ++$rank;
+    }
+    $stats['_meta'] = $json['meta'] ?? [];
+    return $stats;
+}

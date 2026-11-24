@@ -51,6 +51,7 @@ $navStructure = [
         'id'    => 'scotland',
         'label' => 'Scotland',
         'items' => [
+            ['id' => 'councils',        'href' => '/councils',        'label' => 'Your council'],
             ['id' => 'accountability',  'href' => '/accountability',  'label' => 'Who is acting?'],
             ['id' => 'scotlandpolicy',  'href' => '/scotland',        'label' => 'Scottish policy'],
             ['id' => 'scotlandstories', 'href' => '/scotland-stories','label' => 'Scottish stories'],

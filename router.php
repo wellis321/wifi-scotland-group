@@ -23,6 +23,13 @@ if ($uri === '/' || $uri === '/index') {
     return true;
 }
 
+/* 2a. One page per council: /council/fife → council.php?slug=fife (mirrors .htaccess) */
+if (preg_match('#^/council/([a-z0-9-]+)/?$#', $uri, $m)) {
+    $_GET['slug'] = $m[1];
+    require $root . '/council.php';
+    return true;
+}
+
 /* 2b. Directory URL (e.g. /admin or /admin/) → <dir>/index.php */
 if (is_dir($root . $uri)) {
     $indexFile = $root . '/' . trim($uri, '/') . '/index.php';

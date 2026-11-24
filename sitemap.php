@@ -26,6 +26,7 @@ $static = [
     ['/beyond-broadband',     '0.8', 'monthly'],
     ['/scotland',             '0.8', 'monthly'],
     ['/accountability',       '0.9', 'weekly'],
+    ['/councils',             '0.9', 'weekly'],
     ['/scotland-stories',     '0.7', 'monthly'],
     ['/global-spotlight',     '0.7', 'monthly'],
     ['/get-help',             '0.9', 'weekly'],
@@ -68,6 +69,10 @@ if (db_available()) {
     } catch (Throwable) {}
 }
 
+/* Council pages */
+require_once __DIR__ . '/includes/councils_data.php';
+$councilSlugs = array_map(static fn($c) => council_slug($c['name']), load_councils());
+
 echo '<?xml version="1.0" encoding="UTF-8"?>' . "\n";
 ?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
@@ -85,6 +90,14 @@ echo '<?xml version="1.0" encoding="UTF-8"?>' . "\n";
         <lastmod><?= e((string) $row['published_at']) ?></lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.7</priority>
+    </url>
+<?php endforeach; ?>
+<?php foreach ($councilSlugs as $cs): ?>
+    <url>
+        <loc><?= e($base . '/council/' . $cs) ?></loc>
+        <lastmod><?= e($today) ?></lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
     </url>
 <?php endforeach; ?>
 <?php foreach ($groups as $row): ?>
