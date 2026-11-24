@@ -24,8 +24,10 @@ $uid      = 'share-' . substr(md5($shareUrl), 0, 6);
     <button class="share-btn share-btn--native" id="<?= e($uid) ?>" hidden aria-label="Share via device">
         <?php if (!$shareCompact): ?>Share<?php else: ?>Share<?php endif; ?>
     </button>
+    <?php if (!$shareCompact): ?>
     <a class="share-btn share-btn--wa" href="<?= e($waUrl) ?>" target="_blank" rel="noopener noreferrer">WhatsApp</a>
     <a class="share-btn share-btn--email" href="<?= e($emailUrl) ?>">Email</a>
+    <?php endif; ?>
     <button class="share-btn share-btn--copy" data-copy-url="<?= e($shareUrl) ?>">Copy link</button>
 </div>
 <script>
@@ -34,14 +36,17 @@ $uid      = 'share-' . substr(md5($shareUrl), 0, 6);
     if (!strip) return;
     var url   = <?= json_encode($shareUrl) ?>;
     var title = <?= json_encode($shareTitle) ?>;
+    var parent = strip.closest('.share-strip');
+    var copy   = parent ? parent.querySelector('.share-btn--copy') : null;
     if (navigator.share) {
         strip.removeAttribute('hidden');
+        // Compact strips (one per help-page scheme) show a single button: the
+        // device's own share sheet where there is one, otherwise "Copy link".
+        if (copy && <?= $shareCompact ? 'true' : 'false' ?>) copy.hidden = true;
         strip.addEventListener('click', function () {
             navigator.share({ title: title, url: url }).catch(function () {});
         });
     }
-    var parent = strip.closest('.share-strip');
-    var copy   = parent ? parent.querySelector('.share-btn--copy') : null;
     if (copy) {
         copy.addEventListener('click', function () {
             var btn = this;

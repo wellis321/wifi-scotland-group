@@ -28,7 +28,8 @@ function load_figures(): array
             'source'  => 'Ofcom — Pricing and consumer engagement 2025',
             'url'     => 'https://www.ofcom.org.uk/phones-and-broadband/bills-and-charges/pricing-and-consumer-engagement',
             'date'    => 'Feb 2026 (survey data Jun 2025)',
-            'note'    => '8.6% is the precise figure; "1 in 12" is a fair rounding. A news article previously said "4-8 million" eligible instead of 6.2m — that range conflated an older, smaller Universal Credit caseload figure with a separate, broader "affordability hardship" statistic; corrected to 6.2m for consistency with the rest of the site.',
+            'note'    => '8.6% is the precise figure; "1 in 12" is a fair rounding. A news article previously said "4-8 million" eligible instead of 6.2m — that range conflated an older, smaller Universal Credit caseload figure with a separate, broader "affordability hardship" statistic; corrected to 6.2m for consistency with the rest of the site. Corrected 24 Nov 2026: the homepage label had described the 6.2m as households "on Universal Credit", and the 1 in 12 as households that "ever use" a social tariff. The 6.2m covers Universal Credit and other qualifying benefits, and 1 in 12 is current take-up, so both labels were reworded.',
+            'corrected_on' => '2026-11-24',
         ],
         [
             'claim'   => '70% of people on benefits have never heard that social tariffs exist',

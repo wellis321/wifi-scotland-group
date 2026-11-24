@@ -500,6 +500,96 @@ a:hover {
     }
 }
 
+/* ─── Homepage: "the public record" scorecard (replaces the hero photo) ── */
+
+.record {
+    background: var(--cream);
+    border-top: 6px solid var(--ink);
+    border-bottom: 1px solid var(--line);
+    padding: 1.25rem 0 1rem;
+}
+
+.record-kicker {
+    margin: 0 0 0.35rem;
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--muted);
+}
+
+.record-title {
+    margin: 0 0 0.75rem;
+    font-family: var(--font-display);
+    font-size: clamp(1.6rem, 2.6vw, 2.1rem);
+    font-weight: 800;
+    line-height: 1.05;
+    color: var(--ink);
+}
+
+.record-list {
+    margin: 0;
+}
+
+.record-row {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    gap: 0.25rem 1rem;
+    align-items: baseline;
+    padding: 0.7rem 0;
+    border-top: 1px solid var(--line);
+}
+
+.record-row dt {
+    margin: 0;
+    font-size: 1rem;
+    line-height: 1.35;
+    color: var(--ink);
+}
+
+.record-row dd {
+    margin: 0;
+    font-family: var(--font-display);
+    font-size: 1.3rem;
+    font-weight: 800;
+    line-height: 1.1;
+    text-align: right;
+    white-space: nowrap;
+}
+
+.record-row--yes dd { color: var(--accent-dark); }
+.record-row--no dd  { color: var(--signal-dark); }
+
+.record-mark {
+    display: inline-block;
+    width: 1.1em;
+    font-size: 0.85em;
+}
+
+.record-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem 1.25rem;
+    margin: 0.9rem 0 0;
+    padding-top: 0.75rem;
+    border-top: 1px solid var(--line);
+    font-weight: 700;
+}
+
+.record-links a {
+    color: var(--ink);
+    text-underline-offset: 0.2em;
+}
+
+@media (max-width: 420px) {
+    .record-row {
+        grid-template-columns: 1fr;
+    }
+    .record-row dd {
+        text-align: left;
+    }
+}
+
 .hero-kicker {
     font-size: 0.85rem;
     letter-spacing: 0.12em;
@@ -2047,6 +2137,58 @@ a:hover {
     display: block;
 }
 
+/* Pull facts replace the stock photos in "Our case for change" */
+.argument-fact {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 0.6rem;
+    padding: 3rem 2.75rem;
+    background: color-mix(in srgb, var(--paper) 82%, var(--ink) 18%);
+    color: var(--ink);
+}
+
+.argument-item:nth-child(even) .argument-fact {
+    order: -1;
+}
+
+.argument-fact--ink {
+    background: var(--ink);
+    color: var(--cream);
+}
+
+.argument-fact__figure {
+    margin: 0;
+    font-family: var(--font-display);
+    font-size: clamp(4rem, 9vw, 7rem);
+    font-weight: 800;
+    line-height: 0.9;
+    letter-spacing: -0.02em;
+}
+
+.argument-fact--ink .argument-fact__figure {
+    color: var(--signal);
+}
+
+.argument-fact__caption {
+    margin: 0;
+    max-width: 30ch;
+    font-family: var(--font-display);
+    font-size: clamp(1.25rem, 2vw, 1.55rem);
+    font-weight: 700;
+    line-height: 1.2;
+}
+
+.argument-fact__source {
+    margin: 0.4rem 0 0;
+    font-size: 0.85rem;
+    color: var(--muted);
+}
+
+.argument-fact--ink .argument-fact__source {
+    color: color-mix(in srgb, var(--cream) 75%, var(--ink) 25%);
+}
+
 @media (max-width: 700px) {
     .argument-item {
         grid-template-columns: 1fr;
@@ -2055,6 +2197,14 @@ a:hover {
 
     .argument-item:nth-child(even) .argument-image {
         order: 0;
+    }
+
+    .argument-item:nth-child(even) .argument-fact {
+        order: 0;
+    }
+
+    .argument-fact {
+        padding: 2rem 1.5rem;
     }
 
     .argument-image {

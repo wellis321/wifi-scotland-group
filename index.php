@@ -26,6 +26,10 @@ $pageOgImageAlt = 'Person using a laptop in a home workspace—illustrating ever
 /* Preload the hero image so it's the LCP candidate the browser fetches immediately */
 $pageExtraHead = '<link rel="preload" href="/images/hero-laptop-home-small.jpg" as="image">';
 
+require_once __DIR__ . '/includes/councils_data.php';
+$councilCounts = array_count_values(array_column(load_councils(), 'status')) + ['strategy' => 0, 'plan' => 0, 'none' => 0];
+$councilsVerified = $councilCounts['strategy'] + $councilCounts['plan'] + $councilCounts['none'];
+
 require_once __DIR__ . '/includes/header.php';
 ?>
 
@@ -41,24 +45,45 @@ require_once __DIR__ . '/includes/header.php';
             </p>
             <div class="hero-actions">
                 <a class="btn btn-primary btn-lg" href="/join">Join the campaign</a>
-                <a class="btn btn-ghost" href="/why-it-matters">Why it matters</a>
+                <a class="btn btn-ghost" href="/get-help">Get help getting online</a>
             </div>
         </div>
         <div class="hero-side">
-            <figure class="hero-media">
-                <picture>
-                    <source srcset="/images/hero-laptop-home-small.webp" type="image/webp">
-                    <img
-                        src="/images/hero-laptop-home-small.jpg"
-                        width="800"
-                        height="534"
-                        alt="<?= e($pageOgImageAlt) ?>"
-                        decoding="sync"
-                        fetchpriority="high"
-                        class="hero-media-img"
-                    >
-                </picture>
-            </figure>
+            <aside class="record" aria-labelledby="record-heading">
+                <p class="record-kicker">The public record &middot; November 2026</p>
+                <h2 id="record-heading" class="record-title">Is Scotland getting everyone online?</h2>
+                <dl class="record-list">
+                    <div class="record-row record-row--yes">
+                        <dt>A national plan to tackle digital exclusion</dt>
+                        <dd><span class="record-mark" aria-hidden="true">&#10003;</span> Published 23&nbsp;Nov</dd>
+                    </div>
+                    <div class="record-row record-row--yes">
+                        <dt>A minister named as responsible</dt>
+                        <dd><span class="record-mark" aria-hidden="true">&#10003;</span> Tom Arthur</dd>
+                    </div>
+                    <div class="record-row record-row--no">
+                        <dt>Money attached to the plan</dt>
+                        <dd><span class="record-mark" aria-hidden="true">&#10005;</span> None stated</dd>
+                    </div>
+                    <div class="record-row record-row--no">
+                        <dt>Targets to judge it by</dt>
+                        <dd><span class="record-mark" aria-hidden="true">&#10005;</span> None yet</dd>
+                    </div>
+                    <div class="record-row record-row--no">
+                        <dt>Councils with a standalone plan</dt>
+                        <dd><span class="record-mark" aria-hidden="true">&#10005;</span> <?= (int) $councilCounts['strategy'] ?> of <?= (int) $councilsVerified ?> checked</dd>
+                    </div>
+                    <div class="record-row record-row--no">
+                        <dt>Vouchers for homes the networks won't reach</dt>
+                        <dd><span class="record-mark" aria-hidden="true">&#10005;</span> Both closed</dd>
+                    </div>
+                </dl>
+                <p class="record-links">
+                    <a href="/news-item?slug=digital-inclusion-delivery-plan-published">What's in the plan</a>
+                    <a href="/accountability">Full tracker</a>
+                    <a href="/figures">Sources</a>
+                </p>
+            </aside>
         </div>
     </div>
 </section>
@@ -76,15 +101,15 @@ require_once __DIR__ . '/includes/header.php';
         </div>
         <div class="statement-band-stats" role="region" aria-label="Key statistics">
             <div class="statement-stat stat-anim">
-                <span class="statement-stat__value" data-count-target="12" data-count-prefix="1 in ">1 in 12</span>
-                <span class="statement-stat__label">of qualifying households ever use the social tariff they're owed</span>
+                <span class="statement-stat__value">1 in 12</span>
+                <span class="statement-stat__label">of qualifying households use the social tariff they're entitled to</span>
             </div>
             <div class="statement-stat stat-anim">
-                <span class="statement-stat__value" data-count-target="6.2" data-count-suffix="m" data-count-decimals="1">6.2m</span>
-                <span class="statement-stat__label">UK households on Universal Credit qualify for a social tariff right now</span>
+                <span class="statement-stat__value">6.2m</span>
+                <span class="statement-stat__label">UK households on Universal Credit or other qualifying benefits can get a social tariff</span>
             </div>
             <div class="statement-stat stat-anim">
-                <span class="statement-stat__value" data-count-target="70" data-count-suffix="%">70%</span>
+                <span class="statement-stat__value">70%</span>
                 <span class="statement-stat__label">of people on benefits have never heard that social tariffs exist</span>
             </div>
         </div>
@@ -102,12 +127,11 @@ require_once __DIR__ . '/includes/header.php';
                     <h3>Access shapes participation</h3>
                     <p>Work, learning, health services, and democracy increasingly assume you can get online reliably. When connectivity is unstable or unaffordable, people are excluded from ordinary expectations—not through personal failure, but structural neglect.</p>
                 </div>
-                <figure class="argument-image" aria-hidden="true">
-                    <img src="<?= e(image_asset('card-community.jpg')) ?>"
-                         srcset="/images/card-community-small.jpg 750w, /images/card-community.jpg 1100w"
-                         sizes="(max-width: 700px) 100vw, 550px"
-                         width="1100" height="733" alt="" decoding="async" loading="lazy">
-                </figure>
+                <div class="argument-fact">
+                    <p class="argument-fact__figure">1&nbsp;in&nbsp;6</p>
+                    <p class="argument-fact__caption">Scottish adults lack the basic digital skills needed for everyday life.</p>
+                    <p class="argument-fact__source">Audit Scotland, <em>Tackling digital exclusion</em>, 2024</p>
+                </div>
             </li>
             <li class="argument-item fade-up">
                 <div class="argument-text">
@@ -115,12 +139,11 @@ require_once __DIR__ . '/includes/header.php';
                     <h3>Public money should mean public clarity</h3>
                     <p>Significant public investment flows into broadband and digital inclusion programmes. People deserve a clear path to the help that exists—not complicated applications, confusing criteria, or announcements buried so deep that the people who need them most never hear about them.</p>
                 </div>
-                <figure class="argument-image" aria-hidden="true">
-                    <img src="<?= e(image_asset('glasses-clarity.jpg')) ?>"
-                         srcset="/images/glasses-clarity-small.jpg 750w, /images/glasses-clarity.jpg 1000w"
-                         sizes="(max-width: 700px) 100vw, 550px"
-                         width="1000" height="797" alt="" decoding="async" loading="lazy">
-                </figure>
+                <div class="argument-fact argument-fact--ink">
+                    <p class="argument-fact__figure">12</p>
+                    <p class="argument-fact__caption">actions in Scotland's new digital inclusion plan. Not one has a budget attached.</p>
+                    <p class="argument-fact__source">Scottish Government &amp; COSLA, <em>Digital Inclusion Delivery Plan 2026&ndash;2029</em></p>
+                </div>
             </li>
             <li class="argument-item fade-up">
                 <div class="argument-text">
@@ -128,12 +151,11 @@ require_once __DIR__ . '/includes/header.php';
                     <h3>Communities show a different way is possible</h3>
                     <p>Cooperative and non-profit network projects worldwide—from Guifi.net in Catalonia to NYC Mesh—demonstrate that connectivity can be transparent, neighbourhood-scale, and governed in the public interest. Scotland can learn from these models.</p>
                 </div>
-                <figure class="argument-image" aria-hidden="true">
-                    <img src="<?= e(image_asset('about-team.jpg')) ?>"
-                         srcset="/images/about-team-small.jpg 750w, /images/about-team.jpg 1100w"
-                         sizes="(max-width: 700px) 100vw, 550px"
-                         width="1100" height="733" alt="" decoding="async" loading="lazy">
-                </figure>
+                <div class="argument-fact">
+                    <p class="argument-fact__figure">2017</p>
+                    <p class="argument-fact__caption">Volunteers in Ullapool built their own broadband network for Wester Ross. It still runs today, now under Scotnet.</p>
+                    <p class="argument-fact__source">Scotnet, <em>Wester Ross rural broadband</em></p>
+                </div>
             </li>
         </ol>
     </div>

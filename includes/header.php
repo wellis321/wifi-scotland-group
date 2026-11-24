@@ -27,11 +27,13 @@ $canonicalUrl  = page_url(ltrim($_canonicalUri, '/'));
 $ogImageAbs   = $pageOgImage !== null ? absolute_url_for_path($pageOgImage) : null;
 
 $navStructure = [
+    // The logo links home, so the first slot goes to the page a struggling
+    // resident most needs.
     [
         'type' => 'link',
-        'id'   => 'home',
-        'href' => '/',
-        'label' => 'Home',
+        'id'   => 'gethelp',
+        'href' => '/get-help',
+        'label' => 'Get help',
     ],
     [
         'type'  => 'group',
@@ -49,7 +51,6 @@ $navStructure = [
         'id'    => 'scotland',
         'label' => 'Scotland',
         'items' => [
-            ['id' => 'gethelp',         'href' => '/get-help',        'label' => 'Get help online'],
             ['id' => 'accountability',  'href' => '/accountability',  'label' => 'Who is acting?'],
             ['id' => 'scotlandpolicy',  'href' => '/scotland',        'label' => 'Scottish policy'],
             ['id' => 'scotlandstories', 'href' => '/scotland-stories','label' => 'Scottish stories'],
