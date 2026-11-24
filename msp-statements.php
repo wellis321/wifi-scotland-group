@@ -15,7 +15,7 @@ $letterSubject = \Wires\MspTemplate\render_subject($letterPreview);
 $letterBody    = \Wires\MspTemplate\render_text_body($letterPreview);
 
 $pageTitle       = 'Have you heard from your MSP?';
-$pageDescription = 'WIRES is writing to every MSP at Holyrood — 129 people — asking them to raise Scotland\'s missing digital exclusion plan in Parliament. Here is our progress, and what they\'ve said back.';
+$pageDescription = 'WIRES is writing to every MSP at Holyrood — 129 people — asking them to press for Scotland\'s digital exclusion plan in Parliament. The plan was published in November 2026. Here is our progress, and what they\'ve said back.';
 $currentNav      = 'mspstatements';
 
 $pageOgImage    = image_asset('card-community.jpg');
@@ -67,6 +67,7 @@ require_once __DIR__ . '/includes/header.php';
     <div class="wrap">
         <h1>Have you heard from your MSP?</h1>
         <p>The gap Audit Scotland identified is a devolved, national one — so WIRES is writing to every one of Scotland's 129 MSPs, asking them to raise it in Parliament: a written question to the Scottish Government, public backing, and committee scrutiny where relevant. This page tracks our progress and any public statements we've been given permission to share.</p>
+        <p><strong>Update, 24 November 2026:</strong> after we wrote, Laura Moodie MSP lodged a written question asking exactly this. The answer named Tom Arthur as the minister responsible, and the plan was published on 23 November. <a href="/news-item?slug=digital-inclusion-delivery-plan-published">What's in the plan &rarr;</a></p>
     </div>
 </header>
 

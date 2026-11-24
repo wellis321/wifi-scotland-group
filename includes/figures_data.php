@@ -57,6 +57,15 @@ function load_figures(): array
             'note'    => 'Corrected from a previously-published £4,500 business figure — £4,500 is the combined/group-project cap, not the per-business voucher. These values change periodically; re-check before quoting.',
             'corrected_on' => '2026-08-01',
         ],
+        [
+            'claim'   => 'The UK Gigabit Broadband Voucher Scheme closed to new voucher project submissions on 31 August 2026; existing projects continue until 31 March 2028',
+            'used_on' => [['label' => 'Get help', 'href' => '/get-help'], ['label' => 'News: Caithness', 'href' => '/news-item?slug=highland-broadband-drops-caithness-villages']],
+            'source'  => 'GOV.UK — Gigabit Broadband Voucher Scheme information',
+            'url'     => 'https://www.gov.uk/government/publications/gigabit-broadband-voucher-scheme-information/gigabit-broadband-voucher-scheme-information',
+            'date'    => 'Updated 2 Sep 2026',
+            'note'    => 'Corrected: our help page kept listing this scheme as "Currently active" after it closed on 31 August 2026, and our Caithness news item (13 Nov 2026) said it closed "in September", following ISPreview. Both were corrected on 24 Nov 2026 against the official GOV.UK page.',
+            'corrected_on' => '2026-11-24',
+        ],
     ],
     'Scottish broadband coverage (R100)' => [
         [
@@ -166,7 +175,7 @@ function load_figures(): array
             'source'  => 'Scottish Government — Digital strategy for Scotland: vision statement',
             'url'     => 'https://www.gov.scot/publications/digital-strategy-scotland-vision-statement/',
             'date'    => '18 Nov 2025',
-            'note'    => 'Corrected: an earlier version of this site said "no separate action plan has followed" the vision statement. In fact the Scottish Government\'s own policy page states it published "an overarching vision and the first of a series of delivery plans" in November 2025 — titled "Digital strategy for Scotland: sustainable digital public services - delivery plan 2025-2028." That plan addresses digital public services, not digital exclusion specifically. The vision statement\'s own Performance Framework is described as still being refreshed, and no plan or named lead for digital exclusion itself has been published as of this check.',
+            'note'    => 'Corrected: an earlier version of this site said "no separate action plan has followed" the vision statement. In fact the Scottish Government\'s own policy page states it published "an overarching vision and the first of a series of delivery plans" in November 2025 — titled "Digital strategy for Scotland: sustainable digital public services - delivery plan 2025-2028." That plan addresses digital public services, not digital exclusion specifically. The vision statement\'s own Performance Framework is described as still being refreshed, and no plan or named lead for digital exclusion itself has been published as of this check. Update, 24 Nov 2026: a dedicated Digital Inclusion Delivery Plan was published on 23 November 2026, and a minister has been named as responsible (see the entries below), so the final part of this claim no longer holds. The pages that quoted it were updated the same day.',
             'corrected_on' => '2026-09-14',
         ],
         [
@@ -175,7 +184,23 @@ function load_figures(): array
             'source'  => 'Scottish Parliament — written answers S7W-03032 and S7W-03034 (Carol Mochan MSP), answered by Tom Arthur',
             'url'     => 'https://www.parliament.scot/chamber-and-committees/questions-and-answers/question?ref=S7W-03034',
             'date'    => '18 Sep 2026',
-            'note'    => 'Confirmed against the published answers (S7W-03032 to S7W-03035 all repeat the commitment).',
+            'note'    => 'Confirmed against the published answers (S7W-03032 to S7W-03035 all repeat the commitment). Update, 24 Nov 2026: the plan was published on 23 November 2026, and the accountability question has now been answered (see the next two entries).',
+        ],
+        [
+            'claim'   => 'The Scottish Government and COSLA published the Digital Inclusion Delivery Plan 2026–2029 on 23 November 2026. It sets out 12 actions under three themes, contains no budget figures and no numeric targets, and none of its actions is about broadband or mobile coverage (on cost, it mentions only working with companies offering "connectivity offers")',
+            'used_on' => [['label' => 'Home', 'href' => '/'], ['label' => 'Who is acting?', 'href' => '/accountability'], ['label' => 'News', 'href' => '/news-item?slug=digital-inclusion-delivery-plan-published']],
+            'source'  => 'Scottish Government — Digital Inclusion Delivery Plan 2026–2029',
+            'url'     => 'https://www.gov.scot/publications/digital-inclusion-action-plan/',
+            'date'    => '23 Nov 2026',
+            'note'    => 'Checked against the full published plan, both the web pages and the 15-page PDF. Actions 1.1–1.5, 2.1–2.5, 3.1 and 3.2. No "£" figure appears anywhere in it. New measures are to be co-designed from 2027 (action 2.3). Local plans are to be explored in seven council areas in 2027 (action 2.2). The gov.scot page is titled "Digital Inclusion Action Plan", but the document itself is the "Digital Inclusion Delivery Plan 2026-2029".',
+        ],
+        [
+            'claim'   => 'Tom Arthur, Minister for Business and Fair Work, has ministerial responsibility for digital inclusion; the plan is overseen by an Oversight Group of the Scottish Government, local government and the Digital Inclusion Alliance, with an annual report',
+            'used_on' => [['label' => 'Home', 'href' => '/'], ['label' => 'Who is acting?', 'href' => '/accountability'], ['label' => 'News', 'href' => '/news-item?slug=digital-inclusion-delivery-plan-published']],
+            'source'  => 'Scottish Parliament — written answer S7W-04962 (Laura Moodie MSP), answered by Tom Arthur',
+            'url'     => 'https://www.parliament.scot/chamber-and-committees/questions-and-answers/question?ref=S7W-04962',
+            'date'    => '17 Nov 2026',
+            'note'    => 'Quoted from the published answer. The question was lodged on 10 November 2026, after WIRES wrote to MSPs asking for exactly this question.',
         ],
         [
             'claim'   => 'Glasgow Council for the Voluntary Sector (GCVS) was awarded grant funding to host the Digital Inclusion Alliance',
@@ -388,7 +413,7 @@ function load_figures(): array
             'source'  => 'Scottish Government — Scottish Broadband Voucher Scheme',
             'url'     => 'https://digitalconnectivity.campaign.gov.scot/sbvs',
             'date'    => 'Checked 8 Oct 2026',
-            'note'    => 'The same notice appears on mygov.scot. Requests submitted before the closing date will still be processed.',
+            'note'    => 'The same notice appears on mygov.scot. Requests submitted before the closing date will still be processed. Update, 24 Nov 2026: the scheme has now closed, and the help page shows it as closed to new applications.',
         ],
         [
             'claim'   => 'Aberdeenshire: 1,189 Scottish Broadband Voucher Scheme vouchers used, with 2,089 premises still eligible (October 2026)',

@@ -199,21 +199,21 @@ require_once __DIR__ . '/includes/header.php';
     <div class="wrap audit-feature-inner">
         <div class="audit-feature-content">
             <p class="audit-feature-kicker">
-                <span class="audit-feature-badge">Audit Scotland · August 2024</span>
+                <span class="audit-feature-badge">Update · 23 November 2026</span>
             </p>
-            <h2 id="audit-feature-heading" class="audit-feature-heading">Scotland's "No-One Left Behind" commitment has no action plan and no named leader</h2>
+            <h2 id="audit-feature-heading" class="audit-feature-heading">Scotland finally has a digital inclusion plan. It has no budget and no targets.</h2>
             <p class="audit-feature-body">
-                Scotland's own public spending watchdog checked whether the national "No-One Left Behind" digital inclusion commitment was actually being delivered. It found no clear plan, and no one clearly responsible for it. Momentum has stalled since the pandemic, and Audit Scotland called for a government response by end of 2024/25. A vision statement and an initial delivery plan followed in November 2025 — but that plan covers digital public services, not digital exclusion, and still names no one as accountable for closing this specific gap. In September 2026 the Government said a dedicated Digital Inclusion Delivery Plan will be published later this year.
+                In 2024, Audit Scotland found no clear plan for tackling digital exclusion and no one clearly responsible. On 23 November 2026, the Scottish Government and COSLA published one, and Tom Arthur is now named as the minister responsible. That is progress. But the plan attaches no money and sets no targets, and none of its 12 actions is about broadband or mobile coverage. We'll track every action against its date.
             </p>
             <div class="audit-feature-actions">
-                <a class="btn btn-primary btn-sm" href="/write-to-councillor#cosla-letter">Write to COSLA &rarr;</a>
+                <a class="btn btn-primary btn-sm" href="/news-item?slug=digital-inclusion-delivery-plan-published">What's in the plan &rarr;</a>
                 <a class="btn btn-ghost btn-sm" href="/accountability">Accountability tracker</a>
                 <a class="btn btn-ghost btn-sm" href="https://audit.scot/uploads/2024-08/nr_240822_tackling_digital_exclusion.pdf" target="_blank" rel="noopener noreferrer">Audit Scotland report (PDF)</a>
             </div>
         </div>
         <div class="audit-feature-aside" aria-hidden="true">
-            <p class="audit-feature-quote">"No clear action plan exists for reducing digital exclusion — and it is unclear who is responsible."</p>
-            <p class="audit-feature-cite">Audit Scotland, <em>Tackling Digital Exclusion</em></p>
+            <p class="audit-feature-quote">"Our investment is also siloed and funding arrangements make it difficult to sustain activity, build capacity or scale successful approaches."</p>
+            <p class="audit-feature-cite">Scottish Government and COSLA, <em>Digital Inclusion Delivery Plan 2026–2029</em></p>
         </div>
     </div>
 </section>

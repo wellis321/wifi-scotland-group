@@ -75,7 +75,7 @@ require_once __DIR__ . '/includes/header.php';
 <header class="page-header">
     <div class="wrap">
         <h1>We're writing to everyone who can act on this</h1>
-        <p>Audit Scotland found no plan and no one accountable for closing Scotland's digital exclusion gap. Rather than wait, we're writing directly to everyone with a lever to pull: every councillor, every council Chief Executive, every council Leader, every MSP at Holyrood, and every Scottish MP at Westminster — over 1,450 people in total. This page is the full picture of that effort.</p>
+        <p>Audit Scotland found no plan and no one accountable for closing Scotland's digital exclusion gap. (A plan was finally published on 23 November 2026, with a minister named as responsible. <a href="/news-item?slug=digital-inclusion-delivery-plan-published">Here's what's in it</a>.) Rather than wait, we're writing directly to everyone with a lever to pull: every councillor, every council Chief Executive, every council Leader, every MSP at Holyrood, and every Scottish MP at Westminster — over 1,450 people in total. This page is the full picture of that effort.</p>
     </div>
 </header>
 

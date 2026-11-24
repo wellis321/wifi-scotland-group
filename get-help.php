@@ -21,7 +21,11 @@ $schemes = [];
 if (db_available()) {
     try {
         $schemes = db()->query(
-            'SELECT * FROM schemes WHERE status != \'ended\' ORDER BY updated_month DESC, sort_order ASC'
+            // Ended schemes stay listed (at the bottom) for six months after we last updated them,
+            // so people looking for a scheme they've heard about learn that it has closed.
+            'SELECT * FROM schemes
+             WHERE status != \'ended\' OR updated_month >= DATE_FORMAT(DATE_SUB(CURDATE(), INTERVAL 6 MONTH), \'%Y-%m\')
+             ORDER BY (status = \'ended\'), updated_month DESC, sort_order ASC'
         )->fetchAll();
     } catch (Throwable) {
         $schemes = [];
@@ -39,9 +43,12 @@ $pinOrder = ['social-tariffs' => 0, 'national-databank' => 1];
 $pinFirst = [];
 $pinLast  = [];
 $rest     = [];
+$closed   = []; // schemes closed to new applications always come last
 foreach ($schemes as $s) {
     $slug = $s['slug'] ?? '';
-    if (isset($pinOrder[$slug])) {
+    if (($s['status'] ?? '') === 'ended') {
+        $closed[] = $s;
+    } elseif (isset($pinOrder[$slug])) {
         $pinFirst[$pinOrder[$slug]] = $s;
     } elseif ($slug === 'connecting-scotland') {
         $pinLast[] = $s;
@@ -50,7 +57,7 @@ foreach ($schemes as $s) {
     }
 }
 ksort($pinFirst);
-$schemes = [...$pinFirst, ...$rest, ...$pinLast];
+$schemes = [...$pinFirst, ...$rest, ...$pinLast, ...$closed];
 
 require_once __DIR__ . '/includes/header.php';
 ?>
@@ -80,7 +87,7 @@ require_once __DIR__ . '/includes/header.php';
                     $statusLabel = match($s['status']) {
                         'active' => 'Currently active',
                         'check'  => 'Check current status',
-                        'ended'  => 'Ended',
+                        'ended'  => 'Closed to new applications',
                         default  => '',
                     };
                     $statusClass = match($s['status']) {
