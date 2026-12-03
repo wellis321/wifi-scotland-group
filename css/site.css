@@ -4582,3 +4582,33 @@ html.js .fade-up.is-visible {
 .prose .body-entry__links { padding-left: 0; color: inherit; }
 .prose .body-entry .body-timeline { padding-left: 0; }
 .prose .body-entry li + li { margin-top: 0; }
+
+
+/* ─── In-page contents list (figures page) ──────────────────────────────── */
+.page-toc {
+    margin: 1.5rem 0 2rem;
+    padding: 1rem 0 0.5rem;
+    border-top: 6px solid var(--ink);
+    border-bottom: 1px solid var(--line);
+}
+.prose .page-toc__title {
+    margin: 0 0 0.5rem;
+    font-size: 1.25rem;
+}
+.prose .page-toc ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    max-width: none;
+    columns: 2 18rem;
+    column-gap: 2rem;
+    color: inherit;
+}
+.prose .page-toc li {
+    margin: 0;
+    padding: 0.3rem 0;
+    break-inside: avoid;
+}
+.page-toc a { font-weight: 700; }
+.page-toc__count { color: var(--muted); font-size: 0.85rem; }
+.prose h2[id] { scroll-margin-top: 6rem; }

@@ -39,6 +39,9 @@ require_once __DIR__ . '/includes/header.php';
         <h2>Your rights</h2>
         <p>Depending on where you live, you may have rights to access, correct, or delete personal data we hold. If you'd like us to remove your details, please use the <a href="/contact">contact form</a> and we'll action it promptly.</p>
 
+        <h2>Counting visits</h2>
+        <p>We count how many times each page is viewed, and which website a visit came from, so we can see what is useful. We do this ourselves, on our own server, without cookies. We do not store your IP address, your browser details or anything else that could identify you, and nothing is shared with any other company. If your browser sends a "Do Not Track" or "Global Privacy Control" signal, we don't count the visit at all.</p>
+
         <h2>Cookies</h2>
         <p>This site uses a temporary security cookie that protects our forms from abuse. It is deleted when you close your browser. We do not set advertising or tracking cookies. Because this cookie is strictly necessary for the forms to work safely, we don't ask for consent to set it, and we don't show a cookie banner.</p>
     </div>

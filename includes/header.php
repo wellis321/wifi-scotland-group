@@ -32,8 +32,8 @@ $canonicalUrl  = page_url(ltrim($_canonicalUri, '/'));
 $ogImageAbs   = $pageOgImage !== null ? absolute_url_for_path($pageOgImage) : null;
 
 $navStructure = [
-    // The logo links home, so the first slot goes to the page a struggling
-    // resident most needs.
+    // Grouped by what a visitor came to do: get help, see the evidence, hold
+    // decision-makers to account, or join in. The logo links home.
     [
         'type' => 'link',
         'id'   => 'gethelp',
@@ -42,63 +42,56 @@ $navStructure = [
     ],
     [
         'type'  => 'group',
-        'id'    => 'theissue',
-        'label' => 'The issue',
+        'id'    => 'evidence',
+        'label' => 'The evidence',
         'items' => [
             ['id' => 'whymatters',     'href' => '/why-it-matters',  'label' => 'Why it matters'],
-            ['id' => 'digitalhealth',  'href' => '/digital-health',  'label' => 'Digital health'],
+            ['id' => 'wifimap',        'href' => '/wifi-map',        'label' => 'Coverage map'],
+            ['id' => 'digitalhealth',  'href' => '/digital-health',  'label' => 'Health'],
             ['id' => 'beyondbroadband','href' => '/beyond-broadband','label' => 'Beyond broadband'],
-            ['id' => 'global',         'href' => '/global-spotlight', 'label' => 'Global spotlight'],
+            ['id' => 'scotlandstories','href' => '/scotland-stories','label' => 'Stories from Scotland'],
+            ['id' => 'global',         'href' => '/global-spotlight','label' => 'What other countries do'],
+            ['id' => 'figures',        'href' => '/figures',         'label' => 'Figures & sources'],
+            ['id' => 'resources',      'href' => '/resources',       'label' => 'Further reading'],
         ],
     ],
     [
         'type'  => 'group',
-        'id'    => 'scotland',
-        'label' => 'Scotland',
+        'id'    => 'account',
+        'label' => 'Hold them to account',
         'items' => [
-            ['id' => 'councils',        'href' => '/councils',        'label' => 'Your council'],
-            ['id' => 'accountability',  'href' => '/accountability',  'label' => 'Who is acting?'],
-            ['id' => 'scotlandpolicy',  'href' => '/scotland',        'label' => 'Scottish policy'],
-            ['id' => 'scotlandstories', 'href' => '/scotland-stories','label' => 'Scottish stories'],
-            ['id' => 'wifimap',         'href' => '/wifi-map',        'label' => 'WiFi map'],
+            ['id' => 'councils',               'href' => '/councils',                'label' => 'Your council'],
+            ['id' => 'accountability',         'href' => '/accountability',          'label' => 'Who is acting?'],
+            ['id' => 'scotlandpolicy',         'href' => '/scotland',                'label' => 'Government policy'],
+            ['id' => 'accountabilitycampaign', 'href' => '/accountability-campaign', 'label' => 'Our letters: overview'],
+            ['id' => 'councilreplies',         'href' => '/council-replies',         'label' => 'Replies from councils'],
+            ['id' => 'councillorstatements',   'href' => '/councillor-statements',   'label' => 'Replies from councillors'],
+            ['id' => 'mspstatements',          'href' => '/msp-statements',          'label' => 'Replies from MSPs'],
+            ['id' => 'mpstatements',           'href' => '/mp-statements',           'label' => 'Replies from MPs'],
         ],
     ],
     [
         'type'  => 'group',
-        'id'    => 'accountabilitycampaigngroup',
-        'label' => 'Accountability campaign',
+        'id'    => 'joinin',
+        'label' => 'Join in',
         'items' => [
-            ['id' => 'accountabilitycampaign', 'href' => '/accountability-campaign', 'label' => 'Campaign overview'],
-            ['id' => 'councillorstatements', 'href' => '/councillor-statements', 'label' => 'Councillor statements'],
-            ['id' => 'councilreplies', 'href' => '/council-replies', 'label' => 'Council replies'],
-            ['id' => 'mspstatements', 'href' => '/msp-statements', 'label' => 'MSP statements'],
-            ['id' => 'mpstatements', 'href' => '/mp-statements', 'label' => 'MP statements'],
+            ['id' => 'involved',         'href' => '/get-involved',        'label' => 'Ways to get involved'],
+            ['id' => 'councillor',       'href' => '/write-to-councillor', 'label' => 'Write to your councillor'],
+            ['id' => 'groups',           'href' => '/groups',              'label' => 'Local groups'],
+            ['id' => 'startgroup',       'href' => '/start-a-group',       'label' => 'Start a group'],
+            ['id' => 'fororganisations', 'href' => '/for-organisations',   'label' => 'For organisations'],
+            ['id' => 'supporters',       'href' => '/supporters',          'label' => 'Supporters'],
         ],
     ],
     [
         'type'  => 'group',
-        'id'    => 'takeaction',
-        'label' => 'Take action',
-        'items' => [
-            ['id' => 'involved',    'href' => '/get-involved',       'label' => 'Get involved'],
-            ['id' => 'councillor',  'href' => '/write-to-councillor','label' => 'Write to your councillor'],
-            ['id' => 'groups',      'href' => '/groups',             'label' => 'Local groups'],
-            ['id' => 'startgroup',  'href' => '/start-a-group',      'label' => 'Start a group'],
-        ],
-    ],
-    [
-        'type'  => 'group',
-        'id'    => 'about',
+        'id'    => 'aboutgroup',
         'label' => 'About',
         'items' => [
-            ['id' => 'about',            'href' => '/about',             'label' => 'About WIRES'],
-            ['id' => 'landscape',        'href' => '/landscape',         'label' => 'Why WIRES exists'],
+            ['id' => 'about',                'href' => '/about',                    'label' => 'About WIRES'],
+            ['id' => 'landscape',            'href' => '/landscape',                'label' => 'Why WIRES exists'],
             ['id' => 'becomingorganisation', 'href' => '/becoming-an-organisation', 'label' => 'Becoming an organisation'],
-            ['id' => 'fororganisations', 'href' => '/for-organisations', 'label' => 'For organisations'],
-            ['id' => 'supporters',       'href' => '/supporters',        'label' => 'Supporters'],
-            ['id' => 'resources',        'href' => '/resources',         'label' => 'Resources'],
-            ['id' => 'figures',          'href' => '/figures',           'label' => 'Figures & sources'],
-            ['id' => 'corrections',      'href' => '/corrections',       'label' => 'Corrections'],
+            ['id' => 'corrections',          'href' => '/corrections',              'label' => 'Corrections'],
         ],
     ],
     [

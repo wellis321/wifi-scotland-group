@@ -135,4 +135,8 @@ declare(strict_types=1);
 
 <script src="<?= e(asset_url('/js/animations.js')) ?>" defer></script>
 </body>
+<?php
+require_once __DIR__ . '/page_views.php';
+record_page_view();
+?>
 </html>

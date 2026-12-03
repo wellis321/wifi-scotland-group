@@ -40,8 +40,18 @@ require_once __DIR__ . '/includes/header.php';
                 <p>Each row shows a figure as it appears on the site, which page(s) use it, the primary source, and a caveat if one exists. If you're re-checking the site's accuracy, this is the list to work through — set a reminder to review it every few months, since regulator and government figures move on their own schedule regardless of ours. Entries marked as corrected also appear on our <a href="/corrections">Corrections</a> page.</p>
             </div>
 
+            <?php $figureSlug = static fn(string $n): string => trim((string) preg_replace('/[^a-z0-9]+/', '-', strtolower($n)), '-'); ?>
+            <nav class="page-toc" aria-labelledby="figures-toc-heading">
+                <h2 id="figures-toc-heading" class="page-toc__title">Jump to a topic</h2>
+                <ul>
+                    <?php foreach ($figureGroups as $groupName => $rows): ?>
+                    <li><a href="#<?= e($figureSlug($groupName)) ?>"><?= e($groupName) ?></a> <span class="page-toc__count"><?= count($rows) ?></span></li>
+                    <?php endforeach; ?>
+                </ul>
+            </nav>
+
             <?php foreach ($figureGroups as $groupName => $rows): ?>
-                <h2><?= e($groupName) ?></h2>
+                <h2 id="<?= e($figureSlug($groupName)) ?>"><?= e($groupName) ?></h2>
                 <div class="figure-log">
                     <?php foreach ($rows as $row): ?>
                         <div class="figure-log__item">

@@ -14,6 +14,7 @@
 <?php
 $adminNavStructure = [
     ['type' => 'link',  'id' => 'dashboard', 'href' => '/admin/', 'label' => 'Dashboard'],
+    ['type' => 'link',  'id' => 'stats', 'href' => '/admin/stats.php', 'label' => 'Visitors'],
     [
         'type' => 'group', 'id' => 'inbox', 'label' => 'Inbox',
         'items' => [

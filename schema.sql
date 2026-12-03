@@ -723,3 +723,14 @@ CREATE TABLE IF NOT EXISTS correspondence_log (
   KEY idx_correspondence_occurred (occurred_on),
   KEY idx_correspondence_email (email)
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+-- ─── Page views (cookie-free, first-party counter; see includes/page_views.php) ───
+
+CREATE TABLE IF NOT EXISTS page_views (
+  view_date DATE NOT NULL,
+  path VARCHAR(190) NOT NULL,
+  referrer_host VARCHAR(100) NOT NULL DEFAULT '' COMMENT 'Referring site name only; empty for direct or internal',
+  views INT UNSIGNED NOT NULL DEFAULT 0,
+  PRIMARY KEY (view_date, path, referrer_host),
+  KEY idx_page_views_date (view_date)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
