@@ -24,7 +24,7 @@ function load_figures(): array
     'Social tariffs & broadband affordability' => [
         [
             'claim'   => 'Ofcom has no power to require broadband providers to offer social tariffs',
-            'used_on' => [['label' => 'Who is acting?', 'href' => '/accountability'], ['label' => 'News', 'href' => '/news-item?slug=ofcom-letter-social-tariffs-voluntary-limits']],
+            'used_on' => [['label' => 'Who is acting?', 'href' => '/accountability'], ['label' => 'News', 'href' => '/news-item?slug=ofcom-letter-social-tariffs-voluntary-limits'], ['label' => 'Press', 'href' => '/press']],
             'source'  => 'Ofcom — letter to the UK Government on broadband affordability and social tariffs',
             'url'     => 'https://www.ofcom.org.uk/siteassets/resources/documents/about-ofcom/public-correspondence/2026/letter-to-dcms-on-broadband-affordability-and-social-tariffs.pdf',
             'date'    => '19 Nov 2026',
@@ -33,7 +33,7 @@ function load_figures(): array
         ],
         [
             'claim'   => 'Social tariffs start from around £12.50 a month and run to about £25 for faster speeds; BT\'s Home Essentials (67 Mbit/s) has risen from £20 a month in 2021 to £25',
-            'used_on' => [['label' => 'Get help', 'href' => '/get-help'], ['label' => 'Home', 'href' => '/'], ['label' => 'News', 'href' => '/news-item?slug=ofcom-letter-social-tariffs-voluntary-limits']],
+            'used_on' => [['label' => 'Get help', 'href' => '/get-help'], ['label' => 'Home', 'href' => '/'], ['label' => 'News', 'href' => '/news-item?slug=ofcom-letter-social-tariffs-voluntary-limits'], ['label' => 'Press', 'href' => '/press']],
             'source'  => 'Ofcom — letter to the UK Government on broadband affordability and social tariffs',
             'url'     => 'https://www.ofcom.org.uk/siteassets/resources/documents/about-ofcom/public-correspondence/2026/letter-to-dcms-on-broadband-affordability-and-social-tariffs.pdf',
             'date'    => '19 Nov 2026',
@@ -42,7 +42,7 @@ function load_figures(): array
         ],
         [
             'claim'   => 'Around 30 providers offer a social tariff (three in 2020); only around a third (34%) of eligible customers are aware of them and fewer than 10% take one up; Ofcom has no power to require providers to offer them',
-            'used_on' => [['label' => 'News', 'href' => '/news-item?slug=ofcom-letter-social-tariffs-voluntary-limits']],
+            'used_on' => [['label' => 'News', 'href' => '/news-item?slug=ofcom-letter-social-tariffs-voluntary-limits'], ['label' => 'Press', 'href' => '/press']],
             'source'  => 'Ofcom — letter to the UK Government on broadband affordability and social tariffs',
             'url'     => 'https://www.ofcom.org.uk/siteassets/resources/documents/about-ofcom/public-correspondence/2026/letter-to-dcms-on-broadband-affordability-and-social-tariffs.pdf',
             'date'    => '19 Nov 2026',
@@ -97,7 +97,7 @@ function load_figures(): array
     'Scottish broadband coverage (R100)' => [
         [
             'claim'   => 'Full fibre reaches 78% of homes in Scotland and gigabit-capable broadband 86% (July 2026); gigabit coverage is 92% in urban areas and 60% in rural areas; 45,000 premises cannot get a decent (10 Mbps) fixed-line connection, around 9,000 once fixed wireless is counted; 70% of Scotland\'s landmass has 4G from all four networks',
-            'used_on' => [['label' => 'News', 'href' => '/news-item?slug=ofcom-connected-nations-2026-scotland']],
+            'used_on' => [['label' => 'News', 'href' => '/news-item?slug=ofcom-connected-nations-2026-scotland'], ['label' => 'Press', 'href' => '/press']],
             'source'  => 'Ofcom — Connected Nations 2026: Scotland report',
             'url'     => 'https://www.ofcom.org.uk/phones-and-broadband/coverage-and-speeds/connected-nations-2026/nations-reports-2026',
             'date'    => '1 Dec 2026 (data July 2026)',
@@ -105,7 +105,7 @@ function load_figures(): array
         ],
         [
             'claim'   => 'Gigabit-capable coverage by council area ranges from 97% (Renfrewshire) to 20% (Shetland Islands); Orkney Islands 33%, Argyll and Bute 30%, Na h-Eileanan Siar 25% (July 2026)',
-            'used_on' => [['label' => 'Your council', 'href' => '/councils'], ['label' => 'WiFi map', 'href' => '/wifi-map'], ['label' => 'News', 'href' => '/news-item?slug=ofcom-connected-nations-2026-scotland']],
+            'used_on' => [['label' => 'Your council', 'href' => '/councils'], ['label' => 'WiFi map', 'href' => '/wifi-map'], ['label' => 'News', 'href' => '/news-item?slug=ofcom-connected-nations-2026-scotland'], ['label' => 'Press', 'href' => '/press']],
             'source'  => 'Ofcom — Connected Nations 2026, fixed broadband coverage, local authority data',
             'url'     => 'https://www.ofcom.org.uk/phones-and-broadband/coverage-and-speeds/connected-nations-2026/data-downloads-2026',
             'date'    => '1 Dec 2026 (data July 2026)',

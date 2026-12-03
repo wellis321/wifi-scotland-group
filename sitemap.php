@@ -19,6 +19,7 @@ $today = date('Y-m-d');
 $static = [
     ['/',                     '1.0', 'weekly'],
     ['/about',                '0.8', 'monthly'],
+    ['/press',                '0.7', 'weekly'],
     ['/landscape',            '0.8', 'monthly'],
     ['/becoming-an-organisation', '0.7', 'monthly'],
     ['/why-it-matters',       '0.8', 'monthly'],

@@ -91,6 +91,7 @@ $navStructure = [
             ['id' => 'about',                'href' => '/about',                    'label' => 'About WIRES'],
             ['id' => 'landscape',            'href' => '/landscape',                'label' => 'Why WIRES exists'],
             ['id' => 'becomingorganisation', 'href' => '/becoming-an-organisation', 'label' => 'Becoming an organisation'],
+            ['id' => 'press',                'href' => '/press',                    'label' => 'Press and media'],
             ['id' => 'corrections',          'href' => '/corrections',              'label' => 'Corrections'],
         ],
     ],

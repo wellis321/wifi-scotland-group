@@ -4612,3 +4612,22 @@ html.js .fade-up.is-visible {
 .page-toc a { font-weight: 700; }
 .page-toc__count { color: var(--muted); font-size: 0.85rem; }
 .prose h2[id] { scroll-margin-top: 6rem; }
+
+
+/* ─── Press page ────────────────────────────────────────────────────────── */
+.press-note {
+    margin: 2.5rem 0;
+    padding: 1.25rem 0 0.5rem;
+    border-top: 6px solid var(--ink);
+    border-bottom: 1px solid var(--line);
+}
+.prose .press-note > * { margin-left: 0; margin-right: 0; }
+.prose .press-note__meta {
+    margin: 0 0 0.5rem;
+    font-size: 0.85rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--muted);
+}
+.prose .press-note h2 { margin-top: 0; }
