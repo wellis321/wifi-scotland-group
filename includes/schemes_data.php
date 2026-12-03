@@ -28,7 +28,7 @@ function load_schemes(): array
             'name'         => 'Social tariffs — cheaper broadband for people on benefits',
             'summary'      => 'Major broadband providers offer significantly cheaper deals for people receiving Universal Credit and other qualifying benefits. Around 532,000 of the 6.2 million qualifying UK households use one — roughly 1 in 12. Around 7 in 10 people on benefits have never heard that social tariffs exist.',
             'who'          => 'People claiming Universal Credit, Pension Credit, Employment and Support Allowance, Jobseeker\'s Allowance, or Income Support. Each provider has its own qualifying list — check directly with them.',
-            'what'         => 'Broadband packages from around £12.50–£20 per month with no mid-contract price rises and no exit fees. BT Home Essentials, Virgin Media Essential, Sky Broadband Basics, and Community Fibre all offer versions.',
+            'what'         => 'Broadband packages from around £12.50 a month, rising to about £25 for faster speeds, with no mid-contract price rises and no exit fees. BT Home Essentials, Virgin Media Essential, Sky Broadband Basics, and Community Fibre all offer versions. Prices change, so check the provider\'s own page.',
             'how'          => 'Check which providers cover your address on the Ofcom page below, confirm your benefit, and contact the provider. You do not need to wait for your current contract to end.',
             'url'          => 'https://www.ofcom.org.uk/phones-and-broadband/saving-money/social-tariffs',
             'source_label' => 'Ofcom: social tariffs guide',

@@ -81,7 +81,7 @@ require_once __DIR__ . '/includes/header.php';
 
             <div class="quick-answer">
                 <h3>Can I get cheap broadband on Universal Credit?</h3>
-                <p><strong>Yes.</strong> Most big providers offer a <em>social tariff</em>: home broadband for around £12.50 to £20 a month, with no exit fees and no mid-contract price rises. You qualify if you get Universal Credit, Pension Credit, Employment and Support Allowance, Jobseeker's Allowance or Income Support. You don't have to wait for your current contract to end. Only about 1 in 12 households who qualify use one. <a href="#social-tariffs">How to get a social tariff &rarr;</a></p>
+                <p><strong>Yes.</strong> Most big providers offer a <em>social tariff</em>: home broadband from around £12.50 a month, up to about £25 for faster speeds, with no exit fees and no mid-contract price rises. You qualify if you get Universal Credit, Pension Credit, Employment and Support Allowance, Jobseeker's Allowance or Income Support. You don't have to wait for your current contract to end. Fewer than 1 in 10 households who qualify use one. <a href="#social-tariffs">How to get a social tariff &rarr;</a></p>
             </div>
 
             <div class="quick-answer">

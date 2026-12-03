@@ -106,7 +106,7 @@
         '</dd></div>',
       '<div><dt>Data as of</dt><dd>' + escapeHtml(row.last_updated || '—') + '</dd></div>',
       '</dl>',
-      '<p class="wifi-map-detail-foot">Source: <a href="https://www.ofcom.org.uk/phones-and-broadband/coverage-and-speeds/connected-nations-20252/data-downloads-2025" rel="noopener noreferrer" target="_blank">Ofcom Connected Nations</a>, fixed broadband coverage data, July 2025. The 1&ndash;5 map ranking and colour shading are WIRES\' own, based on Gigabit-capable coverage — not an Ofcom figure.</p>',
+      '<p class="wifi-map-detail-foot">Source: <a href="https://www.ofcom.org.uk/phones-and-broadband/coverage-and-speeds/connected-nations-2026/data-downloads-2026" rel="noopener noreferrer" target="_blank">Ofcom Connected Nations</a>, fixed broadband coverage data, July 2026. The 1&ndash;5 map ranking and colour shading are WIRES\' own, based on Gigabit-capable coverage — not an Ofcom figure.</p>',
     ];
 
     detailBody.innerHTML = lines.join('');

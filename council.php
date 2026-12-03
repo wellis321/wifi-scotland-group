@@ -128,7 +128,7 @@ require_once __DIR__ . '/includes/header.php';
                     <dd><?= e(number_format((float) $coverage['superfast_pct'], 1)) ?>%</dd>
                 </div>
                 <div class="record-row">
-                    <dt>Can't get 10 Mbps, the speed everyone has a legal right to request</dt>
+                    <dt>Can't get a decent connection (10 Mbps) from any fixed or wireless network</dt>
                     <dd><?= e(number_format((float) $coverage['below_uso_pct'], 1)) ?>%</dd>
                 </div>
             </dl>

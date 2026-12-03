@@ -25,7 +25,7 @@ require_once __DIR__ . '/includes/header.php';
         <h1>Connectivity across Scotland</h1>
         <p>
             Explore Scotland's 32 council areas and see how broadband coverage and connectivity vary across the country,
-            using Ofcom's own published coverage data (July 2025). The shading is WIRES' own ranking, based on real
+            using Ofcom's own published coverage data (July 2026). The shading is WIRES' own ranking, based on real
             Gigabit-capable coverage — darker means better connected. Click any area for the full figures.
         </p>
     </div>

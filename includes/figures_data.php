@@ -23,6 +23,23 @@ function load_figures(): array
     return [
     'Social tariffs & broadband affordability' => [
         [
+            'claim'   => 'Social tariffs start from around £12.50 a month and run to about £25 for faster speeds; BT\'s Home Essentials (67 Mbit/s) has risen from £20 a month in 2021 to £25',
+            'used_on' => [['label' => 'Get help', 'href' => '/get-help'], ['label' => 'Home', 'href' => '/'], ['label' => 'News', 'href' => '/news-item?slug=ofcom-letter-social-tariffs-voluntary-limits']],
+            'source'  => 'Ofcom — letter to the UK Government on broadband affordability and social tariffs',
+            'url'     => 'https://www.ofcom.org.uk/siteassets/resources/documents/about-ofcom/public-correspondence/2026/letter-to-dcms-on-broadband-affordability-and-social-tariffs.pdf',
+            'date'    => '19 Nov 2026',
+            'note'    => 'Corrected: the help page and homepage gave the range as "£12.50–£20 a month". Ofcom\'s letter states that BT\'s 67 Mbit/s social tariff is now £25, so the top of the range was out of date. Corrected on 3 Dec 2026. The £12.50 starting price (Virgin Media Essential Broadband) was last checked in July 2026 and should be re-checked.',
+            'corrected_on' => '2026-12-03',
+        ],
+        [
+            'claim'   => 'Around 30 providers offer a social tariff (three in 2020); only around a third (34%) of eligible customers are aware of them and fewer than 10% take one up; Ofcom has no power to require providers to offer them',
+            'used_on' => [['label' => 'News', 'href' => '/news-item?slug=ofcom-letter-social-tariffs-voluntary-limits']],
+            'source'  => 'Ofcom — letter to the UK Government on broadband affordability and social tariffs',
+            'url'     => 'https://www.ofcom.org.uk/siteassets/resources/documents/about-ofcom/public-correspondence/2026/letter-to-dcms-on-broadband-affordability-and-social-tariffs.pdf',
+            'date'    => '19 Nov 2026',
+            'note'    => 'Quoted directly from the letter, from Natalie Black (Group Director, Infrastructure and Connectivity) to Ian Murray MP.',
+        ],
+        [
             'claim'   => '1 in 12 qualifying UK households (≈532,000 of 6.2m) use a social tariff',
             'used_on' => [['label' => 'Home', 'href' => '/'], ['label' => 'Why it matters', 'href' => '/why-it-matters'], ['label' => 'Get help', 'href' => '/get-help'], ['label' => 'Who is acting?', 'href' => '/accountability'], ['label' => 'News', 'href' => '/news']],
             'source'  => 'Ofcom — Pricing and consumer engagement 2025',
@@ -37,7 +54,7 @@ function load_figures(): array
             'source'  => 'Ofcom — Pricing and consumer engagement 2025',
             'url'     => 'https://www.ofcom.org.uk/phones-and-broadband/bills-and-charges/pricing-and-consumer-engagement',
             'date'    => 'Feb 2026 (survey data Oct 2025)',
-            'note'    => 'Corrected from a previously-published 55% — that number didn\'t match any Ofcom awareness-tracking wave. Ofcom\'s own series has moved 84% → 69% → 53% → 69% → 70% since 2022, so re-check this one every time Ofcom publishes.',
+            'note'    => 'Corrected from a previously-published 55% — that number didn\'t match any Ofcom awareness-tracking wave. Ofcom\'s own series has moved 84% → 69% → 53% → 69% → 70% since 2022, so re-check this one every time Ofcom publishes. Update, 3 Dec 2026: Ofcom\'s letter to the UK Government of 19 November 2026 gives a newer figure, "only around a third (34%) are aware of social tariffs", which would make it about 66% unaware. The 70% here is still what the cited report says, so it stands until Ofcom publishes the next full report.',
             'corrected_on' => '2026-08-01',
         ],
         [
@@ -69,6 +86,22 @@ function load_figures(): array
         ],
     ],
     'Scottish broadband coverage (R100)' => [
+        [
+            'claim'   => 'Full fibre reaches 78% of homes in Scotland and gigabit-capable broadband 86% (July 2026); gigabit coverage is 92% in urban areas and 60% in rural areas; 45,000 premises cannot get a decent (10 Mbps) fixed-line connection, around 9,000 once fixed wireless is counted; 70% of Scotland\'s landmass has 4G from all four networks',
+            'used_on' => [['label' => 'News', 'href' => '/news-item?slug=ofcom-connected-nations-2026-scotland']],
+            'source'  => 'Ofcom — Connected Nations 2026: Scotland report',
+            'url'     => 'https://www.ofcom.org.uk/phones-and-broadband/coverage-and-speeds/connected-nations-2026/nations-reports-2026',
+            'date'    => '1 Dec 2026 (data July 2026)',
+            'note'    => 'Checked against the published report. These headline figures are for residential premises. The report also gives Starlink\'s cheapest home package as "starts at £40/month" and the USO price threshold as £59.60 a month.',
+        ],
+        [
+            'claim'   => 'Gigabit-capable coverage by council area ranges from 97% (Renfrewshire) to 20% (Shetland Islands); Orkney Islands 33%, Argyll and Bute 30%, Na h-Eileanan Siar 25% (July 2026)',
+            'used_on' => [['label' => 'Your council', 'href' => '/councils'], ['label' => 'WiFi map', 'href' => '/wifi-map'], ['label' => 'News', 'href' => '/news-item?slug=ofcom-connected-nations-2026-scotland']],
+            'source'  => 'Ofcom — Connected Nations 2026, fixed broadband coverage, local authority data',
+            'url'     => 'https://www.ofcom.org.uk/phones-and-broadband/coverage-and-speeds/connected-nations-2026/data-downloads-2026',
+            'date'    => '1 Dec 2026 (data July 2026)',
+            'note'    => 'From Ofcom\'s file 202607_fixed_laua_coverage_r1.csv, which counts all premises (homes and businesses), so these differ slightly from the residential-only tables in the report. The council pages and map were updated from the July 2025 figures to these on 3 Dec 2026. The 1–5 colour banding on the map is our own.',
+        ],
         [
             'claim'   => 'Ofcom\'s Telecoms Access Review 2026-31 set the full-fibre repair standard for "Area 3" (places with no realistic prospect of a rival network) at 81% of repairs within one working day and 96% within 11 working days; Consumer Scotland had asked for 83% and 98%. More than 30% of Scottish postcodes are in Area 3, against 18% across the UK',
             'used_on' => [['label' => 'News: Ofcom\'s rural repair target', 'href' => '/news-item?slug=ofcom-telecoms-access-review-rural-repair-target']],

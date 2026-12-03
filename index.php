@@ -199,7 +199,7 @@ require_once __DIR__ . '/includes/header.php';
                     <p class="info-card__sub">Cheaper broadband for people on benefits</p>
                 </div>
                 <div class="info-card__body">
-                    <p>&pound;12.50&ndash;&pound;20/month broadband if you're on Universal Credit or another qualifying benefit. No paper proof needed — just ask your provider.</p>
+                    <p>Broadband from around &pound;12.50 a month if you're on Universal Credit or another qualifying benefit. No paper proof needed — just ask your provider.</p>
                     <p><a class="btn btn-primary btn-sm" href="/get-help#social-tariffs">Check if you qualify &rarr;</a></p>
                 </div>
             </div>

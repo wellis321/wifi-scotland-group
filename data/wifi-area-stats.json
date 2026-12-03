@@ -1,332 +1,332 @@
 {
-    "meta": {
-        "version": 2,
-        "data_quality": "official",
-        "source": "Ofcom Connected Nations — Fixed broadband coverage, local authority data, July 2025 (published 19 Nov 2025)",
-        "source_url": "https://www.ofcom.org.uk/phones-and-broadband/coverage-and-speeds/connected-nations-20252/data-downloads-2025",
-        "licence": "Open Government Licence v3.0",
-        "description": "Real per-council fixed broadband coverage statistics from Ofcom's own published open data. connectivity_index/label is WIRES' own ranking derived from Gigabit-capable coverage, not an Ofcom figure itself. Council codes normalised to the pre-2019-reissue S12 codes used by data/scotland-council-areas.min.geojson (affects Fife, Glasgow City, North Lanarkshire, Perth and Kinross)."
+  "meta": {
+    "version": 3,
+    "data_quality": "official",
+    "source": "Ofcom Connected Nations 2026 — Fixed broadband coverage, local authority data, July 2026 (published 1 Dec 2026)",
+    "source_url": "https://www.ofcom.org.uk/phones-and-broadband/coverage-and-speeds/connected-nations-2026/data-downloads-2026",
+    "licence": "Open Government Licence v3.0",
+    "description": "Per-council fixed broadband coverage (all premises) from Ofcom's published open data, file 202607_fixed_laua_coverage_r1.csv. below_uso_pct is Ofcom's '% of premises unable to receive decent broadband from fixed or FWA' (decent = 10 Mbit/s down, 1 Mbit/s up). connectivity_index/label is WIRES' own banding of gigabit coverage, not an Ofcom figure: 90%+ Higher, 77%+ Above average, 60%+ Average, 40%+ Below average, under 40% Lower. Council codes normalised to the pre-2019-reissue S12 codes used by data/scotland-council-areas.min.geojson (affects Fife, Glasgow City, North Lanarkshire, Perth and Kinross)."
+  },
+  "by_code": {
+    "S12000033": {
+      "name": "Aberdeen City",
+      "connectivity_index": 5,
+      "connectivity_label": "Higher",
+      "gigabit_pct": 93.9,
+      "full_fibre_pct": 93.9,
+      "superfast_pct": 98.5,
+      "below_uso_pct": 0.0,
+      "last_updated": "2026-07-01"
     },
-    "by_code": {
-        "S12000033": {
-            "name": "Aberdeen City",
-            "connectivity_index": 5,
-            "connectivity_label": "Higher",
-            "gigabit_pct": 91.8,
-            "full_fibre_pct": 91.8,
-            "superfast_pct": 98.3,
-            "below_uso_pct": 0.0,
-            "last_updated": "2025-07-01"
-        },
-        "S12000034": {
-            "name": "Aberdeenshire",
-            "connectivity_index": 2,
-            "connectivity_label": "Below average",
-            "gigabit_pct": 43.4,
-            "full_fibre_pct": 43.4,
-            "superfast_pct": 89.9,
-            "below_uso_pct": 1.6,
-            "last_updated": "2025-07-01"
-        },
-        "S12000041": {
-            "name": "Angus",
-            "connectivity_index": 2,
-            "connectivity_label": "Below average",
-            "gigabit_pct": 58.6,
-            "full_fibre_pct": 50.2,
-            "superfast_pct": 90.3,
-            "below_uso_pct": 1.1,
-            "last_updated": "2025-07-01"
-        },
-        "S12000035": {
-            "name": "Argyll and Bute",
-            "connectivity_index": 1,
-            "connectivity_label": "Lower",
-            "gigabit_pct": 21.1,
-            "full_fibre_pct": 21.1,
-            "superfast_pct": 87.5,
-            "below_uso_pct": 2.2,
-            "last_updated": "2025-07-01"
-        },
-        "S12000036": {
-            "name": "City of Edinburgh",
-            "connectivity_index": 5,
-            "connectivity_label": "Higher",
-            "gigabit_pct": 92.2,
-            "full_fibre_pct": 83.0,
-            "superfast_pct": 98.3,
-            "below_uso_pct": 0.0,
-            "last_updated": "2025-07-01"
-        },
-        "S12000005": {
-            "name": "Clackmannanshire",
-            "connectivity_index": 4,
-            "connectivity_label": "Above average",
-            "gigabit_pct": 85.3,
-            "full_fibre_pct": 85.3,
-            "superfast_pct": 98.7,
-            "below_uso_pct": 0.1,
-            "last_updated": "2025-07-01"
-        },
-        "S12000006": {
-            "name": "Dumfries and Galloway",
-            "connectivity_index": 2,
-            "connectivity_label": "Below average",
-            "gigabit_pct": 51.8,
-            "full_fibre_pct": 51.8,
-            "superfast_pct": 96.4,
-            "below_uso_pct": 0.4,
-            "last_updated": "2025-07-01"
-        },
-        "S12000042": {
-            "name": "Dundee City",
-            "connectivity_index": 5,
-            "connectivity_label": "Higher",
-            "gigabit_pct": 93.9,
-            "full_fibre_pct": 84.4,
-            "superfast_pct": 99.1,
-            "below_uso_pct": 0.0,
-            "last_updated": "2025-07-01"
-        },
-        "S12000008": {
-            "name": "East Ayrshire",
-            "connectivity_index": 4,
-            "connectivity_label": "Above average",
-            "gigabit_pct": 78.0,
-            "full_fibre_pct": 75.3,
-            "superfast_pct": 98.5,
-            "below_uso_pct": 0.1,
-            "last_updated": "2025-07-01"
-        },
-        "S12000045": {
-            "name": "East Dunbartonshire",
-            "connectivity_index": 5,
-            "connectivity_label": "Higher",
-            "gigabit_pct": 91.7,
-            "full_fibre_pct": 75.1,
-            "superfast_pct": 98.1,
-            "below_uso_pct": 0.0,
-            "last_updated": "2025-07-01"
-        },
-        "S12000010": {
-            "name": "East Lothian",
-            "connectivity_index": 4,
-            "connectivity_label": "Above average",
-            "gigabit_pct": 86.3,
-            "full_fibre_pct": 86.3,
-            "superfast_pct": 96.0,
-            "below_uso_pct": 0.2,
-            "last_updated": "2025-07-01"
-        },
-        "S12000011": {
-            "name": "East Renfrewshire",
-            "connectivity_index": 5,
-            "connectivity_label": "Higher",
-            "gigabit_pct": 94.6,
-            "full_fibre_pct": 87.8,
-            "superfast_pct": 98.5,
-            "below_uso_pct": 0.1,
-            "last_updated": "2025-07-01"
-        },
-        "S12000013": {
-            "name": "Eilean Siar",
-            "connectivity_index": 1,
-            "connectivity_label": "Lower",
-            "gigabit_pct": 10.3,
-            "full_fibre_pct": 10.3,
-            "superfast_pct": 79.9,
-            "below_uso_pct": 2.8,
-            "last_updated": "2025-07-01"
-        },
-        "S12000014": {
-            "name": "Falkirk",
-            "connectivity_index": 5,
-            "connectivity_label": "Higher",
-            "gigabit_pct": 93.3,
-            "full_fibre_pct": 65.3,
-            "superfast_pct": 98.6,
-            "below_uso_pct": 0.1,
-            "last_updated": "2025-07-01"
-        },
-        "S12000015": {
-            "name": "Fife",
-            "connectivity_index": 4,
-            "connectivity_label": "Above average",
-            "gigabit_pct": 80.9,
-            "full_fibre_pct": 67.8,
-            "superfast_pct": 98.4,
-            "below_uso_pct": 0.1,
-            "last_updated": "2025-07-01"
-        },
-        "S12000046": {
-            "name": "Glasgow City",
-            "connectivity_index": 5,
-            "connectivity_label": "Higher",
-            "gigabit_pct": 94.6,
-            "full_fibre_pct": 91.5,
-            "superfast_pct": 98.5,
-            "below_uso_pct": 0.0,
-            "last_updated": "2025-07-01"
-        },
-        "S12000017": {
-            "name": "Highland",
-            "connectivity_index": 3,
-            "connectivity_label": "Average",
-            "gigabit_pct": 60.2,
-            "full_fibre_pct": 60.2,
-            "superfast_pct": 85.1,
-            "below_uso_pct": 1.6,
-            "last_updated": "2025-07-01"
-        },
-        "S12000018": {
-            "name": "Inverclyde",
-            "connectivity_index": 4,
-            "connectivity_label": "Above average",
-            "gigabit_pct": 78.6,
-            "full_fibre_pct": 48.9,
-            "superfast_pct": 98.1,
-            "below_uso_pct": 0.0,
-            "last_updated": "2025-07-01"
-        },
-        "S12000019": {
-            "name": "Midlothian",
-            "connectivity_index": 5,
-            "connectivity_label": "Higher",
-            "gigabit_pct": 90.6,
-            "full_fibre_pct": 90.6,
-            "superfast_pct": 98.9,
-            "below_uso_pct": 0.1,
-            "last_updated": "2025-07-01"
-        },
-        "S12000020": {
-            "name": "Moray",
-            "connectivity_index": 2,
-            "connectivity_label": "Below average",
-            "gigabit_pct": 59.7,
-            "full_fibre_pct": 59.7,
-            "superfast_pct": 92.2,
-            "below_uso_pct": 1.3,
-            "last_updated": "2025-07-01"
-        },
-        "S12000021": {
-            "name": "North Ayrshire",
-            "connectivity_index": 4,
-            "connectivity_label": "Above average",
-            "gigabit_pct": 79.0,
-            "full_fibre_pct": 72.1,
-            "superfast_pct": 98.0,
-            "below_uso_pct": 0.1,
-            "last_updated": "2025-07-01"
-        },
-        "S12000044": {
-            "name": "North Lanarkshire",
-            "connectivity_index": 5,
-            "connectivity_label": "Higher",
-            "gigabit_pct": 91.7,
-            "full_fibre_pct": 63.8,
-            "superfast_pct": 98.5,
-            "below_uso_pct": 0.1,
-            "last_updated": "2025-07-01"
-        },
-        "S12000023": {
-            "name": "Orkney Islands",
-            "connectivity_index": 1,
-            "connectivity_label": "Lower",
-            "gigabit_pct": 24.9,
-            "full_fibre_pct": 24.9,
-            "superfast_pct": 83.6,
-            "below_uso_pct": 2.6,
-            "last_updated": "2025-07-01"
-        },
-        "S12000024": {
-            "name": "Perth and Kinross",
-            "connectivity_index": 2,
-            "connectivity_label": "Below average",
-            "gigabit_pct": 51.4,
-            "full_fibre_pct": 32.8,
-            "superfast_pct": 91.4,
-            "below_uso_pct": 0.9,
-            "last_updated": "2025-07-01"
-        },
-        "S12000038": {
-            "name": "Renfrewshire",
-            "connectivity_index": 5,
-            "connectivity_label": "Higher",
-            "gigabit_pct": 95.7,
-            "full_fibre_pct": 90.7,
-            "superfast_pct": 99.2,
-            "below_uso_pct": 0.0,
-            "last_updated": "2025-07-01"
-        },
-        "S12000026": {
-            "name": "Scottish Borders",
-            "connectivity_index": 3,
-            "connectivity_label": "Average",
-            "gigabit_pct": 68.3,
-            "full_fibre_pct": 68.3,
-            "superfast_pct": 97.4,
-            "below_uso_pct": 0.4,
-            "last_updated": "2025-07-01"
-        },
-        "S12000027": {
-            "name": "Shetland Islands",
-            "connectivity_index": 1,
-            "connectivity_label": "Lower",
-            "gigabit_pct": 17.2,
-            "full_fibre_pct": 17.2,
-            "superfast_pct": 84.7,
-            "below_uso_pct": 2.1,
-            "last_updated": "2025-07-01"
-        },
-        "S12000028": {
-            "name": "South Ayrshire",
-            "connectivity_index": 4,
-            "connectivity_label": "Above average",
-            "gigabit_pct": 79.9,
-            "full_fibre_pct": 67.9,
-            "superfast_pct": 98.5,
-            "below_uso_pct": 0.1,
-            "last_updated": "2025-07-01"
-        },
-        "S12000029": {
-            "name": "South Lanarkshire",
-            "connectivity_index": 4,
-            "connectivity_label": "Above average",
-            "gigabit_pct": 88.1,
-            "full_fibre_pct": 62.6,
-            "superfast_pct": 98.7,
-            "below_uso_pct": 0.0,
-            "last_updated": "2025-07-01"
-        },
-        "S12000030": {
-            "name": "Stirling",
-            "connectivity_index": 3,
-            "connectivity_label": "Average",
-            "gigabit_pct": 74.4,
-            "full_fibre_pct": 74.4,
-            "superfast_pct": 96.2,
-            "below_uso_pct": 0.5,
-            "last_updated": "2025-07-01"
-        },
-        "S12000039": {
-            "name": "West Dunbartonshire",
-            "connectivity_index": 5,
-            "connectivity_label": "Higher",
-            "gigabit_pct": 90.8,
-            "full_fibre_pct": 43.5,
-            "superfast_pct": 99.2,
-            "below_uso_pct": 0.1,
-            "last_updated": "2025-07-01"
-        },
-        "S12000040": {
-            "name": "West Lothian",
-            "connectivity_index": 5,
-            "connectivity_label": "Higher",
-            "gigabit_pct": 90.4,
-            "full_fibre_pct": 75.8,
-            "superfast_pct": 98.5,
-            "below_uso_pct": 0.1,
-            "last_updated": "2025-07-01"
-        }
+    "S12000034": {
+      "name": "Aberdeenshire",
+      "connectivity_index": 2,
+      "connectivity_label": "Below average",
+      "gigabit_pct": 54.5,
+      "full_fibre_pct": 54.5,
+      "superfast_pct": 92.4,
+      "below_uso_pct": 1.2,
+      "last_updated": "2026-07-01"
+    },
+    "S12000041": {
+      "name": "Angus",
+      "connectivity_index": 3,
+      "connectivity_label": "Average",
+      "gigabit_pct": 71.6,
+      "full_fibre_pct": 63.6,
+      "superfast_pct": 91.4,
+      "below_uso_pct": 0.9,
+      "last_updated": "2026-07-01"
+    },
+    "S12000035": {
+      "name": "Argyll and Bute",
+      "connectivity_index": 1,
+      "connectivity_label": "Lower",
+      "gigabit_pct": 30.3,
+      "full_fibre_pct": 30.3,
+      "superfast_pct": 88.2,
+      "below_uso_pct": 2.1,
+      "last_updated": "2026-07-01"
+    },
+    "S12000036": {
+      "name": "City of Edinburgh",
+      "connectivity_index": 5,
+      "connectivity_label": "Higher",
+      "gigabit_pct": 94.2,
+      "full_fibre_pct": 86.4,
+      "superfast_pct": 98.8,
+      "below_uso_pct": 0.0,
+      "last_updated": "2026-07-01"
+    },
+    "S12000005": {
+      "name": "Clackmannanshire",
+      "connectivity_index": 4,
+      "connectivity_label": "Above average",
+      "gigabit_pct": 87.9,
+      "full_fibre_pct": 87.9,
+      "superfast_pct": 99.4,
+      "below_uso_pct": 0.0,
+      "last_updated": "2026-07-01"
+    },
+    "S12000006": {
+      "name": "Dumfries and Galloway",
+      "connectivity_index": 3,
+      "connectivity_label": "Average",
+      "gigabit_pct": 69.6,
+      "full_fibre_pct": 69.6,
+      "superfast_pct": 97.5,
+      "below_uso_pct": 0.3,
+      "last_updated": "2026-07-01"
+    },
+    "S12000042": {
+      "name": "Dundee City",
+      "connectivity_index": 5,
+      "connectivity_label": "Higher",
+      "gigabit_pct": 95.9,
+      "full_fibre_pct": 87.3,
+      "superfast_pct": 99.5,
+      "below_uso_pct": 0.0,
+      "last_updated": "2026-07-01"
+    },
+    "S12000008": {
+      "name": "East Ayrshire",
+      "connectivity_index": 4,
+      "connectivity_label": "Above average",
+      "gigabit_pct": 83.5,
+      "full_fibre_pct": 81.0,
+      "superfast_pct": 98.8,
+      "below_uso_pct": 0.1,
+      "last_updated": "2026-07-01"
+    },
+    "S12000045": {
+      "name": "East Dunbartonshire",
+      "connectivity_index": 5,
+      "connectivity_label": "Higher",
+      "gigabit_pct": 93.3,
+      "full_fibre_pct": 77.1,
+      "superfast_pct": 98.7,
+      "below_uso_pct": 0.0,
+      "last_updated": "2026-07-01"
+    },
+    "S12000010": {
+      "name": "East Lothian",
+      "connectivity_index": 4,
+      "connectivity_label": "Above average",
+      "gigabit_pct": 88.7,
+      "full_fibre_pct": 88.7,
+      "superfast_pct": 96.7,
+      "below_uso_pct": 0.1,
+      "last_updated": "2026-07-01"
+    },
+    "S12000011": {
+      "name": "East Renfrewshire",
+      "connectivity_index": 5,
+      "connectivity_label": "Higher",
+      "gigabit_pct": 96.2,
+      "full_fibre_pct": 91.6,
+      "superfast_pct": 99.0,
+      "below_uso_pct": 0.1,
+      "last_updated": "2026-07-01"
+    },
+    "S12000013": {
+      "name": "Eilean Siar",
+      "connectivity_index": 1,
+      "connectivity_label": "Lower",
+      "gigabit_pct": 25.3,
+      "full_fibre_pct": 25.3,
+      "superfast_pct": 81.5,
+      "below_uso_pct": 2.4,
+      "last_updated": "2026-07-01"
+    },
+    "S12000014": {
+      "name": "Falkirk",
+      "connectivity_index": 5,
+      "connectivity_label": "Higher",
+      "gigabit_pct": 95.3,
+      "full_fibre_pct": 74.4,
+      "superfast_pct": 99.0,
+      "below_uso_pct": 0.0,
+      "last_updated": "2026-07-01"
+    },
+    "S12000015": {
+      "name": "Fife",
+      "connectivity_index": 4,
+      "connectivity_label": "Above average",
+      "gigabit_pct": 85.5,
+      "full_fibre_pct": 77.1,
+      "superfast_pct": 98.8,
+      "below_uso_pct": 0.1,
+      "last_updated": "2026-07-01"
+    },
+    "S12000046": {
+      "name": "Glasgow City",
+      "connectivity_index": 5,
+      "connectivity_label": "Higher",
+      "gigabit_pct": 96.2,
+      "full_fibre_pct": 93.4,
+      "superfast_pct": 98.8,
+      "below_uso_pct": 0.0,
+      "last_updated": "2026-07-01"
+    },
+    "S12000017": {
+      "name": "Highland",
+      "connectivity_index": 3,
+      "connectivity_label": "Average",
+      "gigabit_pct": 65.3,
+      "full_fibre_pct": 65.3,
+      "superfast_pct": 86.5,
+      "below_uso_pct": 1.5,
+      "last_updated": "2026-07-01"
+    },
+    "S12000018": {
+      "name": "Inverclyde",
+      "connectivity_index": 4,
+      "connectivity_label": "Above average",
+      "gigabit_pct": 88.5,
+      "full_fibre_pct": 63.2,
+      "superfast_pct": 98.9,
+      "below_uso_pct": 0.0,
+      "last_updated": "2026-07-01"
+    },
+    "S12000019": {
+      "name": "Midlothian",
+      "connectivity_index": 5,
+      "connectivity_label": "Higher",
+      "gigabit_pct": 93.7,
+      "full_fibre_pct": 93.7,
+      "superfast_pct": 99.0,
+      "below_uso_pct": 0.2,
+      "last_updated": "2026-07-01"
+    },
+    "S12000020": {
+      "name": "Moray",
+      "connectivity_index": 3,
+      "connectivity_label": "Average",
+      "gigabit_pct": 65.4,
+      "full_fibre_pct": 65.4,
+      "superfast_pct": 93.7,
+      "below_uso_pct": 0.9,
+      "last_updated": "2026-07-01"
+    },
+    "S12000021": {
+      "name": "North Ayrshire",
+      "connectivity_index": 4,
+      "connectivity_label": "Above average",
+      "gigabit_pct": 85.2,
+      "full_fibre_pct": 81.6,
+      "superfast_pct": 98.5,
+      "below_uso_pct": 0.1,
+      "last_updated": "2026-07-01"
+    },
+    "S12000044": {
+      "name": "North Lanarkshire",
+      "connectivity_index": 5,
+      "connectivity_label": "Higher",
+      "gigabit_pct": 95.1,
+      "full_fibre_pct": 77.7,
+      "superfast_pct": 99.3,
+      "below_uso_pct": 0.0,
+      "last_updated": "2026-07-01"
+    },
+    "S12000023": {
+      "name": "Orkney Islands",
+      "connectivity_index": 1,
+      "connectivity_label": "Lower",
+      "gigabit_pct": 33.2,
+      "full_fibre_pct": 33.2,
+      "superfast_pct": 89.2,
+      "below_uso_pct": 1.8,
+      "last_updated": "2026-07-01"
+    },
+    "S12000024": {
+      "name": "Perth and Kinross",
+      "connectivity_index": 3,
+      "connectivity_label": "Average",
+      "gigabit_pct": 60.7,
+      "full_fibre_pct": 43.5,
+      "superfast_pct": 94.9,
+      "below_uso_pct": 0.6,
+      "last_updated": "2026-07-01"
+    },
+    "S12000038": {
+      "name": "Renfrewshire",
+      "connectivity_index": 5,
+      "connectivity_label": "Higher",
+      "gigabit_pct": 97.0,
+      "full_fibre_pct": 92.5,
+      "superfast_pct": 99.3,
+      "below_uso_pct": 0.0,
+      "last_updated": "2026-07-01"
+    },
+    "S12000026": {
+      "name": "Scottish Borders",
+      "connectivity_index": 4,
+      "connectivity_label": "Above average",
+      "gigabit_pct": 83.1,
+      "full_fibre_pct": 83.1,
+      "superfast_pct": 97.9,
+      "below_uso_pct": 0.4,
+      "last_updated": "2026-07-01"
+    },
+    "S12000027": {
+      "name": "Shetland Islands",
+      "connectivity_index": 1,
+      "connectivity_label": "Lower",
+      "gigabit_pct": 20.3,
+      "full_fibre_pct": 20.3,
+      "superfast_pct": 87.3,
+      "below_uso_pct": 1.7,
+      "last_updated": "2026-07-01"
+    },
+    "S12000028": {
+      "name": "South Ayrshire",
+      "connectivity_index": 4,
+      "connectivity_label": "Above average",
+      "gigabit_pct": 85.4,
+      "full_fibre_pct": 75.7,
+      "superfast_pct": 98.9,
+      "below_uso_pct": 0.1,
+      "last_updated": "2026-07-01"
+    },
+    "S12000029": {
+      "name": "South Lanarkshire",
+      "connectivity_index": 5,
+      "connectivity_label": "Higher",
+      "gigabit_pct": 91.9,
+      "full_fibre_pct": 74.1,
+      "superfast_pct": 99.2,
+      "below_uso_pct": 0.0,
+      "last_updated": "2026-07-01"
+    },
+    "S12000030": {
+      "name": "Stirling",
+      "connectivity_index": 4,
+      "connectivity_label": "Above average",
+      "gigabit_pct": 81.2,
+      "full_fibre_pct": 81.2,
+      "superfast_pct": 96.9,
+      "below_uso_pct": 0.6,
+      "last_updated": "2026-07-01"
+    },
+    "S12000039": {
+      "name": "West Dunbartonshire",
+      "connectivity_index": 5,
+      "connectivity_label": "Higher",
+      "gigabit_pct": 94.3,
+      "full_fibre_pct": 62.2,
+      "superfast_pct": 99.5,
+      "below_uso_pct": 0.0,
+      "last_updated": "2026-07-01"
+    },
+    "S12000040": {
+      "name": "West Lothian",
+      "connectivity_index": 5,
+      "connectivity_label": "Higher",
+      "gigabit_pct": 93.9,
+      "full_fibre_pct": 82.2,
+      "superfast_pct": 98.9,
+      "below_uso_pct": 0.1,
+      "last_updated": "2026-07-01"
     }
+  }
 }
