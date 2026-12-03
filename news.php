@@ -24,8 +24,6 @@ if ($dbOk) {
 $featured  = $items[0] ?? null;
 $remaining = array_slice($items, 1);
 
-$pageOgImage    = image_asset('card-fibre.jpg');
-$pageOgImageAlt = 'Fibre-optic cables close-up — representing physical internet infrastructure.';
 
 $sidebarRelated = [
     ['href' => '/scotland',       'label' => 'Scottish policy'],

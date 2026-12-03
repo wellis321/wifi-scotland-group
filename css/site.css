@@ -4631,3 +4631,86 @@ html.js .fade-up.is-visible {
     color: var(--muted);
 }
 .prose .press-note h2 { margin-top: 0; }
+
+
+/* ─── Help page: "which sounds like you?" chooser ───────────────────────── */
+.help-chooser { margin: 0 0 2.5rem; }
+.help-chooser__title {
+    margin: 0 0 0.9rem;
+    font-family: var(--font-display);
+    font-size: clamp(1.6rem, 2.6vw, 2rem);
+    font-weight: 800;
+}
+.help-chooser__list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    gap: 0.6rem;
+}
+@media (min-width: 720px) {
+    .help-chooser__list { grid-template-columns: 1fr 1fr; }
+}
+.help-chooser__list a {
+    display: block;
+    height: 100%;
+    padding: 0.9rem 2.6rem 0.9rem 1rem;
+    background: var(--cream);
+    border: 2px solid var(--ink);
+    border-radius: var(--btn-radius);
+    color: var(--ink);
+    text-decoration: none;
+    position: relative;
+}
+.help-chooser__list a::after {
+    content: "\2193";
+    position: absolute;
+    right: 1rem;
+    top: 50%;
+    transform: translateY(-50%);
+    font-weight: 800;
+    font-size: 1.2rem;
+}
+.help-chooser__list a:hover,
+.help-chooser__list a:focus-visible {
+    background: var(--ink);
+    color: var(--cream);
+}
+.help-chooser__list strong {
+    display: block;
+    font-family: var(--font-display);
+    font-size: 1.2rem;
+    line-height: 1.2;
+}
+.help-chooser__list span {
+    display: block;
+    margin-top: 0.2rem;
+    font-size: 0.95rem;
+}
+.scheme-card, .info-card[id] { scroll-margin-top: 6rem; }
+
+/* ─── Text notes that replace the stock photos beside forms ─────────────── */
+.join-note {
+    padding: 1.1rem 0 0;
+    border-top: 6px solid var(--ink);
+}
+.join-note__title {
+    margin: 0 0 0.6rem;
+    font-family: var(--font-display);
+    font-size: 1.35rem;
+    font-weight: 800;
+}
+.join-note__list { margin: 0 0 0.75rem; padding-left: 1.2rem; }
+.join-note__list li { margin-bottom: 0.45rem; }
+.join-note p { margin: 0 0 0.6rem; }
+.join-note__small { font-size: 0.9rem; color: var(--muted); }
+.page-lede-text {
+    font-family: var(--font-display);
+    font-size: clamp(1.25rem, 2.2vw, 1.6rem);
+    font-weight: 700;
+    line-height: 1.25;
+    max-width: 34ch;
+    margin: 0 0 2rem;
+    padding-left: 0.9rem;
+    border-left: 5px solid var(--ink);
+}

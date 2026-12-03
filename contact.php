@@ -115,8 +115,6 @@ $tipFlashErr = flash_take('tip');
 $tipFlashOk = flash_take('tip_ok');
 $tipOpenOnLoad = $tipFlashErr !== null || $tipFlashOk !== null;
 
-$pageOgImage = image_asset('card-community.jpg');
-$pageOgImageAlt = 'People collaborating with a laptop—representing community outreach.';
 
 $pageExtraScripts = '<script src="/js/tip-form.js" defer></script>';
 
@@ -169,13 +167,10 @@ require_once __DIR__ . '/includes/header.php';
             <button class="btn btn-primary" type="submit">Send</button>
         </form>
         </div>
-        <figure class="join-aside">
-            <img src="<?= e(image_asset('card-community.jpg')) ?>"
-                 srcset="/images/card-community-small.jpg 750w, /images/card-community.jpg 1100w"
-                 sizes="(max-width: 700px) 100vw, 500px"
-                 width="1100" height="733" alt="" decoding="async" loading="lazy">
-            <figcaption>This form stores messages in our volunteer database — fine for corrections, press enquiries, and most stories. <?= tip_form_enabled() ? 'For anything sensitive, use the <a href="#tip">confidential tip form</a> below instead.' : '' ?></figcaption>
-        </figure>
+        <aside class="join-aside join-note" aria-labelledby="contact-note-heading">
+            <h2 id="contact-note-heading" class="join-note__title">Before you write</h2>
+            <p>This form stores messages in our volunteer database — fine for corrections, press enquiries, and most stories. <?= tip_form_enabled() ? 'For anything sensitive, use the <a href="#tip">confidential tip form</a> below instead.' : '' ?></p>
+        </aside>
     </div>
 </div>
 

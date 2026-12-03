@@ -99,8 +99,6 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 $flashErr = flash_take('join');
 $flashOk = flash_take('join_ok');
 
-$pageOgImage = image_asset('card-community.jpg');
-$pageOgImageAlt = 'Community meeting with a laptop—symbolising people joining the campaign.';
 
 require_once __DIR__ . '/includes/header.php';
 ?>
@@ -158,13 +156,15 @@ require_once __DIR__ . '/includes/header.php';
             <button class="btn btn-primary" type="submit">Join</button>
         </form>
         </div>
-        <figure class="join-aside">
-            <img src="<?= e(image_asset('card-community.jpg')) ?>"
-                 srcset="/images/card-community-small.jpg 750w, /images/card-community.jpg 1100w"
-                 sizes="(max-width: 700px) 100vw, 500px"
-                 width="1100" height="733" alt="" decoding="async" loading="lazy">
-            <figcaption>We keep sign-up light: tell us what you care about and we will match volunteer tasks when they appear.</figcaption>
-        </figure>
+        <aside class="join-aside join-note" aria-labelledby="join-next-heading">
+            <h2 id="join-next-heading" class="join-note__title">What happens next</h2>
+            <ol class="join-note__list">
+                <li>We add you to our list. We don't share your details with unrelated third parties. See our <a href="/privacy">privacy page</a>.</li>
+                <li>We email you about meet-ups, consultation deadlines and volunteer shifts.</li>
+                <li>If you told us what you care about, we match you with volunteer tasks when they come up.</li>
+            </ol>
+            <p class="join-note__small">Volunteer-run, no spam. You can unsubscribe any time.</p>
+        </aside>
     </div>
 </div>
 

@@ -20,8 +20,6 @@ $pageTitle       = 'Have you heard from your councillor?';
 $pageDescription = 'WIRES is writing to every councillor in Scotland — over 1,200 people — asking them to publicly back connectivity as essential infrastructure. Here is our progress, and what they\'ve said back.';
 $currentNav      = 'councillorstatements';
 
-$pageOgImage    = image_asset('card-community.jpg');
-$pageOgImageAlt = 'Person writing at a table — representing constituent and campaign contact with elected representatives.';
 
 $sidebarRelated = [
     ['href' => '/accountability-campaign', 'label' => 'Full campaign overview'],

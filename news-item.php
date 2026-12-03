@@ -65,7 +65,7 @@ $imageFile   = $hasImage ? (string) $article['image_filename'] : null;
 $imageAltText = $hasImage
     ? (!empty($article['image_alt']) ? (string) $article['image_alt'] : 'Image for: ' . (string) $article['title'])
     : null;
-$pageOgImage = $hasImage ? image_asset($imageFile) : image_asset('card-community.jpg');
+$pageOgImage = $hasImage ? image_asset($imageFile) : null; // null = the default share card
 $pageOgImageAlt = $hasImage
     ? $imageAltText
     : 'WIRES — Web Infrastructure Rights for Everyone in Scotland';

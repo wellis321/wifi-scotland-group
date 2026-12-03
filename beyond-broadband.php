@@ -8,8 +8,6 @@ $pageTitle       = 'Beyond broadband — the full stack of digital exclusion';
 $pageDescription = 'Digital exclusion is not just about connectivity. Devices, design choices, authentication, skills, and language all create separate layers of exclusion that broadband alone cannot fix.';
 $currentNav      = 'whymatters';
 
-$pageOgImage    = image_asset('card-fibre.jpg');
-$pageOgImageAlt = 'Cables and infrastructure — representing the layers of digital access beyond broadband.';
 
 $sidebarRelated = [
     ['href' => '/why-it-matters', 'label' => 'Why connectivity matters'],

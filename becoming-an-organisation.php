@@ -8,8 +8,6 @@ $pageTitle       = 'Becoming an organisation';
 $pageDescription = 'WIRES is run by one volunteer, with no legal form and no money. Here are the options I looked at, what I chose and why, how WIRES will be funded, and the plan to get there.';
 $currentNav      = 'becomingorganisation';
 
-$pageOgImage    = image_asset('card-community.jpg');
-$pageOgImageAlt = 'People in a community meeting — representing WIRES growing from one volunteer into an organisation.';
 
 $sidebarRelated = [
     ['href' => '/about',        'label' => 'About WIRES'],

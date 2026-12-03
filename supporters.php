@@ -23,8 +23,6 @@ if ($dbOk) {
     }
 }
 
-$pageOgImage    = image_asset('card-community.jpg');
-$pageOgImageAlt = 'People gathered together — representing the coalition of organisations supporting WIRES.';
 
 $sidebarRelated = [
     ['href' => '/join-as-organisation', 'label' => 'Join as an organisation'],

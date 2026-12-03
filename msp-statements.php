@@ -18,8 +18,6 @@ $pageTitle       = 'Have you heard from your MSP?';
 $pageDescription = 'WIRES is writing to every MSP at Holyrood — 129 people — asking them to press for Scotland\'s digital exclusion plan in Parliament. The plan was published in November 2026. Here is our progress, and what they\'ve said back.';
 $currentNav      = 'mspstatements';
 
-$pageOgImage    = image_asset('card-community.jpg');
-$pageOgImageAlt = 'Person writing at a table — representing constituent and campaign contact with elected representatives.';
 
 $sidebarRelated = [
     ['href' => '/accountability-campaign', 'label' => 'Full campaign overview'],

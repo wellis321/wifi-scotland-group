@@ -8,8 +8,6 @@ $pageTitle = 'Why home connectivity matters';
 $pageDescription = 'Evidence from UK and Scottish sources on everyday reliance on the internet, harms of being under-connected, and who is most affected—not legal advice.';
 $currentNav = 'whymatters';
 
-$pageOgImage    = image_asset('card-community.jpg');
-$pageOgImageAlt = 'People at a community meeting — representing the human impact of digital exclusion.';
 
 $sidebarRelated = [
     ['href' => '/digital-health',  'label' => 'Digital exclusion & health'],

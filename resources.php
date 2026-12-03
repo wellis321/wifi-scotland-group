@@ -8,8 +8,6 @@ $pageTitle = 'Resources & references';
 $pageDescription = 'Primary sources and regulators cited across ' . SITE_BRAND . '—bookmark this page for verification.';
 $currentNav = 'resources';
 
-$pageOgImage = image_asset('card-fibre.jpg');
-$pageOgImageAlt = 'Network cabling in a rack—symbolising the physical layer behind policy debates.';
 
 $sidebarRelated = [
     ['href' => '/figures',        'label' => 'Figures & sources — the fact-check log'],
@@ -32,8 +30,6 @@ require_once __DIR__ . '/includes/header.php';
     <div class="wrap">
         <div class="page-layout" style="padding-top:0">
         <div class="prose">
-            <img class="page-hero-img" src="<?= e(image_asset('card-fibre.jpg')) ?>" width="1200" height="800"
-                 alt="Fibre-optic cables in a patch panel." decoding="async" loading="lazy">
         <div class="callout" style="margin-bottom:2rem">
             <p class="callout__eyebrow">Figures &amp; sources</p>
             <p>This page is a general reading list. For a list of the specific statistics used across the site, where each one comes from, and any corrections made when we last checked, see <a href="/figures">Figures &amp; sources</a>.</p>

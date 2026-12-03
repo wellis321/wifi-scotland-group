@@ -8,8 +8,6 @@ $pageTitle       = 'Global spotlight';
 $pageDescription = 'Positive international examples of community connectivity — from mesh networks to mobile cultural centres.';
 $currentNav      = 'global';
 
-$pageOgImage    = image_asset('card-global-network.jpg');
-$pageOgImageAlt = 'Illuminated view of Earth from space — symbolising global networks and shared infrastructure.';
 
 $sidebarRelated = [
     ['href' => '/scotland',      'label' => 'Scottish policy'],
@@ -115,9 +113,6 @@ require_once __DIR__ . '/includes/header.php';
         <div class="page-layout" style="padding-top:0">
 
         <div><!-- main column -->
-            <img class="page-hero-img" src="<?= e(image_asset('card-global-network.jpg')) ?>" width="1400" height="933"
-                 alt="Digital globe visual suggesting worldwide data networks." decoding="async" loading="lazy">
-
             <div class="pull-quote">
                 <p>"Community networks worldwide show that connectivity can be designed around participation — not only consumption."</p>
                 <cite>WIRES campaign position</cite>
@@ -126,10 +121,6 @@ require_once __DIR__ . '/includes/header.php';
             <div class="card-grid cols-2" style="margin-top:2rem">
                 <?php foreach ($projects as $p): ?>
                 <article class="icon-card">
-                    <div class="icon-card-img">
-                        <img src="<?= e(image_asset($p['img'])) ?>" width="1200" height="800"
-                             alt="<?= e($p['imgAlt']) ?>" decoding="async" loading="lazy">
-                    </div>
                     <div class="icon-card-body">
                         <span class="pill"><?= e($p['sub']) ?></span>
                         <h2><?= e($p['name']) ?></h2>

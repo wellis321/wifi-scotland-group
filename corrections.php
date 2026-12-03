@@ -9,8 +9,6 @@ $pageTitle       = 'Corrections';
 $pageDescription = 'Every correction made to a figure or claim on ' . SITE_BRAND . ', with what changed and why. If we get something wrong, it goes here — not just quietly fixed.';
 $currentNav      = 'corrections';
 
-$pageOgImage    = image_asset('card-fibre.jpg');
-$pageOgImageAlt = 'Fibre-optic cables close-up — representing the evidence behind the campaign.';
 
 $sidebarRelated = [
     ['href' => '/figures',        'label' => 'Figures & sources'],

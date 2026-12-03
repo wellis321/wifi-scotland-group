@@ -8,8 +8,6 @@ $pageTitle       = 'Guidance for organisations — designing services that work 
 $pageDescription = 'Evidence-based guidance for Scottish organisations on digital inclusion — including the risk of AI adoption widening exclusion, published standards to follow, and practical principles to apply.';
 $currentNav      = 'fororganisations';
 
-$pageOgImage    = image_asset('about-team.jpg');
-$pageOgImageAlt = 'People working together — representing organisations taking digital inclusion seriously.';
 
 $sidebarRelated = [
     ['href' => '/join-as-organisation', 'label' => 'Sign up as a supporter'],

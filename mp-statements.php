@@ -18,8 +18,6 @@ $pageTitle       = 'Have you heard from your MP?';
 $pageDescription = 'WIRES is writing to every Scottish MP at Westminster — 57 people — asking them to press on reserved telecoms and connectivity matters. Here is our progress, and what they\'ve said back.';
 $currentNav      = 'mpstatements';
 
-$pageOgImage    = image_asset('card-community.jpg');
-$pageOgImageAlt = 'Person writing at a table — representing constituent and campaign contact with elected representatives.';
 
 $sidebarRelated = [
     ['href' => '/accountability-campaign', 'label' => 'Full campaign overview'],

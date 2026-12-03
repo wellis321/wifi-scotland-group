@@ -22,8 +22,6 @@ if ($dbOk) {
     }
 }
 
-$pageOgImage = image_asset('card-community.jpg');
-$pageOgImageAlt = 'People meeting around a table—representing local campaign groups across Scotland.';
 
 require_once __DIR__ . '/includes/header.php';
 ?>

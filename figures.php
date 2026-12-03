@@ -8,8 +8,6 @@ $pageTitle       = 'Figures & sources — the fact-check log';
 $pageDescription = 'Every statistic used across ' . SITE_BRAND . ', with the primary source it comes from and the date it was last checked.';
 $currentNav      = 'figures';
 
-$pageOgImage    = image_asset('card-fibre.jpg');
-$pageOgImageAlt = 'Fibre-optic cables close-up — representing the evidence behind the campaign.';
 
 $sidebarRelated = [
     ['href' => '/corrections',    'label' => 'Corrections'],

@@ -8,8 +8,6 @@ $pageTitle = 'Scotland: government & councils';
 $pageDescription = 'High-level summaries of Scottish connectivity programmes and local-government digital work—with links to official sources.';
 $currentNav = 'scotland';
 
-$pageOgImage    = image_asset('card-community.jpg');
-$pageOgImageAlt = 'People in a community meeting — representing local voices in Scotland connectivity policy.';
 
 $sidebarRelated = [
     ['href' => '/scotland-stories', 'label' => 'Scottish stories'],

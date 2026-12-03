@@ -8,8 +8,6 @@ $pageTitle       = 'About the campaign';
 $pageDescription = 'What ' . SITE_BRAND . ' stands for, how we work, and how we relate to public policy in Scotland.';
 $currentNav      = 'about';
 
-$pageOgImage    = image_asset('about-team.jpg');
-$pageOgImageAlt = 'People collaborating around a table—symbolising volunteer campaign work.';
 
 $sidebarRelated = [
     ['href' => '/landscape',     'label' => 'Why WIRES exists'],
@@ -33,12 +31,6 @@ require_once __DIR__ . '/includes/header.php';
         <div class="page-layout" style="padding-top:0">
 
         <div class="prose">
-            <img class="page-hero-img" src="<?= e(image_asset('about-team.jpg')) ?>"
-                 srcset="/images/about-team-small.jpg 750w, /images/about-team.jpg 1100w"
-                 sizes="(max-width: 760px) 100vw, 760px"
-                 width="1100" height="733"
-                 alt="Team members collaborating at a shared desk." decoding="async" loading="lazy">
-
             <div class="pull-quote">
                 <p>"Campaigns win when people translate policy into questions their neighbours recognise."</p>
             </div>
@@ -53,12 +45,6 @@ require_once __DIR__ . '/includes/header.php';
                 <?= e(SITE_BRAND) ?> exists to <strong>name that friction in public</strong>, celebrate work that reduces it, and push for policy and practice that treat internet access as
                 part of the basic fabric of life in Scotland—without losing sight of positive experiments internationally.
             </p>
-
-            <figure class="article-img article-img--right">
-                <img src="<?= e(image_asset('card-community.jpg')) ?>" width="1100" height="733"
-                     alt="Community group meeting around a table with a laptop." decoding="async" loading="lazy">
-                <figcaption>Start with the places people already gather.</figcaption>
-            </figure>
 
             <h2>What we do (and do not do)</h2>
             <ul>

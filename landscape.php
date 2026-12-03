@@ -8,8 +8,6 @@ $pageTitle       = 'Why WIRES exists';
 $pageDescription = 'Digital inclusion work in Scotland is under-resourced and fragmented. WIRES fills a specific gap: an independent, public-facing campaign that holds government to account and speaks directly to residents.';
 $currentNav      = 'landscape';
 
-$pageOgImage    = image_asset('card-community.jpg');
-$pageOgImageAlt = 'People in a community meeting — representing the public-facing campaign work WIRES does.';
 
 $sidebarRelated = [
     ['href' => '/about',        'label' => 'About WIRES'],

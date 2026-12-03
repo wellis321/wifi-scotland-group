@@ -8,8 +8,6 @@ $pageTitle       = 'Write to Your Councillor — Free Template Letter';
 $pageDescription = 'A free, ready-to-use template letter about broadband access and digital inclusion. Personalise it in minutes and send it straight to your councillor via WriteToThem.com.';
 $currentNav      = 'involved';
 
-$pageOgImage    = image_asset('card-community.jpg');
-$pageOgImageAlt = 'Person writing at a table — representing constituent contact with elected representatives.';
 
 $sidebarRelated = [
     ['href' => '/accountability-campaign', 'label' => 'Full campaign overview'],

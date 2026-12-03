@@ -8,8 +8,6 @@ $pageTitle       = 'Digital exclusion and health';
 $pageDescription = 'Evidence on how being offline affects physical and mental health — from the WHO, COVID-19 research, NHS data, and peer-reviewed studies on loneliness and isolation.';
 $currentNav      = 'whymatters';
 
-$pageOgImage    = image_asset('card-community.jpg');
-$pageOgImageAlt = 'People together — representing the health and social consequences of digital exclusion.';
 
 $sidebarRelated = [
     ['href' => '/why-it-matters',  'label' => 'Why connectivity matters'],

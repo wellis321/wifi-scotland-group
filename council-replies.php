@@ -18,8 +18,6 @@ $pageTitle       = 'Council replies — did your council answer?';
 $pageDescription = 'WIRES wrote to the Chief Executive and Leader of every one of Scotland\'s 32 councils asking four practical questions about digital exclusion. Here is who replied, and what they said.';
 $currentNav      = 'councilreplies';
 
-$pageOgImage    = image_asset('card-community.jpg');
-$pageOgImageAlt = 'Person writing at a table — representing constituent and campaign contact with elected representatives.';
 
 $sidebarRelated = [
     ['href' => '/accountability-campaign', 'label' => 'Full campaign overview'],

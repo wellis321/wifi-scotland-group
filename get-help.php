@@ -76,6 +76,17 @@ require_once __DIR__ . '/includes/header.php';
 
         <div>
 
+        <nav class="help-chooser" aria-labelledby="help-chooser-heading">
+            <h2 id="help-chooser-heading" class="help-chooser__title">Which of these sounds like you?</h2>
+            <ul class="help-chooser__list">
+                <li><a href="#social-tariffs"><strong>I'm on Universal Credit or another benefit</strong><span>Cheaper home broadband, from around £12.50 a month</span></a></li>
+                <li><a href="#national-databank"><strong>I can't afford broadband or data right now</strong><span>A free SIM card with data, calls and texts</span></a></li>
+                <li><a href="#r100"><strong>There's no decent broadband where I live</strong><span>Check what is planned for your address</span></a></li>
+                <li><a href="#no-fixed-address"><strong>I don't have a fixed address</strong><span>Two options that work without one</span></a></li>
+                <li><a href="#talk-to-someone"><strong>I'd rather talk to a person</strong><span>Free, one-to-one help from Citizens Advice</span></a></li>
+            </ul>
+        </nav>
+
         <section class="quick-answers" aria-labelledby="quick-answers-heading">
             <h2 id="quick-answers-heading" class="quick-answers__title">Quick answers</h2>
 
@@ -179,7 +190,7 @@ require_once __DIR__ . '/includes/header.php';
             </div>
         <?php endif; ?>
 
-        <div class="info-card" style="margin-top:3rem">
+        <div class="info-card" id="no-fixed-address" style="margin-top:3rem">
             <div class="info-card__header">
                 <h2 class="info-card__heading">No fixed address doesn't mean no options</h2>
                 <p class="info-card__sub">Two things work without one — here's where to start</p>
@@ -197,7 +208,7 @@ require_once __DIR__ . '/includes/header.php';
             <p>You don't need to provide paper proof to get a social tariff — your broadband provider can verify your Universal Credit claim automatically through the DWP system. Just tell them you're on Universal Credit and ask for their social tariff.</p>
         </div>
 
-        <div class="info-card" style="margin-bottom:2rem">
+        <div class="info-card" id="talk-to-someone" style="margin-bottom:2rem">
             <div class="info-card__header">
                 <h2 class="info-card__heading">Prefer to talk to a real person?</h2>
                 <p class="info-card__sub">Free, confidential, one-to-one help applying</p>

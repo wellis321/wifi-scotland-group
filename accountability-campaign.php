@@ -13,8 +13,6 @@ $pageTitle       = "We're writing to everyone who can act on this";
 $pageDescription = 'WIRES is writing to every councillor, council Chief Executive, council Leader, MSP, and Scottish MP — asking them to back connectivity as essential infrastructure. Here is the full picture.';
 $currentNav      = 'accountabilitycampaign';
 
-$pageOgImage    = image_asset('card-community.jpg');
-$pageOgImageAlt = 'Person writing at a table — representing constituent and campaign contact with elected representatives.';
 
 $sidebarRelated = [
     ['href' => '/accountability-campaign', 'label' => 'Full campaign overview'],
