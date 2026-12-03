@@ -4950,3 +4950,74 @@ html.js .fade-up.is-visible {
     .timeline-graphic__item:last-child { border-top-color: var(--ink); }
     .timeline-graphic__item::before { left: 0; top: -8px; }
 }
+
+
+/* ─── "What other countries do": an atlas-style index of projects ───────── */
+.atlas {
+    list-style: none;
+    margin: 3rem 0 0;
+    padding: 0;
+    border-bottom: 6px solid var(--ink);
+}
+.atlas__entry {
+    display: grid;
+    gap: 1rem 3rem;
+    margin: 0;
+    padding: clamp(2rem, 4.5vw, 3.25rem) 0;
+    border-top: 6px solid var(--ink);
+}
+.atlas__entry + .atlas__entry { border-top: 1px solid var(--ink); }
+@media (min-width: 760px) {
+    .atlas__entry { grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); align-items: start; }
+}
+.atlas__where { display: flex; flex-direction: column; gap: 0.35rem; }
+.atlas__num {
+    font-family: var(--font-display);
+    font-size: 1rem;
+    font-weight: 800;
+    letter-spacing: 0.08em;
+    color: var(--signal-dark);
+}
+.atlas__place {
+    font-family: var(--font-display);
+    font-size: clamp(2.6rem, 6.2vw, 4.4rem);
+    font-weight: 800;
+    line-height: 0.92;
+    letter-spacing: -0.015em;
+    text-transform: uppercase;
+    color: var(--ink);
+    overflow-wrap: anywhere;
+}
+.atlas__country {
+    font-size: 0.95rem;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--muted);
+}
+.atlas__what { max-width: 38rem; }
+.atlas__model {
+    margin: 0 0 0.6rem;
+    font-size: 0.9rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--accent-dark);
+}
+.atlas__name {
+    margin: 0 0 0.9rem;
+    font-family: var(--font-display);
+    font-size: clamp(1.6rem, 2.8vw, 2.1rem);
+    font-weight: 800;
+    line-height: 1.1;
+    color: var(--ink);
+}
+.atlas__body { margin: 0 0 1.25rem; font-size: 1.05rem; line-height: 1.7; color: var(--ink); }
+.atlas__link { margin: 0; }
+.atlas__link a {
+    font-weight: 700;
+    color: var(--ink);
+    text-decoration-thickness: 2px;
+    text-underline-offset: 0.25em;
+}
+.atlas__link a:hover { color: var(--signal-dark); }

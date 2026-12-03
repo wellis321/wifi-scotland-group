@@ -18,6 +18,9 @@ $sidebarRelated = [
 $projects = [
     [
         'name'    => 'NYC Mesh',
+        'place'   => 'New York City',
+        'country' => 'United States',
+        'model'   => 'Volunteer-led mesh network',
         'sub'     => 'Volunteer-led mesh, New York City',
         'img'     => 'card-global-network.jpg',
         'imgAlt'  => 'Digital network globe — representing NYC Mesh\'s distributed model.',
@@ -27,6 +30,9 @@ $projects = [
     ],
     [
         'name'    => 'Libraries Without Borders',
+        'place'   => 'Worldwide',
+        'country' => 'Based in France',
+        'model'   => 'Ideas Box: offline-first tools',
         'sub'     => 'Ideas Box — offline-first tools',
         'img'     => 'card-community.jpg',
         'imgAlt'  => 'Community group around a table — representing the Ideas Box facilitated model.',
@@ -36,6 +42,9 @@ $projects = [
     ],
     [
         'name'    => 'Freifunk',
+        'place'   => 'Germany',
+        'country' => '',
+        'model'   => 'Decentralised community wireless',
         'sub'     => 'Decentralised community wireless, Germany',
         'img'     => 'card-fibre.jpg',
         'imgAlt'  => 'Fibre-optic cables — representing Freifunk\'s community-built infrastructure.',
@@ -45,6 +54,9 @@ $projects = [
     ],
     [
         'name'    => 'Guifi.net',
+        'place'   => 'Catalonia',
+        'country' => 'Spain, and beyond',
+        'model'   => 'Community-owned network',
         'sub'     => 'Community network, Catalonia and beyond',
         'img'     => 'about-team.jpg',
         'imgAlt'  => 'People collaborating — representing Guifi.net\'s user-governed community model.',
@@ -54,6 +66,9 @@ $projects = [
     ],
     [
         'name'    => 'Rhizomatica',
+        'place'   => 'Oaxaca',
+        'country' => 'Mexico',
+        'model'   => 'Community-owned mobile networks',
         'sub'     => 'Community-owned cellular networks, Oaxaca, Mexico',
         'img'     => 'card-community.jpg',
         'imgAlt'  => 'Community group around a table — representing the indigenous-led cooperative behind Rhizomatica\'s networks.',
@@ -63,6 +78,9 @@ $projects = [
     ],
     [
         'name'    => 'Zenzeleni Networks',
+        'place'   => 'Eastern Cape',
+        'country' => 'South Africa',
+        'model'   => 'Cooperative-owned internet provider',
         'sub'     => 'Cooperative-owned ISP, Eastern Cape, South Africa',
         'img'     => 'about-team.jpg',
         'imgAlt'  => 'Group of people working together — representing Zenzeleni\'s cooperative ownership model.',
@@ -72,6 +90,9 @@ $projects = [
     ],
     [
         'name'    => 'Sarantaporo.gr',
+        'place'   => 'Rural Greece',
+        'country' => '',
+        'model'   => 'Volunteer wireless network',
         'sub'     => 'Volunteer wireless network, rural Greece',
         'img'     => 'scotland-landscape.jpg',
         'imgAlt'  => 'Rolling rural landscape — representing the mountain villages Sarantaporo.gr connects.',
@@ -81,6 +102,9 @@ $projects = [
     ],
     [
         'name'    => 'Ninux',
+        'place'   => 'Italy',
+        'country' => '',
+        'model'   => 'Long-running mesh network',
         'sub'     => 'Long-running mesh network, Italy',
         'img'     => 'card-global-network.jpg',
         'imgAlt'  => 'Digital network globe — representing Ninux\'s mesh of interconnected nodes across Italy.',
@@ -90,6 +114,9 @@ $projects = [
     ],
     [
         'name'    => 'AlterMundi / LibreRouter',
+        'place'   => 'Argentina',
+        'country' => '',
+        'model'   => 'Open-source mesh hardware',
         'sub'     => 'Open-source mesh hardware, Argentina',
         'img'     => 'card-fibre.jpg',
         'imgAlt'  => 'Close-up of fibre-optic cabling — representing the open-hardware routers AlterMundi builds for community networks.',
@@ -103,7 +130,7 @@ require_once __DIR__ . '/includes/header.php';
 ?>
 <header class="page-header">
     <div class="wrap">
-        <h1>Global spotlight</h1>
+        <h1>What other countries do</h1>
         <p>Scotland does not have a monopoly on good ideas. These projects show what it looks like when communities own and run their own networks — built around people, not profit.</p>
     </div>
 </header>
@@ -118,22 +145,23 @@ require_once __DIR__ . '/includes/header.php';
                 <cite>WIRES campaign position</cite>
             </div>
 
-            <div class="card-grid cols-2" style="margin-top:2rem">
-                <?php foreach ($projects as $p): ?>
-                <article class="icon-card">
-                    <div class="icon-card-body">
-                        <span class="pill"><?= e($p['sub']) ?></span>
-                        <h2><?= e($p['name']) ?></h2>
-                        <p><?= e($p['body']) ?></p>
-                        <p style="margin-top:auto;padding-top:0.75rem">
-                            <a class="btn btn-primary" href="<?= e($p['url']) ?>"<?= external_link_attrs($p['url']) ?>>
-                                <?= e($p['urlLabel']) ?> &rarr;
-                            </a>
-                        </p>
+            <ol class="atlas">
+                <?php foreach ($projects as $n => $p): ?>
+                <li class="atlas__entry">
+                    <div class="atlas__where">
+                        <span class="atlas__num" aria-hidden="true"><?= sprintf('%02d', $n + 1) ?></span>
+                        <span class="atlas__place"><?= e($p['place']) ?></span>
+                        <?php if ($p['country'] !== ''): ?><span class="atlas__country"><?= e($p['country']) ?></span><?php endif; ?>
                     </div>
-                </article>
+                    <div class="atlas__what">
+                        <p class="atlas__model"><?= e($p['model']) ?></p>
+                        <h2 class="atlas__name"><?= e($p['name']) ?></h2>
+                        <p class="atlas__body"><?= e($p['body']) ?></p>
+                        <p class="atlas__link"><a href="<?= e($p['url']) ?>"<?= external_link_attrs($p['url']) ?>><?= e($p['urlLabel']) ?> &rarr;</a></p>
+                    </div>
+                </li>
                 <?php endforeach; ?>
-            </div>
+            </ol>
 
             <div class="callout" style="margin-top:2.5rem">
                 <p class="callout__eyebrow">Attribution</p>
