@@ -40,7 +40,7 @@ require_once __DIR__ . '/includes/header.php';
         <p>Depending on where you live, you may have rights to access, correct, or delete personal data we hold. If you'd like us to remove your details, please use the <a href="/contact">contact form</a> and we'll action it promptly.</p>
 
         <h2>Cookies</h2>
-        <p>This site uses a temporary security cookie that protects our forms from abuse. It is deleted when you close your browser. We do not set advertising or tracking cookies.</p>
+        <p>This site uses a temporary security cookie that protects our forms from abuse. It is deleted when you close your browser. We do not set advertising or tracking cookies. Because this cookie is strictly necessary for the forms to work safely, we don't ask for consent to set it, and we don't show a cookie banner.</p>
     </div>
 </div>
 

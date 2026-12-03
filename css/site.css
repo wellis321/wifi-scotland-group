@@ -2948,67 +2948,6 @@ a:hover {
     line-height: 1.55;
 }
 
-/* ─── Cookie notice ─────────────────────────────────────────────────────── */
-
-.cookie-notice {
-    position: fixed;
-    bottom: 0;
-    left: 0;
-    right: 0;
-    z-index: 300;
-    background: var(--ink);
-    border-top: 3px solid var(--signal);
-    padding: 1rem 0;
-}
-
-.cookie-notice__inner {
-    display: flex;
-    align-items: center;
-    gap: 1.25rem;
-    flex-wrap: wrap;
-}
-
-.cookie-notice__text {
-    margin: 0;
-    flex: 1;
-    min-width: 0;
-    font-size: 0.88rem;
-    color: rgba(255, 255, 255, 0.82);
-    line-height: 1.55;
-}
-
-.cookie-notice__text a {
-    color: #fff;
-    font-weight: 600;
-}
-
-.cookie-notice__btn {
-    background: #fff;
-    color: var(--ink);
-    border: none;
-    flex-shrink: 0;
-    font-weight: 700;
-}
-
-.cookie-notice__btn:hover {
-    background: rgba(255, 255, 255, 0.88);
-    color: var(--ink);
-}
-
-@media (max-width: 480px) {
-    .cookie-notice {
-        padding: 0.75rem 0;
-    }
-
-    .cookie-notice__inner {
-        gap: 0.75rem;
-    }
-
-    .cookie-notice__extra {
-        display: none;
-    }
-}
-
 /* ─── Share strip ───────────────────────────────────────────────────────── */
 
 .share-strip {
@@ -4519,3 +4458,127 @@ html.js .fade-up.is-visible {
     position: absolute;
     inset: 0;
 }
+
+
+/* ─── Accountability tracker: one entry per body, verdict first ─────────── */
+
+.body-list {
+    margin: 1.5rem 0 3rem;
+    border-top: 6px solid var(--ink);
+}
+
+.body-entry {
+    padding: 1.5rem 0 1.25rem;
+    border-bottom: 1px solid var(--line);
+    scroll-margin-top: 6rem;
+}
+
+.body-entry__role {
+    margin: 0 0 0.2rem;
+    font-size: 0.85rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--muted);
+}
+
+.prose .body-entry__name,
+.body-entry__name {
+    margin: 0 0 0.5rem;
+    font-family: var(--font-display);
+    font-size: clamp(1.5rem, 2.6vw, 1.9rem);
+    font-weight: 800;
+    line-height: 1.1;
+}
+
+.body-entry__verdict {
+    margin: 0 0 0.75rem;
+    padding-left: 0.85rem;
+    border-left: 5px solid var(--muted);
+    font-family: var(--font-display);
+    font-size: clamp(1.15rem, 1.9vw, 1.35rem);
+    font-weight: 700;
+    line-height: 1.25;
+    max-width: 46ch;
+}
+
+.body-entry--gap .body-entry__verdict     { border-left-color: var(--signal-dark); color: var(--signal-dark); }
+.body-entry--partial .body-entry__verdict { border-left-color: var(--ink); }
+.body-entry--good .body-entry__verdict    { border-left-color: var(--accent-dark); color: var(--accent-dark); }
+
+.body-entry__summary {
+    margin: 0 0 0.85rem;
+    max-width: 68ch;
+}
+
+.body-entry__more {
+    margin: 0 0 0.85rem;
+}
+
+.body-entry__more summary {
+    display: inline-block;
+    padding: 0.45rem 0;
+    font-weight: 700;
+    cursor: pointer;
+    text-decoration: underline;
+    text-underline-offset: 0.2em;
+}
+
+.body-entry__more summary::before { content: "+ "; }
+.body-entry__more[open] summary::before { content: "\2212  "; }
+.body-entry__more summary::-webkit-details-marker { display: none; }
+.body-entry__more summary { list-style: none; }
+
+.body-entry__more p {
+    max-width: 68ch;
+}
+
+.body-timeline {
+    list-style: none;
+    margin: 0.75rem 0 1rem;
+    padding: 0;
+    border-left: 2px solid var(--line);
+}
+
+.body-timeline li {
+    display: grid;
+    grid-template-columns: 9.5rem 1fr;
+    gap: 0.25rem 1rem;
+    padding: 0.45rem 0 0.45rem 1rem;
+    margin: 0;
+}
+
+.body-timeline__when {
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+@media (max-width: 560px) {
+    .body-timeline li { grid-template-columns: 1fr; }
+}
+
+.body-entry__links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.35rem 1.25rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    font-weight: 700;
+    font-size: 0.95rem;
+}
+
+.body-entry__links li { margin: 0; }
+
+/* Keep every line of a tracker entry on one left edge (overrides .prose centring) */
+.prose .body-entry p,
+.prose .body-entry h3,
+.prose .body-entry ul,
+.prose .body-entry ol,
+.prose .body-entry details {
+    margin-left: 0;
+    margin-right: 0;
+}
+.prose .body-entry__links { padding-left: 0; color: inherit; }
+.prose .body-entry .body-timeline { padding-left: 0; }
+.prose .body-entry li + li { margin-top: 0; }

@@ -70,91 +70,146 @@ require_once __DIR__ . '/includes/header.php';
             </div>
 
             <h2>Bodies with a mandate</h2>
-            <p>These organisations have either a formal mandate or public funding to address digital exclusion in Scotland. This is what we know about what they have actually delivered.</p>
+            <p>These organisations have a formal mandate or public funding to act on digital exclusion in Scotland. Each entry starts with where things stand now. Open "The detail" for the evidence behind it.</p>
 
-            <div class="community-net-list" style="margin-bottom:2.5rem">
-                <div class="community-net-item">
-                    <div class="community-net-meta">
-                        <span class="pill pill--forming">Scottish Government backed</span>
-                        <span class="pill pill--seeking" style="margin-left:0.4rem">Accountability gap</span>
-                    </div>
-                    <h3 class="community-net-name">Digital Inclusion Alliance Scotland</h3>
-                    <p>A multi-sector body with Scottish Government backing intended to coordinate digital inclusion activity across Scotland. Glasgow Council for the Voluntary Sector (GCVS) was confirmed as host in November 2025, but no published action plan, delivery framework, or outcome metrics have been identified since. The SCVO has described its early work as a "talking shop" with no clear lines of accountability.</p>
-                    <a class="community-net-link" href="https://scvo.scot/support/digital/inclusion/error-404-digital-inclusion-still-not-found/why-we-dont-support-a-digital-inclusion-alliance"<?= external_link_attrs('https://scvo.scot/support/digital/inclusion/error-404-digital-inclusion-still-not-found/why-we-dont-support-a-digital-inclusion-alliance') ?>>SCVO: Why we don't support a Digital Inclusion Alliance &rarr;</a>
-                    &nbsp;&middot;&nbsp;
-                    <a class="community-net-link" href="https://gcvs.org.uk/digital-inclusion-alliance/"<?= external_link_attrs('https://gcvs.org.uk/digital-inclusion-alliance/') ?>>GCVS: hosting the Digital Inclusion Alliance &rarr;</a>
-                </div>
+            <?php
+            $ext = static fn(string $u): string => external_link_attrs($u);
+            $bodies = [
+                [
+                    'id'      => 'scottish-government',
+                    'name'    => 'Scottish Government',
+                    'role'    => 'Sets national policy',
+                    'state'   => 'partial',
+                    'verdict' => 'Plan published and a minister named. No budget, no targets.',
+                    'summary' => 'After two years without one, the Government published a Digital Inclusion Delivery Plan on 23 November 2026. Tom Arthur, Minister for Business and Fair Work, is responsible for it. The plan has 12 actions to 2029, but attaches no money, sets no targets, and none of its actions is about broadband or mobile coverage.',
+                    'timeline' => [
+                        ['August 2024',      'Audit Scotland finds "no clear action plan" and that it is unclear who is responsible. It asks for a plan by the end of 2024/25.'],
+                        ['November 2025',    'A refreshed Digital Strategy vision statement is published with COSLA. Its first delivery plan covers digital public services, not digital exclusion.'],
+                        ['September 2026',   'Ministers tell Parliament a Digital Inclusion Delivery Plan will be published "later this year".'],
+                        ['17 November 2026', 'Tom Arthur confirms he has ministerial responsibility for digital inclusion (written answer S7W-04962).'],
+                        ['23 November 2026', 'The Digital Inclusion Delivery Plan 2026–2029 is published.'],
+                    ],
+                    'detail' => [
+                        'Connecting Scotland, the Government\'s flagship programme, gave out devices and connections during the pandemic. It has had no successor. The new plan says its own funding is "siloed" and that "funding arrangements make it difficult to sustain activity, build capacity or scale successful approaches."',
+                        'Audit Scotland also found that roughly 1 in 6 Scottish adults (15%) lack the basic digital skills needed for everyday life, and that momentum and leadership had weakened since the pandemic.',
+                        'Citizens Advice Scotland told the Scottish Parliament\'s Public Audit Committee that digitally excluded clients across its bureaux rose 59% in two years, from 1,932 in 2021/22 to 3,065 in 2023/24. Advisers were spending more of their time helping people use digital-by-default public services.',
+                        'SCVO has described digital inclusion work in Scotland as "under-resourced, undervalued, and increasingly stretched." Third Force News summed up the period as "No leadership, no momentum".',
+                    ],
+                    'links' => [
+                        ['/news-item?slug=digital-inclusion-delivery-plan-published', 'Our analysis of the plan'],
+                        ['https://www.gov.scot/publications/digital-inclusion-action-plan/', 'The plan (gov.scot)'],
+                        ['https://www.parliament.scot/chamber-and-committees/questions-and-answers/question?ref=S7W-04962', 'Written answer S7W-04962'],
+                        ['https://audit.scot/uploads/2024-08/nr_240822_tackling_digital_exclusion.pdf', 'Audit Scotland report (PDF)'],
+                        ['https://www.parliament.scot/-/media/files/committees/public-audit-committee/correspondence/2024/tackling-digital-exclusion-cas-to-pac-13-dec-2024.pdf', 'Citizens Advice Scotland evidence (PDF)'],
+                    ],
+                ],
+                [
+                    'id'      => 'cosla',
+                    'name'    => 'COSLA',
+                    'role'    => 'Speaks for Scotland\'s 32 councils',
+                    'state'   => 'partial',
+                    'verdict' => 'Co-owns the national plan. Only seven council areas will explore local plans, from 2027.',
+                    'summary' => 'COSLA jointly owns the national Digital Strategy and co-published the delivery plan. The plan describes councils as "at the forefront", but commits only to a pilot in seven council areas that will "explore the development of local digital inclusion plans". When we read every council\'s published plans, one had a standalone strategy.',
+                    'timeline' => [
+                        ['May 2024',         'COSLA\'s own paper (LD/24/025) says the strategy needs refreshing, and flags reduced funding to local areas as a risk.'],
+                        ['November 2025',    'COSLA co-publishes the refreshed Digital Strategy vision statement.'],
+                        ['23 November 2026', 'COSLA co-publishes the Digital Inclusion Delivery Plan.'],
+                    ],
+                    'detail' => [
+                        'A separate body, the Digital Office for Scottish Local Government (digitaloffice.scot), is hosted at COSLA but works independently. It focuses on councils\' own digital transformation and data, not on getting residents online.',
+                    ],
+                    'links' => [
+                        ['/councils', 'What each council has in place'],
+                        ['https://www.cosla.gov.uk/about-cosla/our-teams/digital-office', 'COSLA Digital Office'],
+                        ['https://www.gov.scot/publications/digital-strategy-scotland-vision-statement/', 'Digital Strategy vision statement'],
+                    ],
+                ],
+                [
+                    'id'      => 'digital-inclusion-alliance',
+                    'name'    => 'Digital Inclusion Alliance Scotland',
+                    'role'    => 'Government-backed coordinating body',
+                    'state'   => 'partial',
+                    'verdict' => 'Now leads 5 of the plan\'s 12 actions. Its job is to coordinate, not deliver.',
+                    'summary' => 'The Alliance is hosted by Glasgow Council for the Voluntary Sector. Under the delivery plan it leads the work on evidence and measurement, and a seven-council pilot of local plans. The plan says its role is "to enable collective action rather than direct delivery".',
+                    'timeline' => [
+                        ['November 2025',    'GCVS is confirmed as host.'],
+                        ['23 November 2026', 'The delivery plan gives the Alliance five actions and a seat on the plan\'s Oversight Group.'],
+                        ['From 2026',        'Due: an ongoing "Insights Programme" collecting evidence on digital exclusion.'],
+                        ['2027',             'Due: the seven-council pilot, and new ways of measuring digital exclusion.'],
+                    ],
+                    'detail' => [
+                        'SCVO has said openly that it does not support the Alliance, warning that "the last thing Scotland needs is yet another talking shop" and that the model risks introducing "bureaucracy and complexity, rather than enabling practical action."',
+                    ],
+                    'links' => [
+                        ['https://gcvs.org.uk/digital-inclusion-alliance/', 'GCVS: hosting the Alliance'],
+                        ['https://scvo.scot/support/digital/inclusion/error-404-digital-inclusion-still-not-found/why-we-dont-support-a-digital-inclusion-alliance', 'SCVO: why we don\'t support it'],
+                    ],
+                ],
+                [
+                    'id'      => 'ofcom',
+                    'name'    => 'Ofcom',
+                    'role'    => 'UK communications regulator',
+                    'state'   => 'gap',
+                    'verdict' => 'Has no power to require cheaper deals, and has told ministers the voluntary approach has limits.',
+                    'summary' => 'Social tariffs are cheaper broadband deals for people on benefits. Ofcom encourages providers to offer them but cannot make them. Fewer than 1 in 10 eligible households use one, and about 2 in 3 don\'t know they exist.',
+                    'timeline' => [
+                        ['19 November 2026', 'Ofcom writes to the UK Government about the "challenges with relying on the voluntary approach", and offers to work on "what further action may be needed".'],
+                        ['1 December 2026',  'Ofcom\'s annual report shows gigabit broadband reaching 92% of urban homes in Scotland and 60% of rural ones.'],
+                    ],
+                    'detail' => [],
+                    'links' => [
+                        ['/news-item?slug=ofcom-letter-social-tariffs-voluntary-limits', 'What Ofcom told ministers'],
+                        ['/news-item?slug=ofcom-connected-nations-2026-scotland', 'Ofcom\'s 2026 coverage figures'],
+                        ['https://www.ofcom.org.uk/phones-and-broadband/saving-money/social-tariffs', 'Ofcom: social tariffs'],
+                    ],
+                ],
+                [
+                    'id'      => 'scottish-housing-regulator',
+                    'name'    => 'Scottish Housing Regulator',
+                    'role'    => 'Regulates social landlords',
+                    'state'   => 'gap',
+                    'verdict' => 'Does not ask social landlords to report on whether tenants can get online.',
+                    'summary' => 'The regulator oversees housing associations and council housing. Digital inclusion and tenant connectivity are not part of the performance reporting it requires, so the scale of digital exclusion among social housing tenants is largely unmeasured nationally.',
+                    'timeline' => [],
+                    'detail'   => [],
+                    'links' => [
+                        ['https://www.scottishhousingregulator.gov.uk/', 'Scottish Housing Regulator'],
+                    ],
+                ],
+            ];
+            ?>
 
-                <div class="community-net-item">
-                    <div class="community-net-meta">
-                        <span class="pill pill--forming">Local government body</span>
-                        <span class="pill pill--seeking" style="margin-left:0.4rem">Audit Scotland: no clear action plan</span>
-                    </div>
-                    <h3 class="community-net-name">COSLA Digital Office</h3>
-                    <p>
-                        COSLA's Digital Office co-owns the national Digital Strategy for Scotland (jointly with Scottish Government), which commits under "No-One Left Behind" to world-leading digital inclusion. The strategy also commits to "Digital Education and Skills" and "An Ethical Digital Nation."
-                    </p>
-                    <p>
-                        In August 2024, Audit Scotland published <em>Tackling Digital Exclusion</em> — an independent assessment that was direct in its findings: roughly 1 in 6 Scottish adults (15%) lack the foundation digital skills needed for everyday life — the same figure the Scottish Government cites elsewhere as "15% lack foundational digital competencies"; momentum has stalled and leadership has weakened since the pandemic-era Connecting Scotland programme; <strong>there is no clear action plan for reducing exclusion, and it is unclear who is responsible</strong> across Scottish Government, local government, and the third sector. The Digital Inclusion Alliance had made slow progress and governance groups met infrequently. Audit Scotland called on Scottish Government and COSLA to develop a clear action plan with defined leadership by end of 2024/25.
-                    </p>
-                    <p>
-                        COSLA's own internal paper (LD/24/025, May 2024) acknowledged the strategy needed refreshing and flagged reduced funding to local areas as a risk to delivery. The Third Force News summarised the situation as: <em>"No leadership, no momentum: Scottish Government has failed to act on digital exclusion."</em>
-                    </p>
-                    <p>
-                        In November 2025, the Scottish Government published a refreshed <em>Digital Strategy for Scotland: vision statement</em>, developed jointly with COSLA, alongside the first in a promised series of delivery plans — the strategy refresh Audit Scotland had called for. Worth acknowledging as real movement. But that first delivery plan covers sustainable digital public services, not digital exclusion specifically, and the vision statement's own Performance Framework is described as still being refreshed. At that point, no delivery plan or named accountable lead for digital exclusion had been published.
-                    </p>
-                    <p>
-                        In September 2026, answering written questions from Carol Mochan MSP, the Scottish Government said it is developing a dedicated <strong>Digital Inclusion Delivery Plan, "to be published later this year"</strong>, setting out clear actions and "how progress will be measured and reported." That's the plan Audit Scotland asked for.
-                    </p>
-                    <p>
-                        <strong>Update, 24 November 2026:</strong> the <a href="https://www.gov.scot/publications/digital-inclusion-action-plan/"<?= external_link_attrs('https://www.gov.scot/publications/digital-inclusion-action-plan/') ?>>Digital Inclusion Delivery Plan 2026–2029</a> was published, jointly with COSLA, on 23 November 2026. In <a href="https://www.parliament.scot/chamber-and-committees/questions-and-answers/question?ref=S7W-04962"<?= external_link_attrs('https://www.parliament.scot/chamber-and-committees/questions-and-answers/question?ref=S7W-04962') ?>>written answer S7W-04962</a>, Tom Arthur confirmed that, as Minister for Business and Fair Work, he has ministerial responsibility for digital inclusion. So both gaps Audit Scotland identified now have an answer on paper. The plan has 12 actions to 2029, but it attaches no budget, sets no targets, and none of its actions is about broadband or mobile coverage. <a href="/news-item?slug=digital-inclusion-delivery-plan-published">Read our analysis of what's in it &rarr;</a>
-                    </p>
-                    <p>
-                        Independent evidence backs this up: Citizens Advice Scotland told the Scottish Parliament's Public Audit Committee that digitally excluded clients recorded across its bureaux network rose 59% in two years — from 1,932 in 2021/22 to 3,065 in 2023/24 — with advisers spending an increasing share of their time helping people navigate digital-by-default public services rather than giving advice on the issues that brought them in.
-                    </p>
-                    <p>
-                        Note: a separate body — the <strong>Digital Office for Scottish Local Government</strong> (digitaloffice.scot) — is hosted at COSLA but operates independently, focused on digital transformation and data maturity within councils. It is distinct from COSLA's own Digital Office function.
-                    </p>
-                    <a class="community-net-link" href="https://audit.scot/uploads/2024-08/nr_240822_tackling_digital_exclusion.pdf"<?= external_link_attrs('https://audit.scot/uploads/2024-08/nr_240822_tackling_digital_exclusion.pdf') ?>>Audit Scotland: Tackling Digital Exclusion (August 2024, PDF) &rarr;</a>
-                    &nbsp;&middot;&nbsp;
-                    <a class="community-net-link" href="https://audit.scot/news/clearer-leadership-and-focus-needed-to-tackle-digital-exclusion"<?= external_link_attrs('https://audit.scot/news/clearer-leadership-and-focus-needed-to-tackle-digital-exclusion') ?>>Audit Scotland news release &rarr;</a>
-                    &nbsp;&middot;&nbsp;
-                    <a class="community-net-link" href="https://www.cosla.gov.uk/about-cosla/our-teams/digital-office"<?= external_link_attrs('https://www.cosla.gov.uk/about-cosla/our-teams/digital-office') ?>>COSLA Digital Office &rarr;</a>
-                    &nbsp;&middot;&nbsp;
-                    <a class="community-net-link" href="https://www.parliament.scot/-/media/files/committees/public-audit-committee/correspondence/2024/tackling-digital-exclusion-cas-to-pac-13-dec-2024.pdf"<?= external_link_attrs('https://www.parliament.scot/-/media/files/committees/public-audit-committee/correspondence/2024/tackling-digital-exclusion-cas-to-pac-13-dec-2024.pdf') ?>>Citizens Advice Scotland: evidence to the Public Audit Committee (PDF) &rarr;</a>
-                    &nbsp;&middot;&nbsp;
-                    <a class="community-net-link" href="https://www.gov.scot/publications/digital-strategy-scotland-vision-statement/"<?= external_link_attrs('https://www.gov.scot/publications/digital-strategy-scotland-vision-statement/') ?>>Digital Strategy for Scotland: vision statement (Nov 2025) &rarr;</a>
-                </div>
+            <div class="body-list">
+                <?php foreach ($bodies as $b): ?>
+                <article class="body-entry body-entry--<?= e($b['state']) ?>" id="<?= e($b['id']) ?>">
+                    <p class="body-entry__role"><?= e($b['role']) ?></p>
+                    <h3 class="body-entry__name"><?= e($b['name']) ?></h3>
+                    <p class="body-entry__verdict"><?= e($b['verdict']) ?></p>
+                    <p class="body-entry__summary"><?= e($b['summary']) ?></p>
 
-                <div class="community-net-item">
-                    <div class="community-net-meta">
-                        <span class="pill pill--forming">Scottish Government</span>
-                        <span class="pill pill--seeking" style="margin-left:0.4rem">Plan published, unfunded</span>
-                    </div>
-                    <h3 class="community-net-name">Scottish Government — digital inclusion</h3>
-                    <p>The Scottish Government declared a housing emergency in 2024. Connecting Scotland, its flagship digital inclusion programme, has had no successor since its Covid-era phase. A Digital Inclusion Delivery Plan was finally published on 23 November 2026, with Tom Arthur named as the minister responsible. But it attaches no budget, and its own text admits that funding is "siloed" and that "funding arrangements make it difficult to sustain activity". SCVO has described digital inclusion work in Scotland as "under-resourced, undervalued, and increasingly stretched."</p>
-                    <a class="community-net-link" href="https://www.gov.scot/policies/digital/"<?= external_link_attrs('https://www.gov.scot/policies/digital/') ?>>Scottish Government: digital policy &rarr;</a>
-                </div>
+                    <?php if ($b['timeline'] || $b['detail']): ?>
+                    <details class="body-entry__more">
+                        <summary>The detail<span class="visually-hidden">: <?= e($b['name']) ?></span></summary>
+                        <?php if ($b['timeline']): ?>
+                        <ol class="body-timeline">
+                            <?php foreach ($b['timeline'] as [$when, $what]): ?>
+                            <li><span class="body-timeline__when"><?= e($when) ?></span> <span class="body-timeline__what"><?= e($what) ?></span></li>
+                            <?php endforeach; ?>
+                        </ol>
+                        <?php endif; ?>
+                        <?php foreach ($b['detail'] as $para): ?>
+                            <p><?= e($para) ?></p>
+                        <?php endforeach; ?>
+                    </details>
+                    <?php endif; ?>
 
-                <div class="community-net-item">
-                    <div class="community-net-meta">
-                        <span class="pill pill--forming">Regulator</span>
-                        <span class="pill pill--forming" style="margin-left:0.4rem">Social tariff powers under-used</span>
-                    </div>
-                    <h3 class="community-net-name">Ofcom</h3>
-                    <p>Ofcom monitors social tariffs and sets expectations for how providers promote them, but it has no power to require providers to offer one. Fewer than 1 in 10 eligible households use the social tariff they are entitled to, and about 2 in 3 don't know these deals exist. In November 2026, Ofcom told the UK Government there are limits to what this voluntary approach can achieve. <a href="/news-item?slug=ofcom-letter-social-tariffs-voluntary-limits">What Ofcom said &rarr;</a></p>
-                    <a class="community-net-link" href="https://www.ofcom.org.uk/phones-and-broadband/saving-money/social-tariffs"<?= external_link_attrs('https://www.ofcom.org.uk/phones-and-broadband/saving-money/social-tariffs') ?>>Ofcom: social tariffs &rarr;</a>
-                </div>
-
-                <div class="community-net-item">
-                    <div class="community-net-meta">
-                        <span class="pill pill--forming">Housing regulator</span>
-                        <span class="pill pill--forming" style="margin-left:0.4rem">No digital inclusion requirement</span>
-                    </div>
-                    <h3 class="community-net-name">Scottish Housing Regulator</h3>
-                    <p>The Scottish Housing Regulator oversees RSLs and local council housing. It does not currently require RSLs to report on digital inclusion or tenant connectivity as part of regulatory performance reporting — meaning the scale of digital exclusion among social housing tenants remains largely unmeasured at a national level.</p>
-                    <a class="community-net-link" href="https://www.scottishhousingregulator.gov.uk/"<?= external_link_attrs('https://www.scottishhousingregulator.gov.uk/') ?>>Scottish Housing Regulator &rarr;</a>
-                </div>
+                    <ul class="body-entry__links">
+                        <?php foreach ($b['links'] as [$href, $label]): ?>
+                        <li><a href="<?= e($href) ?>"<?= $ext($href) ?>><?= e($label) ?> &rarr;</a></li>
+                        <?php endforeach; ?>
+                    </ul>
+                </article>
+                <?php endforeach; ?>
             </div>
 
             <h2>The 32 Scottish councils</h2>

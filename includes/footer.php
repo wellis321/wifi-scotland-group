@@ -46,6 +46,7 @@ declare(strict_types=1);
     </div>
     <div class="wrap footer-meta">
         <p>&copy; <?= date('Y') ?> <?= e(SITE_BRAND) ?> &mdash; Volunteer-led and independent.</p>
+        <p class="footer-small">No tracking or advertising cookies. One temporary security cookie protects our forms. <a href="/privacy">Privacy</a></p>
         <p class="footer-legal">
             <a href="/privacy">Privacy</a>
             <span aria-hidden="true">&middot;</span>
@@ -132,56 +133,6 @@ declare(strict_types=1);
 </script>
 <?= $pageExtraScripts ?? '' ?>
 
-<!-- Cookie notice -->
-<div id="wires-cookie-notice" class="cookie-notice" role="dialog" aria-label="Cookie notice" aria-live="polite" tabindex="-1" hidden>
-    <div class="cookie-notice__inner wrap">
-        <p class="cookie-notice__text">
-            This site uses a single security cookie to keep forms safe — it stores no personal data and is deleted when you close your browser.
-            <span class="cookie-notice__extra">We don't use advertising or tracking cookies.</span>
-            <a href="/privacy">Privacy notice</a>
-        </p>
-        <button class="btn btn-sm cookie-notice__btn" id="wires-cookie-ok" type="button">Got it</button>
-    </div>
-</div>
-<script>
-(function () {
-    var notice = document.getElementById('wires-cookie-notice');
-    var btn    = document.getElementById('wires-cookie-ok');
-    if (!notice) return;
-
-    function setCookie(name, days) {
-        var expires = new Date(Date.now() + days * 864e5).toUTCString();
-        document.cookie = name + '=1; expires=' + expires + '; path=/; SameSite=Lax';
-    }
-
-    function hasCookie(name) {
-        return document.cookie.split('; ').some(function (c) {
-            return c.split('=')[0] === name;
-        });
-    }
-
-    if (!hasCookie('wires_ack')) {
-        notice.removeAttribute('hidden');
-        // Deferred to the next frame so the browser can apply the hidden->visible
-        // style change on its own render cycle instead of a forced synchronous reflow.
-        requestAnimationFrame(function () { notice.focus(); });
-    }
-
-    if (btn) {
-        btn.addEventListener('click', function () {
-            setCookie('wires_ack', 365);
-            notice.setAttribute('hidden', '');
-        });
-    }
-
-    document.addEventListener('keydown', function (e) {
-        if (e.key === 'Escape' && !notice.hasAttribute('hidden')) {
-            setCookie('wires_ack', 365);
-            notice.setAttribute('hidden', '');
-        }
-    });
-})();
-</script>
 <script src="<?= e(asset_url('/js/animations.js')) ?>" defer></script>
 </body>
 </html>
