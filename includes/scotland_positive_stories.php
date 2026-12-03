@@ -65,6 +65,12 @@ function load_scotland_positive_stories(): array
                 $item['caveat'] = $c;
             }
         }
+        // Optional presentation fields.
+        foreach (['place', 'region', 'figure', 'figure_label', 'lesson', 'quote', 'quote_by'] as $opt) {
+            if (isset($row[$opt]) && is_string($row[$opt]) && trim($row[$opt]) !== '') {
+                $item[$opt] = trim($row[$opt]);
+            }
+        }
         $out[] = $item;
     }
 

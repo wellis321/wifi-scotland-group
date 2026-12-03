@@ -377,12 +377,12 @@ function load_figures(): array
     'Glasgow, Scottish councils & Audit Scotland' => [
         [
             'claim'   => '35% of households in Glasgow\'s social rented housing (circa 38,500) do not use home broadband; 32 RSLs, covering 75% of social housing stock, back the strategy',
-            'used_on' => [['label' => 'Scottish policy', 'href' => '/scotland'], ['label' => 'Who is acting?', 'href' => '/accountability']],
+            'used_on' => [['label' => 'Scottish policy', 'href' => '/scotland'], ['label' => 'Who is acting?', 'href' => '/accountability'], ['label' => 'Stories from Scotland', 'href' => '/scotland-stories']],
             'source'  => 'Glasgow City Council — Digital Housing Strategy 2022–2028',
             'url'     => 'https://glasgow.gov.uk/media/1717/Glasgow-s-Digital-Housing-Strategy/pdf/Glasgows_Digital_Housing_Strategy.pdf',
             'date'    => 'Nov 2022',
-            'note'    => 'Corrected from "65% do not use" — the strategy actually states 65% of social rented households use broadband (p.7/p.4), meaning 35%, around 38,500 households, do not (p.20, the more precise figure). The two numbers were transposed in an earlier pass; re-verified directly against the source PDF.',
-            'corrected_on' => '2026-08-01',
+            'note'    => 'Corrected from "65% do not use" — the strategy actually states 65% of social rented households use broadband (p.7/p.4), meaning 35%, around 38,500 households, do not (p.20, the more precise figure). The two numbers were transposed in an earlier pass; re-verified directly against the source PDF. The Stories from Scotland page was missed in that correction and still said 65% until 3 Dec 2026, when it was rewritten.',
+            'corrected_on' => '2026-12-03',
         ],
         [
             'claim'   => 'Connecting Scotland supported more than 60,000 households during the pandemic',

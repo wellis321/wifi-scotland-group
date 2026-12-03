@@ -5051,3 +5051,38 @@ html.js .fade-up.is-visible {
     .help-chooser__list a, .help-chooser__go { transition: none; }
     .help-chooser__list a:hover .help-chooser__go { transform: none; }
 }
+
+
+/* ─── Stories page: the atlas layout with a big figure and a lesson ─────── */
+.atlas--stories { margin-top: 0; }
+.atlas__figure-label {
+    max-width: 22ch;
+    font-size: 1.05rem;
+    font-weight: 600;
+    line-height: 1.35;
+    color: var(--ink);
+}
+.atlas--stories .atlas__place { color: var(--signal-dark); text-transform: none; }
+.atlas__quote {
+    margin: 0 0 1.25rem;
+    padding: 0 0 0 1.1rem;
+    border-left: 5px solid var(--ink);
+}
+.atlas__quote p {
+    margin: 0;
+    font-family: var(--font-display);
+    font-size: clamp(1.25rem, 2.1vw, 1.5rem);
+    font-weight: 700;
+    line-height: 1.25;
+}
+.atlas__quote footer { margin-top: 0.5rem; font-size: 0.9rem; font-weight: 700; color: var(--muted); }
+.atlas__lesson {
+    margin: 0 0 1.25rem;
+    padding: 0.9rem 1rem;
+    background: var(--cream);
+    border: 1px solid var(--line);
+    font-size: 1.05rem;
+    line-height: 1.55;
+}
+.atlas__link { display: flex; flex-wrap: wrap; gap: 0.4rem 1.5rem; }
+.atlas__caveat { margin: 0.9rem 0 0; font-size: 0.88rem; color: var(--muted); }
