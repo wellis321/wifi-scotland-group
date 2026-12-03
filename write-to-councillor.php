@@ -3,6 +3,7 @@
 declare(strict_types=1);
 
 require_once __DIR__ . '/includes/bootstrap.php';
+require_once __DIR__ . '/includes/line_art.php';
 
 $pageTitle       = 'Write to Your Councillor — Free Template Letter';
 $pageDescription = 'A free, ready-to-use template letter about broadband access and digital inclusion. Personalise it in minutes and send it straight to your councillor via WriteToThem.com.';
@@ -45,7 +46,7 @@ require_once __DIR__ . '/includes/header.php';
                 </div>
             </div>
 
-            <h2>1. Personalise your letter</h2>
+            <h2 class="step-heading"><?= line_art('pen', 'step-heading__art') ?><span>1. Personalise your letter</span></h2>
             <p>Fill in the fields below. The template updates as you type — nothing is sent until you copy and paste it into WriteToThem.com yourself.</p>
 
             <div class="letter-form">
@@ -70,7 +71,7 @@ require_once __DIR__ . '/includes/header.php';
                 </div>
             </div>
 
-            <h2>2. Copy your letter</h2>
+            <h2 class="step-heading"><?= line_art('copy', 'step-heading__art') ?><span>2. Copy your letter</span></h2>
             <p>The letter below updates as you fill in the form above.</p>
 
             <div class="letter-output-wrap">
@@ -81,7 +82,7 @@ require_once __DIR__ . '/includes/header.php';
                 </div>
             </div>
 
-            <h2>3. Find your councillor and send</h2>
+            <h2 class="step-heading"><?= line_art('send', 'step-heading__art') ?><span>3. Find your councillor and send</span></h2>
 
             <div class="councillor-routes">
                 <a class="councillor-route" href="https://www.writetothem.com/"<?= external_link_attrs('https://www.writetothem.com/') ?>>
@@ -102,7 +103,7 @@ require_once __DIR__ . '/includes/header.php';
                 <p>"The response becomes public record. Ask the question, then follow it up."</p>
             </div>
 
-            <h2>What to do with the response</h2>
+            <h2 class="step-heading"><?= line_art('reply', 'step-heading__art') ?><span>What to do with the response</span></h2>
             <ul>
                 <li>Share it with your community group or WIRES local group.</li>
                 <li>If the answer is evasive, submit a follow-up question at the next full council meeting.</li>

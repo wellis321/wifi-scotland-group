@@ -26,6 +26,19 @@
         statsObs.observe(statsContainer);
     }
 
+    /* ── Line drawings: draw each one once, as it scrolls into view ───────── */
+    var lineArt = document.querySelectorAll('.line-art');
+    if (lineArt.length) {
+        var artObs = new IntersectionObserver(function (entries) {
+            entries.forEach(function (entry) {
+                if (!entry.isIntersecting) return;
+                entry.target.classList.add('is-drawn');
+                artObs.unobserve(entry.target);
+            });
+        }, { threshold: 0.4 });
+        lineArt.forEach(function (el) { artObs.observe(el); });
+    }
+
     /* ── Generic fade-up (path cards, argument items) ────────────────────── */
     var fadeEls = document.querySelectorAll('.fade-up');
     if (!fadeEls.length) return;

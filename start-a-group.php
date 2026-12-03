@@ -3,6 +3,7 @@
 declare(strict_types=1);
 
 require_once __DIR__ . '/includes/bootstrap.php';
+require_once __DIR__ . '/includes/line_art.php';
 
 $pageTitle = 'Start a local group';
 $pageDescription = 'A step-by-step guide to starting a WIRES local group in your council area. You do not need to be an expert—you need a concern and a couple of neighbours.';
@@ -28,36 +29,42 @@ require_once __DIR__ . '/includes/header.php';
         <ol class="start-group-steps">
             <li class="start-group-step">
                 <div>
+                    <?= line_art('people', 'step-art') ?>
                     <h3>Find two or three people who care</h3>
                     <p>You do not need a big turnout to start. Talk to people in your block, at the library, in your tenants' association, or at the school gate. The question is simple: does unreliable or unaffordable internet affect people you know? If yes, you have the basis of a group.</p>
                 </div>
             </li>
             <li class="start-group-step">
                 <div>
+                    <?= line_art('meeting', 'step-art') ?>
                     <h3>Hold a first informal meeting</h3>
                     <p>A community centre, library café, or someone's living room all work. The goal is not to have all the answers—it is to agree what the problem looks like in your area and what you could realistically do about it. One hour is enough to start.</p>
                 </div>
             </li>
             <li class="start-group-step">
                 <div>
+                    <?= line_art('envelope', 'step-art') ?>
                     <h3>Tell us you exist</h3>
                     <p>Use the <a href="/contact">contact form</a> and mention your council area and a name or email we can use. We will add your group to the <a href="/groups">groups page</a>, include you in national campaign updates, and connect you with others doing similar work elsewhere in Scotland.</p>
                 </div>
             </li>
             <li class="start-group-step">
                 <div>
+                    <?= line_art('map', 'step-art') ?>
                     <h3>Map your local picture</h3>
                     <p>Which broadband schemes are available in your area? Does your council have a digital strategy? Is the community centre running any digital skills sessions? Are there mobile signal black spots on your high street? Knowing this puts you on the front foot before any meeting with officials.</p>
                 </div>
             </li>
             <li class="start-group-step">
                 <div>
+                    <?= line_art('chamber', 'step-art') ?>
                     <h3>Show up in democratic spaces</h3>
                     <p>Ask your community council for a standing agenda item on connectivity. Submit questions to your local councillor when budget lines touch digital infrastructure. Attend full council or scrutiny committees when relevant items come up—your presence changes what officials say and remember.</p>
                 </div>
             </li>
             <li class="start-group-step">
                 <div>
+                    <?= line_art('loop', 'step-art') ?>
                     <h3>Feed what you find back</h3>
                     <p>Your on-the-ground experience is what national policy usually misses. Send us local stories, broken information links, confusing leaflets, and anything that made your neighbours frustrated or confused. What you see in your street matters to the campaign as a whole.</p>
                 </div>

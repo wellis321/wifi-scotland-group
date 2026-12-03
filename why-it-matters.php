@@ -3,6 +3,7 @@
 declare(strict_types=1);
 
 require_once __DIR__ . '/includes/bootstrap.php';
+require_once __DIR__ . '/includes/line_art.php';
 
 $pageTitle = 'Why home connectivity matters';
 $pageDescription = 'Evidence from UK and Scottish sources on everyday reliance on the internet, harms of being under-connected, and who is most affected—not legal advice.';
@@ -52,6 +53,18 @@ require_once __DIR__ . '/includes/header.php';
         <p>
             Life admin has moved online, whether or not your connection is ready for it. Public services, employers, schools, banks, and landlords now assume you can bank, apply, and upload from home — on a connection stable enough for forms, video calls, and file uploads.
         </p>
+        <div class="online-life" aria-labelledby="online-life-heading">
+            <h3 id="online-life-heading" class="online-life__title">Everyday things that now assume you're online</h3>
+            <ul class="online-life__list">
+                <li><?= line_art('doctor') ?><span>Booking a doctor's appointment</span></li>
+                <li><?= line_art('claim') ?><span>Managing a Universal Credit claim</span></li>
+                <li><?= line_art('job') ?><span>Applying for a job</span></li>
+                <li><?= line_art('homework') ?><span>Doing homework set online</span></li>
+                <li><?= line_art('bank') ?><span>Banking and paying bills</span></li>
+                <li><?= line_art('family') ?><span>Seeing family on a video call</span></li>
+            </ul>
+        </div>
+
         <p>Here's how much everyday life already assumes you're online:</p>
 
         <div class="stat-strip">

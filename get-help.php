@@ -3,6 +3,7 @@
 declare(strict_types=1);
 
 require_once __DIR__ . '/includes/bootstrap.php';
+require_once __DIR__ . '/includes/line_art.php';
 require_once __DIR__ . '/includes/schemes_data.php';
 
 // Title and description use the words people search with (Search Console, Nov 2026):
@@ -168,6 +169,17 @@ require_once __DIR__ . '/includes/header.php';
                                 <dd><?= e((string)($s['how_to_apply'] ?? $s['how'] ?? '')) ?></dd>
                             </div>
                         </dl>
+
+                        <?php if ($s['slug'] === 'social-tariffs'): ?>
+                        <div class="steps-art" aria-labelledby="tariff-steps-heading">
+                            <h3 id="tariff-steps-heading" class="steps-art__title">Getting one, in three steps</h3>
+                            <ol class="steps-art__list">
+                                <li><?= line_art('qualify') ?><strong>Check you qualify</strong><span>You get Universal Credit, Pension Credit, Employment and Support Allowance, Jobseeker's Allowance or Income Support.</span></li>
+                                <li><?= line_art('call') ?><strong>Contact a provider</strong><span>Your current provider or a new one. Ask for their social tariff by name.</span></li>
+                                <li><?= line_art('switch') ?><strong>Let them check, then switch</strong><span>Providers can confirm your benefit with the DWP, so you don't need paper proof.</span></li>
+                            </ol>
+                        </div>
+                        <?php endif; ?>
 
                         <?php if (!empty($s['note'])): ?>
                             <div class="scheme-note">
