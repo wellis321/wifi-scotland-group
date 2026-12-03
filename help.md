@@ -6,7 +6,7 @@ No fixed address? Read this first. Most schemes require a permanent address and 
 
 National Databank — free SIM cards (Vodafone 40GB, O2 25GB, Three 24GB) via 4,000+ partner hubs. Ask at a local library or foodbank.
 
-Social tariffs — cheaper broadband (£12.50–£20/month) for people on Universal Credit and other qualifying benefits. Only 1 in 12 eligible households use one, mostly because 7 in 10 have never heard they exist. No paper proof needed — just ask your provider.
+Social tariffs — cheaper broadband (from around £12.50 a month) for people on Universal Credit and other qualifying benefits. Only 1 in 12 eligible households use one, and about 2 in 3 don't know they exist. No paper proof needed — just ask your provider.
 
 R100 — Scottish Government's £697m programme extending superfast broadband to every premises; 100,000+ connected so far, completion expected 2028.
 

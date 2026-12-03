@@ -93,8 +93,8 @@ require_once __DIR__ . '/includes/header.php';
                 <span class="stat-label">households entitled to a social tariff are actually using one — 532,000 of 6.2 million eligible</span>
             </div>
             <div class="stat-item">
-                <span class="stat-value">70%</span>
-                <span class="stat-label">of people on benefits have never heard that social tariffs exist</span>
+                <span class="stat-value">2 in 3</span>
+                <span class="stat-label">people who qualify don't know that social tariffs exist</span>
             </div>
             <div class="stat-item">
                 <span class="stat-value">£200</span>

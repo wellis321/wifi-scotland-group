@@ -142,7 +142,7 @@ require_once __DIR__ . '/includes/header.php';
                         <span class="pill pill--forming" style="margin-left:0.4rem">Social tariff powers under-used</span>
                     </div>
                     <h3 class="community-net-name">Ofcom</h3>
-                    <p>Ofcom has the power to require ISPs to offer social tariffs and to monitor take-up. Only 1 in 12 eligible households currently use the social tariff they are entitled to, and 70% of people on benefits have never heard of them. Ofcom has published data on this but has not used regulatory powers to mandate active promotion by providers.</p>
+                    <p>Ofcom monitors social tariffs and sets expectations for how providers promote them, but it has no power to require providers to offer one. Fewer than 1 in 10 eligible households use the social tariff they are entitled to, and about 2 in 3 don't know these deals exist. In November 2026, Ofcom told the UK Government there are limits to what this voluntary approach can achieve. <a href="/news-item?slug=ofcom-letter-social-tariffs-voluntary-limits">What Ofcom said &rarr;</a></p>
                     <a class="community-net-link" href="https://www.ofcom.org.uk/phones-and-broadband/saving-money/social-tariffs"<?= external_link_attrs('https://www.ofcom.org.uk/phones-and-broadband/saving-money/social-tariffs') ?>>Ofcom: social tariffs &rarr;</a>
                 </div>
 

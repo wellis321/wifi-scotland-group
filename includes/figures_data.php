@@ -23,6 +23,15 @@ function load_figures(): array
     return [
     'Social tariffs & broadband affordability' => [
         [
+            'claim'   => 'Ofcom has no power to require broadband providers to offer social tariffs',
+            'used_on' => [['label' => 'Who is acting?', 'href' => '/accountability'], ['label' => 'News', 'href' => '/news-item?slug=ofcom-letter-social-tariffs-voluntary-limits']],
+            'source'  => 'Ofcom — letter to the UK Government on broadband affordability and social tariffs',
+            'url'     => 'https://www.ofcom.org.uk/siteassets/resources/documents/about-ofcom/public-correspondence/2026/letter-to-dcms-on-broadband-affordability-and-social-tariffs.pdf',
+            'date'    => '19 Nov 2026',
+            'note'    => 'Corrected: the accountability tracker said "Ofcom has the power to require ISPs to offer social tariffs" and "has not used regulatory powers to mandate active promotion". Ofcom\'s letter states: "we do not have regulatory powers to require providers to offer social tariffs." Corrected on 3 Dec 2026.',
+            'corrected_on' => '2026-12-03',
+        ],
+        [
             'claim'   => 'Social tariffs start from around £12.50 a month and run to about £25 for faster speeds; BT\'s Home Essentials (67 Mbit/s) has risen from £20 a month in 2021 to £25',
             'used_on' => [['label' => 'Get help', 'href' => '/get-help'], ['label' => 'Home', 'href' => '/'], ['label' => 'News', 'href' => '/news-item?slug=ofcom-letter-social-tariffs-voluntary-limits']],
             'source'  => 'Ofcom — letter to the UK Government on broadband affordability and social tariffs',
@@ -49,13 +58,13 @@ function load_figures(): array
             'corrected_on' => '2026-11-24',
         ],
         [
-            'claim'   => '70% of people on benefits have never heard that social tariffs exist',
-            'used_on' => [['label' => 'Home', 'href' => '/'], ['label' => 'Why it matters', 'href' => '/why-it-matters'], ['label' => 'Who is acting?', 'href' => '/accountability']],
-            'source'  => 'Ofcom — Pricing and consumer engagement 2025',
-            'url'     => 'https://www.ofcom.org.uk/phones-and-broadband/bills-and-charges/pricing-and-consumer-engagement',
-            'date'    => 'Feb 2026 (survey data Oct 2025)',
-            'note'    => 'Corrected from a previously-published 55% — that number didn\'t match any Ofcom awareness-tracking wave. Ofcom\'s own series has moved 84% → 69% → 53% → 69% → 70% since 2022, so re-check this one every time Ofcom publishes. Update, 3 Dec 2026: Ofcom\'s letter to the UK Government of 19 November 2026 gives a newer figure, "only around a third (34%) are aware of social tariffs", which would make it about 66% unaware. The 70% here is still what the cited report says, so it stands until Ofcom publishes the next full report.',
-            'corrected_on' => '2026-08-01',
+            'claim'   => 'About 2 in 3 people who qualify for a social tariff don\'t know they exist (only around a third, 34%, are aware)',
+            'used_on' => [['label' => 'Home', 'href' => '/'], ['label' => 'Why it matters', 'href' => '/why-it-matters'], ['label' => 'Who is acting?', 'href' => '/accountability'], ['label' => 'Get help', 'href' => '/get-help']],
+            'source'  => 'Ofcom — letter to the UK Government on broadband affordability and social tariffs',
+            'url'     => 'https://www.ofcom.org.uk/siteassets/resources/documents/about-ofcom/public-correspondence/2026/letter-to-dcms-on-broadband-affordability-and-social-tariffs.pdf',
+            'date'    => '19 Nov 2026',
+            'note'    => 'Corrected on 3 Dec 2026 from "70% of people on benefits have never heard that social tariffs exist" (Ofcom, Pricing and consumer engagement 2025). Ofcom\'s letter gives the newer figure: "only around a third (34%) are aware of social tariffs". Ofcom\'s series has moved 84% → 69% → 53% → 69% → 70% → about 66% unaware since 2022, so re-check it every time Ofcom publishes. Before August 2026 this site wrongly gave 55%. Older news items keep the figure that was current when they were published.',
+            'corrected_on' => '2026-12-03',
         ],
         [
             'claim'   => 'A social tariff can save an eligible household around £200 a year',

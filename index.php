@@ -109,11 +109,11 @@ require_once __DIR__ . '/includes/header.php';
                 <span class="statement-stat__label">UK households on Universal Credit or other qualifying benefits can get a social tariff</span>
             </div>
             <div class="statement-stat stat-anim">
-                <span class="statement-stat__value">70%</span>
-                <span class="statement-stat__label">of people on benefits have never heard that social tariffs exist</span>
+                <span class="statement-stat__value">2 in 3</span>
+                <span class="statement-stat__label">people who qualify don't know that social tariffs exist</span>
             </div>
         </div>
-        <p class="statement-band-source">Source: Ofcom, Pricing and consumer engagement 2025 &middot; <a href="/get-help#social-tariffs">Find out if you qualify</a></p>
+        <p class="statement-band-source">Sources: Ofcom, Pricing and consumer engagement 2025; Ofcom letter to the UK Government, November 2026 &middot; <a href="/get-help#social-tariffs">Find out if you qualify</a></p>
     </div>
 </section>
 
