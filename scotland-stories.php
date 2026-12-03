@@ -40,6 +40,15 @@ require_once __DIR__ . '/includes/header.php';
                             <span class="atlas__place"><?= e($story['figure']) ?></span>
                             <span class="atlas__figure-label"><?= e($story['figure_label'] ?? '') ?></span>
                         <?php endif; ?>
+                        <?php if (!empty($story['photo'])): ?>
+                        <figure class="atlas__photo">
+                            <picture>
+                                <source srcset="/images/stories/<?= e($story['photo']) ?>.webp" type="image/webp">
+                                <img src="/images/stories/<?= e($story['photo']) ?>.jpg" width="<?= (int) $story['photo_w'] ?>" height="<?= (int) $story['photo_h'] ?>" alt="<?= e($story['photo_alt'] ?? '') ?>" loading="lazy" decoding="async">
+                            </picture>
+                            <figcaption><?= e($story['photo_caption'] ?? '') ?>. Photo: <a href="<?= e($story['photo_url'] ?? '') ?>"<?= external_link_attrs((string) ($story['photo_url'] ?? '')) ?>><?= e($story['photo_author'] ?? '') ?></a>, <a href="https://creativecommons.org/licenses/by-sa/2.0/"<?= external_link_attrs('https://creativecommons.org/licenses/by-sa/2.0/') ?>>CC BY-SA 2.0</a></figcaption>
+                        </figure>
+                        <?php endif; ?>
                     </div>
                     <div class="atlas__what">
                         <p class="atlas__model"><?= e($story['place'] ?? '') ?><?php if (!empty($story['region'])): ?> &middot; <?= e($story['region']) ?><?php endif; ?><?php if ($story['when'] !== ''): ?> &middot; <?= e($story['when']) ?><?php endif; ?></p>

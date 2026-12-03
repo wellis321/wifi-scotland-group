@@ -11,7 +11,14 @@
     "lesson": "Communities can organise their way to a connection, if there is a scheme to help pay for it. The voucher scheme that made this possible closed to new applications in November 2026.",
     "when": "2022",
     "primary_label": "Scottish Government: Full fibre speeds for Mouswald community",
-    "primary_url": "https://digitalconnectivity.campaign.gov.scot/full-fibre-speeds-for-mouswald-community"
+    "primary_url": "https://digitalconnectivity.campaign.gov.scot/full-fibre-speeds-for-mouswald-community",
+    "photo": "mouswald",
+    "photo_alt": "Mouswald Parish Church, a white-painted church with a small bell tower, beside its graveyard",
+    "photo_caption": "Mouswald Parish Church",
+    "photo_author": "Peter Wood",
+    "photo_url": "https://www.geograph.org.uk/photo/4191632",
+    "photo_w": 640,
+    "photo_h": 480
   },
   {
     "place": "Glenavon",
@@ -24,7 +31,14 @@
     "when": "2019 onwards",
     "primary_label": "Scottish Government: Hyperoptic case study",
     "primary_url": "https://www.gov.scot/publications/scotlands-full-fibre-charter-hyperoptic-case-study/",
-    "caveat": "This is a case study published by the Scottish Government with the provider, so it tells the story from their side."
+    "caveat": "This is a case study published by the Scottish Government with the provider, so it tells the story from their side.",
+    "photo": "maryhill",
+    "photo_alt": "Traffic and a bus on Maryhill Road, Glasgow, lined with shops and flats",
+    "photo_caption": "Maryhill Road, Glasgow",
+    "photo_author": "M J Richardson",
+    "photo_url": "https://www.geograph.org.uk/photo/6196390",
+    "photo_w": 640,
+    "photo_h": 480
   },
   {
     "place": "Wester Ross",
@@ -38,7 +52,14 @@
     "primary_label": "Scotnet: Wester Ross rural broadband",
     "primary_url": "https://www.scotnet.co.uk/rural-broadband/wester-ross",
     "secondary_label": "Our report on the closure",
-    "secondary_url": "https://wires.org.uk/news-item?slug=highland-community-broadband-has-closed-and-that-matters"
+    "secondary_url": "https://wires.org.uk/news-item?slug=highland-community-broadband-has-closed-and-that-matters",
+    "photo": "ullapool",
+    "photo_alt": "Ullapool on the shore of Loch Broom, with hills behind",
+    "photo_caption": "Loch Broom and Ullapool",
+    "photo_author": "Colin Smith",
+    "photo_url": "https://www.geograph.org.uk/photo/2544889",
+    "photo_w": 640,
+    "photo_h": 480
   },
   {
     "place": "Glasgow",
@@ -53,7 +74,14 @@
     "primary_url": "https://www.glasgow.gov.uk/article/2692/Glasgow-s-Digital-Housing-Strategy-to-improve-housing-services-and-tackle-digital-exclusion",
     "secondary_label": "What every other council has",
     "secondary_url": "https://wires.org.uk/councils",
-    "caveat": "The strategy sets out intentions. We have not found a published evaluation of what it has achieved so far."
+    "caveat": "The strategy sets out intentions. We have not found a published evaluation of what it has achieved so far.",
+    "photo": "glasgow",
+    "photo_alt": "A red sandstone tenement on Shakespeare Street, Glasgow, with cars parked outside",
+    "photo_caption": "Shakespeare Street, Glasgow",
+    "photo_author": "Thomas Nugent",
+    "photo_url": "https://www.geograph.org.uk/photo/4890390",
+    "photo_w": 640,
+    "photo_h": 480
   },
   {
     "place": "Public libraries",
@@ -65,7 +93,14 @@
     "lesson": "Small sums spent on places people already use go a long way.",
     "when": "2014",
     "primary_label": "Scottish Library and Information Council: WiFi projects",
-    "primary_url": "https://scottishlibraries.org/wifi-projects-in-scottish-libraries/"
+    "primary_url": "https://scottishlibraries.org/wifi-projects-in-scottish-libraries/",
+    "photo": "orkney-library",
+    "photo_alt": "The Orkney Library and Archive building in Kirkwall, with a curved glass frontage",
+    "photo_caption": "Orkney Library and Archive, Kirkwall",
+    "photo_author": "Hugh Venables",
+    "photo_url": "https://www.geograph.org.uk/photo/7558777",
+    "photo_w": 640,
+    "photo_h": 427
   },
   {
     "place": "Connecting Scotland",
@@ -94,6 +129,13 @@
     "primary_label": "Ofcom: Connected Nations 2026, Scotland report",
     "primary_url": "https://www.ofcom.org.uk/phones-and-broadband/coverage-and-speeds/connected-nations-2026/nations-reports-2026",
     "secondary_label": "Coverage where you live",
-    "secondary_url": "https://wires.org.uk/councils"
+    "secondary_url": "https://wires.org.uk/councils",
+    "photo": "sutherland",
+    "photo_alt": "Rocky moorland in Sutherland, with distant mountains under a cloudy sky",
+    "photo_caption": "Sutherland, from Creag Dharaich",
+    "photo_author": "Julian Paren",
+    "photo_url": "https://www.geograph.org.uk/photo/6503306",
+    "photo_w": 640,
+    "photo_h": 427
   }
 ]

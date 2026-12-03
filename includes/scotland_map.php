@@ -84,3 +84,37 @@ function render_scotland_map(string $idPrefix = 'scotmap'): void
     </script>
     <?php
 }
+
+/**
+ * Small decorative map of Scotland with one council area picked out, for the
+ * top of a council page. The heading already names the council, so the map is
+ * hidden from screen readers.
+ */
+function render_council_locator(string $councilName): void
+{
+    $path = __DIR__ . '/../data/scotland-map.json';
+    $map  = is_readable($path) ? json_decode((string) file_get_contents($path), true) : null;
+    if (!is_array($map) || empty($map['areas'])) {
+        return;
+    }
+    $target = council_data_name($councilName);
+    [$x, $y, $w, $h] = $map['viewBox'];
+    $others = '';
+    $mine   = '';
+    foreach ($map['areas'] as $area) {
+        if ($area['name'] === $target) {
+            $mine .= $area['d'];
+        } else {
+            $others .= $area['d'];
+        }
+    }
+    if ($mine === '') {
+        return;
+    }
+    ?>
+    <svg class="locator" viewBox="<?= "$x $y $w $h" ?>" aria-hidden="true" focusable="false">
+        <path class="locator__rest" d="<?= e($others) ?>"/>
+        <path class="locator__here" d="<?= e($mine) ?>"/>
+    </svg>
+    <?php
+}

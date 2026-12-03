@@ -82,13 +82,16 @@ $currentNav      = 'councils';
 require_once __DIR__ . '/includes/header.php';
 ?>
 <header class="page-header">
-    <div class="wrap">
-        <p class="page-header__crumb"><a href="/councils">&larr; All 32 councils</a></p>
-        <h1>Does <?= e($fullName) ?> have a plan to get residents online?</h1>
-        <div class="council-verdict <?= e($verdict['class']) ?>">
-            <p class="council-verdict__answer"><?= e($verdict['answer']) ?>.</p>
-            <p class="council-verdict__text"><?= e($verdict['text']) ?></p>
+    <div class="wrap council-header">
+        <div class="council-header__text">
+            <p class="page-header__crumb"><a href="/councils">&larr; All 32 councils</a></p>
+            <h1>Does <?= e($fullName) ?> have a plan to get residents online?</h1>
+            <div class="council-verdict <?= e($verdict['class']) ?>">
+                <p class="council-verdict__answer"><?= e($verdict['answer']) ?>.</p>
+                <p class="council-verdict__text"><?= e($verdict['text']) ?></p>
+            </div>
         </div>
+        <div class="council-header__map"><?php require_once __DIR__ . '/includes/scotland_map.php'; render_council_locator($name); ?></div>
     </div>
 </header>
 

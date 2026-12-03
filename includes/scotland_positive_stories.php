@@ -66,11 +66,16 @@ function load_scotland_positive_stories(): array
             }
         }
         // Optional presentation fields.
-        foreach (['place', 'region', 'figure', 'figure_label', 'lesson', 'quote', 'quote_by'] as $opt) {
+        foreach (['place', 'region', 'figure', 'figure_label', 'lesson', 'quote', 'quote_by', 'photo', 'photo_alt', 'photo_caption', 'photo_author', 'photo_url'] as $opt) {
             if (isset($row[$opt]) && is_string($row[$opt]) && trim($row[$opt]) !== '') {
                 $item[$opt] = trim($row[$opt]);
             }
         }
+        if (isset($item['photo']) && !preg_match('/^[a-z0-9-]+$/', $item['photo'])) {
+            unset($item['photo']);
+        }
+        $item['photo_w'] = (int) ($row['photo_w'] ?? 640);
+        $item['photo_h'] = (int) ($row['photo_h'] ?? 480);
         $out[] = $item;
     }
 

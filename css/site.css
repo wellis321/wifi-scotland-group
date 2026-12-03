@@ -5086,3 +5086,44 @@ html.js .fade-up.is-visible {
 }
 .atlas__link { display: flex; flex-wrap: wrap; gap: 0.4rem 1.5rem; }
 .atlas__caveat { margin: 0.9rem 0 0; font-size: 0.88rem; color: var(--muted); }
+
+
+/* ─── Council pages: locator map beside the heading ─────────────────────── */
+.council-header { display: grid; gap: 1.5rem 3rem; align-items: center; }
+@media (min-width: 760px) {
+    .council-header { grid-template-columns: minmax(0, 1fr) clamp(9rem, 18vw, 13rem); }
+}
+@media (max-width: 759px) {
+    .council-header__map { width: 5.5rem; }
+}
+.locator { display: block; width: 100%; height: auto; overflow: visible; }
+.locator__rest { fill: color-mix(in srgb, var(--ink) 14%, var(--cream)); }
+.locator__here {
+    fill: var(--signal-dark);
+    stroke: var(--signal-dark);
+    stroke-width: 1.5;
+    stroke-linejoin: round;
+}
+@media (prefers-reduced-motion: no-preference) {
+    .locator__here { animation: locator-in 0.8s cubic-bezier(0.22, 1, 0.36, 1) 0.2s both; transform-box: fill-box; transform-origin: center; }
+    @keyframes locator-in { from { opacity: 0; transform: scale(1.25); } to { opacity: 1; transform: none; } }
+}
+
+
+/* ─── Stories page: real photographs of the places ──────────────────────── */
+.atlas__photo { margin: 1.25rem 0 0; }
+.atlas__photo img {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    filter: saturate(0.85) contrast(1.03);
+}
+.atlas__photo figcaption {
+    margin-top: 0.45rem;
+    font-size: 0.8rem;
+    line-height: 1.4;
+    color: var(--muted);
+}
+.atlas__photo figcaption a { color: inherit; }
