@@ -3,6 +3,7 @@
 declare(strict_types=1);
 
 require_once __DIR__ . '/includes/bootstrap.php';
+require_once __DIR__ . '/includes/news_art.php';
 
 $pageTitle = 'Connectivity as a public good';
 $pageDescription = 'A Scotland-rooted campaign for affordable, reliable internet access—backed by evidence and community action.';
@@ -292,6 +293,7 @@ $mapWorst = array_slice($mapStats, 0, 5, true);
             <div class="home-news-grid">
                 <?php foreach ($latestNews as $row): ?>
                     <article class="home-news-item">
+                        <?= news_visual((string) $row['slug'], (string) $row['title'], 'home') ?>
                         <p class="meta"><time datetime="<?= e((string) $row['published_at']) ?>"><?= e(format_date((string) $row['published_at'])) ?></time></p>
                         <h3><a href="<?= e('/news-item?slug=' . rawurlencode((string) $row['slug'])) ?>"><?= e((string) $row['title']) ?></a></h3>
                         <?php if (!empty($row['summary'])): ?>

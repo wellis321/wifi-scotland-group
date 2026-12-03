@@ -34,6 +34,14 @@ function line_art(string $name, string $class = ''): string
         'pen'       => '<path d="M4 20l1-4.5L16 4.5l3.5 3.5L8.5 19z"/><path d="M14 7l3.5 3.5"/><path' . $a . ' d="M12 20h8"/>',
         'copy'      => '<rect x="8" y="8" width="12.5" height="12.5" rx="1.5"/><path d="M16 8V5a1.5 1.5 0 0 0-1.5-1.5h-9A1.5 1.5 0 0 0 4 5v9a1.5 1.5 0 0 0 1.5 1.5H8"/><path' . $a . ' d="M11 12.5h6.5M11 16h4"/>',
         'send'      => '<path d="M21 3L3 10.5l7 3 3 7z"/><path' . $a . ' d="M21 3L10 13.5"/>',
+        // News topics
+        'tariff'    => '<path d="M3.5 12.5V4.5a1 1 0 0 1 1-1h8l8 8-9 9z"/><circle cx="8" cy="8" r="1.5"/><path' . $a . ' d="M12.5 10.5v6M10 14.2l2.5 2.5 2.5-2.5"/>',
+        'voucher'   => '<path d="M3 7.5h18v3a2 2 0 0 0 0 4v3H3v-3a2 2 0 0 0 0-4z"/><path' . $a . ' d="M15 7.5v10" stroke-dasharray="1.5 1.8"/><path d="M6.5 11h5M6.5 14h3.5"/>',
+        'mast'      => '<path d="M12 8v13M8.5 21L12 8l3.5 13M9.6 17h4.8M10.6 13h2.8"/><circle cx="12" cy="6.5" r="1.3"/><path' . $a . ' d="M8.3 3.8a5 5 0 0 0 0 5.4M15.7 3.8a5 5 0 0 1 0 5.4M5.6 2a8.5 8.5 0 0 0 0 9M18.4 2a8.5 8.5 0 0 1 0 9"/>',
+        'fibre'     => '<path d="M3.5 11L10 5.5l6.5 5.5M5 9.8V19h10V9.8"/><path d="M8.5 19v-4h3v4"/><path' . $a . ' d="M15 15c2.5 0 2-3 4-3s2 1.5 2.5 1.5"/>',
+        'scales'    => '<path d="M12 3.5v16.5M7.5 20.5h9M5 6.5h14"/><path d="M5 6.5l-2.5 6h5zM19 6.5l-2.5 6h5z"/><path' . $a . ' d="M2.5 12.5a2.5 2.5 0 0 0 5 0M16.5 12.5a2.5 2.5 0 0 0 5 0"/>',
+        'plan'      => '<path d="M6 3h8.5L19 7.5V21H6z"/><path d="M14.5 3v4.5H19"/><path d="M9 11.5h7M9 14.5h7M9 17.5h4"/><path' . $a . ' d="M16 17.5l3 3M19 17.5l-3 3"/>',
+        'megaphone' => '<path d="M3.5 10v4h3l8 4.5V5.5l-8 4.5z"/><path d="M6.5 14l1.5 5.5h2.5L9.5 15"/><path' . $a . ' d="M18 9.5a3.5 3.5 0 0 1 0 5M20.5 7a7 7 0 0 1 0 10"/>',
         'reply'     => '<path d="M4 5h16v11H10l-4 3.5V16H4z"/><path' . $a . ' d="M8 10.5l2 2 4-4"/>',
     ];
     if (!isset($art[$name])) {

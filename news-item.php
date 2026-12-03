@@ -3,6 +3,7 @@
 declare(strict_types=1);
 
 require_once __DIR__ . '/includes/bootstrap.php';
+require_once __DIR__ . '/includes/news_art.php';
 
 $slug    = isset($_GET['slug']) ? (string) $_GET['slug'] : '';
 $article = null;
@@ -88,16 +89,27 @@ $pageExtraHead = '<script type="application/ld+json">' . $articleJsonLd . '</scr
 
 require_once __DIR__ . '/includes/header.php';
 ?>
+<?php
+[$topicLabel, $topicArt] = news_topic((string) $article['slug'], (string) $article['title']);
+$topicPhoto = $hasImage ? null : (news_photos()[(string) $article['slug']] ?? null);
+?>
 <header class="page-header">
-    <div class="wrap">
-        <p class="meta">
-            <a href="/news">&larr; News</a>
-            <span aria-hidden="true"> &middot; </span>
-            <time datetime="<?= e((string) $article['published_at']) ?>"><?= e(format_date((string) $article['published_at'])) ?></time>
-        </p>
-        <h1><?= e((string) $article['title']) ?></h1>
-        <?php if (!empty($article['summary'])): ?>
-            <p><?= e((string) $article['summary']) ?></p>
+    <div class="wrap article-header<?= $topicPhoto === null && !$hasImage ? ' article-header--art' : '' ?>">
+        <div>
+            <p class="meta article-header__meta">
+                <a href="/news">&larr; News</a>
+                <span aria-hidden="true"> &middot; </span>
+                <span class="article-header__topic"><?= e($topicLabel) ?></span>
+                <span aria-hidden="true"> &middot; </span>
+                <time datetime="<?= e((string) $article['published_at']) ?>"><?= e(format_date((string) $article['published_at'])) ?></time>
+            </p>
+            <h1><?= e((string) $article['title']) ?></h1>
+            <?php if (!empty($article['summary'])): ?>
+                <p><?= e((string) $article['summary']) ?></p>
+            <?php endif; ?>
+        </div>
+        <?php if ($topicPhoto === null && !$hasImage): ?>
+            <?= line_art($topicArt, 'article-header__art') ?>
         <?php endif; ?>
     </div>
 </header>
@@ -107,6 +119,16 @@ require_once __DIR__ . '/includes/header.php';
         <div class="page-layout" style="padding-top:0">
 
             <div class="prose">
+
+                <?php if ($topicPhoto !== null): ?>
+                <figure class="article-photo">
+                    <picture>
+                        <source srcset="/images/<?= e($topicPhoto['file']) ?>.webp" type="image/webp">
+                        <img src="/images/<?= e($topicPhoto['file']) ?>.jpg" width="<?= (int) $topicPhoto['w'] ?>" height="<?= (int) $topicPhoto['h'] ?>" alt="<?= e($topicPhoto['alt']) ?>" decoding="async">
+                    </picture>
+                    <figcaption><?= e($topicPhoto['caption']) ?>. Photo: <a href="<?= e($topicPhoto['url']) ?>"<?= external_link_attrs($topicPhoto['url']) ?>><?= e($topicPhoto['author']) ?></a>, <a href="https://creativecommons.org/licenses/by-sa/2.0/"<?= external_link_attrs('https://creativecommons.org/licenses/by-sa/2.0/') ?>>CC BY-SA 2.0</a></figcaption>
+                </figure>
+                <?php endif; ?>
 
                 <?php if ($hasImage): ?>
                     <img class="page-hero-img"
@@ -156,13 +178,7 @@ require_once __DIR__ . '/includes/header.php';
                                 <img src="<?= e(image_asset((string) $row['image_filename'])) ?>" width="600" height="400" alt="" decoding="async" loading="lazy">
                             </div>
                             <?php else: ?>
-                            <div class="news-card-thumb news-card-thumb--datestamp" aria-hidden="true">
-                                <div class="news-datestamp">
-                                    <span class="news-datestamp__day"><?= $rowTs ? date('j', $rowTs) : '' ?></span>
-                                    <span class="news-datestamp__month"><?= $rowTs ? date('M', $rowTs) : '' ?></span>
-                                    <span class="news-datestamp__year"><?= $rowTs ? date('Y', $rowTs) : '' ?></span>
-                                </div>
-                            </div>
+                            <?= news_visual((string) $row['slug'], (string) $row['title']) ?>
                             <?php endif; ?>
                             <div class="news-card-body">
                                 <p class="meta"><time datetime="<?= e((string) $row['published_at']) ?>"><?= e(format_date((string) $row['published_at'])) ?></time></p>

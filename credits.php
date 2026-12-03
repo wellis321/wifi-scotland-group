@@ -76,10 +76,16 @@ require_once __DIR__ . '/includes/header.php';
         <p>If you replace these files, update this page so visitors and mirrors stay aligned with the licence you choose.</p>
 
         <h2>Photographs of Scottish places</h2>
-        <p>The photographs on <a href="/scotland-stories">Seven times Scotland got it right</a> are from <a href="https://www.geograph.org.uk/"<?= external_link_attrs('https://www.geograph.org.uk/') ?>>Geograph Britain and Ireland</a>, taken by the people named below. Each is licensed under <a href="https://creativecommons.org/licenses/by-sa/2.0/"<?= external_link_attrs('https://creativecommons.org/licenses/by-sa/2.0/') ?>>Creative Commons Attribution-ShareAlike 2.0</a>. We have resized and recompressed them, and lightly reduced their colour saturation on the page; our versions are shared under the same licence.</p>
+        <p>The photographs on <a href="/scotland-stories">Seven times Scotland got it right</a> and on some <a href="/news">news articles</a> are from <a href="https://www.geograph.org.uk/"<?= external_link_attrs('https://www.geograph.org.uk/') ?>>Geograph Britain and Ireland</a>, taken by the people named below. Each is licensed under <a href="https://creativecommons.org/licenses/by-sa/2.0/"<?= external_link_attrs('https://creativecommons.org/licenses/by-sa/2.0/') ?>>Creative Commons Attribution-ShareAlike 2.0</a>. We have resized and recompressed them, and lightly reduced their colour saturation on the page; our versions are shared under the same licence.</p>
         <?php
         require_once __DIR__ . '/includes/scotland_positive_stories.php';
         $geoPhotos = array_filter(load_scotland_positive_stories(), static fn($st) => !empty($st['photo']) && !empty($st['photo_url']));
+        require_once __DIR__ . '/includes/news_art.php';
+        foreach (news_photos() as $np) {
+            if (str_starts_with($np['file'], 'news/')) {
+                $geoPhotos[] = ['photo' => substr($np['file'], 5), 'photo_dir' => 'news', 'photo_url' => $np['url'], 'photo_caption' => $np['caption'], 'photo_author' => $np['author']];
+            }
+        }
         ?>
         <div class="table-scroll">
         <table class="credits-table">
@@ -93,7 +99,7 @@ require_once __DIR__ . '/includes/header.php';
             <tbody>
                 <?php foreach ($geoPhotos as $st): ?>
                 <tr>
-                    <td><code>stories/<?= e($st['photo']) ?>.jpg</code></td>
+                    <td><code><?= e($st['photo_dir'] ?? 'stories') ?>/<?= e($st['photo']) ?>.jpg</code></td>
                     <td><a href="<?= e($st['photo_url']) ?>"<?= external_link_attrs($st['photo_url']) ?>><?= e($st['photo_caption'] ?? '') ?></a></td>
                     <td><?= e($st['photo_author'] ?? '') ?></td>
                 </tr>

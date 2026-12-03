@@ -3,6 +3,7 @@
 declare(strict_types=1);
 
 require_once __DIR__ . '/includes/bootstrap.php';
+require_once __DIR__ . '/includes/news_art.php';
 
 $pageTitle       = 'News & updates';
 $pageDescription = 'Campaign notes, explainers, and pointers to official connectivity updates in Scotland.';
@@ -66,13 +67,7 @@ require_once __DIR__ . '/includes/header.php';
                         <img src="<?= e(image_asset((string) $featured['image_filename'])) ?>" width="1200" height="800" alt="" decoding="async" loading="eager">
                     </figure>
                     <?php else: ?>
-                    <div class="featured-article-img featured-article-img--datestamp" aria-hidden="true">
-                        <div class="news-datestamp">
-                            <span class="news-datestamp__day"><?= $featTs ? date('j', $featTs) : '' ?></span>
-                            <span class="news-datestamp__month"><?= $featTs ? date('M', $featTs) : '' ?></span>
-                            <span class="news-datestamp__year"><?= $featTs ? date('Y', $featTs) : '' ?></span>
-                        </div>
-                    </div>
+                    <?= news_visual((string) $featured['slug'], (string) $featured['title'], 'feature') ?>
                     <?php endif; ?>
                     <div class="featured-article-body">
                         <p class="meta"><time datetime="<?= e((string) $featured['published_at']) ?>"><?= e(format_date((string) $featured['published_at'])) ?></time></p>
@@ -98,13 +93,7 @@ require_once __DIR__ . '/includes/header.php';
                                 <img src="<?= e(image_asset((string) $row['image_filename'])) ?>" width="600" height="400" alt="" decoding="async" loading="lazy">
                             </div>
                             <?php else: ?>
-                            <div class="news-card-thumb news-card-thumb--datestamp" aria-hidden="true">
-                                <div class="news-datestamp">
-                                    <span class="news-datestamp__day"><?= $ts ? date('j', $ts) : '' ?></span>
-                                    <span class="news-datestamp__month"><?= $ts ? date('M', $ts) : '' ?></span>
-                                    <span class="news-datestamp__year"><?= $ts ? date('Y', $ts) : '' ?></span>
-                                </div>
-                            </div>
+                            <?= news_visual((string) $row['slug'], (string) $row['title']) ?>
                             <?php endif; ?>
                             <div class="news-card-body">
                                 <p class="meta"><time datetime="<?= e((string) $row['published_at']) ?>"><?= e(format_date((string) $row['published_at'])) ?></time></p>
