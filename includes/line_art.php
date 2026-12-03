@@ -42,6 +42,9 @@ function line_art(string $name, string $class = ''): string
         'scales'    => '<path d="M12 3.5v16.5M7.5 20.5h9M5 6.5h14"/><path d="M5 6.5l-2.5 6h5zM19 6.5l-2.5 6h5z"/><path' . $a . ' d="M2.5 12.5a2.5 2.5 0 0 0 5 0M16.5 12.5a2.5 2.5 0 0 0 5 0"/>',
         'plan'      => '<path d="M6 3h8.5L19 7.5V21H6z"/><path d="M14.5 3v4.5H19"/><path d="M9 11.5h7M9 14.5h7M9 17.5h4"/><path' . $a . ' d="M16 17.5l3 3M19 17.5l-3 3"/>',
         'megaphone' => '<path d="M3.5 10v4h3l8 4.5V5.5l-8 4.5z"/><path d="M6.5 14l1.5 5.5h2.5L9.5 15"/><path' . $a . ' d="M18 9.5a3.5 3.5 0 0 1 0 5M20.5 7a7 7 0 0 1 0 10"/>',
+        // Help schemes
+        'sim'       => '<path d="M7 3h7l4 4v14H7z"/><path' . $a . ' d="M10 12h5v5.5h-5zM12.5 12v5.5M10 14.7h5"/>',
+        'laptop'    => '<rect x="4.5" y="4.5" width="15" height="10.5" rx="1"/><path d="M2.5 18.5h19l-1.5-3.5H4z"/><path' . $a . ' d="M9.5 9.5l2 2 3.5-3.5"/>',
         'reply'     => '<path d="M4 5h16v11H10l-4 3.5V16H4z"/><path' . $a . ' d="M8 10.5l2 2 4-4"/>',
     ];
     if (!isset($art[$name])) {

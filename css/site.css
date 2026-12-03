@@ -5275,3 +5275,34 @@ h2.step-heading { display: flex; align-items: center; gap: 0.85rem; }
 .article-photo img { display: block; width: 100%; height: auto; max-height: 30rem; object-fit: cover; }
 .article-photo figcaption { margin-top: 0.45rem; font-size: 0.85rem; color: var(--muted); }
 .article-photo figcaption a { color: inherit; }
+
+
+/* ─── Help page scheme cards: a drawing for each scheme, status as text ─── */
+.scheme-card { display: grid; gap: 1.25rem 2.25rem; align-items: start; }
+@media (min-width: 760px) {
+    .scheme-card { grid-template-columns: 8.5rem minmax(0, 1fr); }
+}
+.scheme-visual {
+    display: grid;
+    place-items: center;
+    aspect-ratio: 1;
+    background: color-mix(in srgb, var(--accent) 12%, var(--cream));
+}
+.scheme-card--check .scheme-visual { background: var(--paper); border: 1px solid var(--line); }
+.scheme-card--ended .scheme-visual { background: color-mix(in srgb, var(--ink) 7%, var(--paper)); }
+.scheme-card--ended .scheme-visual .line-art { color: var(--muted); }
+.scheme-card--ended .scheme-visual .line-art .la-accent { stroke: var(--muted); }
+.scheme-visual__art { width: 58%; height: 58%; }
+@media (max-width: 759px) {
+    .scheme-visual { aspect-ratio: auto; width: 5.5rem; height: 5.5rem; }
+}
+.scheme-body { min-width: 0; }
+.scheme-meta {
+    margin: 0 0 0.6rem;
+    font-size: 0.9rem;
+    color: var(--muted);
+}
+.scheme-status { font-weight: 700; }
+.scheme-status--active { color: var(--accent-dark); }
+.scheme-status--ended  { color: var(--signal-dark); }
+.scheme-status--check  { color: var(--ink); }

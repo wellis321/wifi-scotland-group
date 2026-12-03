@@ -124,7 +124,7 @@ require_once __DIR__ . '/includes/header.php';
                 <?php foreach ($schemes as $s): ?>
                     <?php
                     $statusLabel = match($s['status']) {
-                        'active' => 'Currently active',
+                        'active' => 'Open now',
                         'check'  => 'Check current status',
                         'ended'  => 'Closed to new applications',
                         default  => '',
@@ -141,16 +141,27 @@ require_once __DIR__ . '/includes/header.php';
                         $updatedFormatted = $ts !== false ? date('F Y', $ts) : $s['updated'];
                     }
                     ?>
-                    <article class="scheme-card" id="<?= e($s['slug']) ?>">
-                        <div class="scheme-card-header">
-                            <div class="scheme-badges">
-                                <span class="<?= e($statusClass) ?>"><?= e($statusLabel) ?></span>
-                                <span class="pill pill--forming"><?= e($scopeLabel) ?></span>
-                            </div>
-                            <?php if ($updatedFormatted): ?>
-                                <p class="meta">Verified <?= e($updatedFormatted) ?></p>
-                            <?php endif; ?>
-                        </div>
+                    <?php
+                    $schemeArt = match (true) {
+                        str_contains($s['slug'], 'tariff')    => 'tariff',
+                        str_contains($s['slug'], 'databank')  => 'sim',
+                        str_contains($s['slug'], 'voucher')   => 'voucher',
+                        $s['slug'] === 'r100'                 => 'fibre',
+                        str_contains($s['slug'], 'connecting'),
+                        str_contains($s['slug'], 'computer')  => 'laptop',
+                        str_contains($s['slug'], 'talktalk')  => 'job',
+                        default                               => 'qualify',
+                    };
+                    $statusKey = in_array($s['status'], ['active', 'check', 'ended'], true) ? $s['status'] : 'check';
+                    ?>
+                    <article class="scheme-card scheme-card--<?= e($statusKey) ?>" id="<?= e($s['slug']) ?>">
+                        <div class="scheme-visual" aria-hidden="true"><?= line_art($schemeArt, 'scheme-visual__art') ?></div>
+                        <div class="scheme-body">
+                        <p class="scheme-meta">
+                            <span class="scheme-status scheme-status--<?= e($statusKey) ?>"><?= e($statusLabel) ?></span>
+                            <span aria-hidden="true">&middot;</span> <?= e($scopeLabel) ?>
+                            <?php if ($updatedFormatted): ?><span aria-hidden="true">&middot;</span> Checked <?= e($updatedFormatted) ?><?php endif; ?>
+                        </p>
 
                         <h2 class="scheme-name"><?= e($s['name']) ?></h2>
                         <p class="scheme-summary"><?= e($s['summary']) ?></p>
@@ -198,6 +209,7 @@ require_once __DIR__ . '/includes/header.php';
                             require __DIR__ . '/includes/share.php';
                             ?>
                         </div>
+                        </div><!-- /scheme-body -->
                     </article>
                 <?php endforeach; ?>
             </div>
