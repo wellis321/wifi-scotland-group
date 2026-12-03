@@ -4632,60 +4632,6 @@ html.js .fade-up.is-visible {
 .prose .press-note h2 { margin-top: 0; }
 
 
-/* ─── Help page: "which sounds like you?" chooser ───────────────────────── */
-.help-chooser { margin: 0 0 2.5rem; }
-.help-chooser__title {
-    margin: 0 0 0.9rem;
-    font-family: var(--font-display);
-    font-size: clamp(1.6rem, 2.6vw, 2rem);
-    font-weight: 800;
-}
-.help-chooser__list {
-    list-style: none;
-    margin: 0;
-    padding: 0;
-    display: grid;
-    gap: 0.6rem;
-}
-@media (min-width: 720px) {
-    .help-chooser__list { grid-template-columns: 1fr 1fr; }
-}
-.help-chooser__list a {
-    display: block;
-    height: 100%;
-    padding: 0.9rem 2.6rem 0.9rem 1rem;
-    background: var(--cream);
-    border: 2px solid var(--ink);
-    border-radius: var(--btn-radius);
-    color: var(--ink);
-    text-decoration: none;
-    position: relative;
-}
-.help-chooser__list a::after {
-    content: "\2193";
-    position: absolute;
-    right: 1rem;
-    top: 50%;
-    transform: translateY(-50%);
-    font-weight: 800;
-    font-size: 1.2rem;
-}
-.help-chooser__list a:hover,
-.help-chooser__list a:focus-visible {
-    background: var(--ink);
-    color: var(--cream);
-}
-.help-chooser__list strong {
-    display: block;
-    font-family: var(--font-display);
-    font-size: 1.2rem;
-    line-height: 1.2;
-}
-.help-chooser__list span {
-    display: block;
-    margin-top: 0.2rem;
-    font-size: 0.95rem;
-}
 .scheme-card, .info-card[id] { scroll-margin-top: 6rem; }
 
 /* ─── Text notes that replace the stock photos beside forms ─────────────── */
@@ -4816,17 +4762,6 @@ html.js .fade-up.is-visible {
 
 .councils-map { max-width: 30rem; margin: 0 auto 2.5rem; }
 
-
-/* ─── Help chooser: line drawings ───────────────────────────────────────── */
-.help-chooser__list a { padding-left: 4rem; }
-.help-chooser__icon {
-    position: absolute;
-    left: 1rem;
-    top: 0.95rem;
-    color: var(--signal-dark);
-}
-.help-chooser__list a:hover .help-chooser__icon,
-.help-chooser__list a:focus-visible .help-chooser__icon { color: var(--cream); }
 
 /* ─── Graphic: the plan's 12 actions ────────────────────────────────────── */
 .plan-graphic {
@@ -5021,3 +4956,98 @@ html.js .fade-up.is-visible {
     text-underline-offset: 0.25em;
 }
 .atlas__link a:hover { color: var(--signal-dark); }
+
+
+/* ─── Help page chooser: one decision list, every row built the same way ── */
+.help-chooser { margin: 0 0 3.5rem; }
+.help-chooser__eyebrow {
+    margin: 0 0 0.4rem;
+    font-size: 0.85rem;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--signal-dark);
+}
+.help-chooser__title {
+    margin: 0 0 1.5rem;
+    font-family: var(--font-display);
+    font-size: clamp(2rem, 4vw, 2.75rem);
+    font-weight: 800;
+    line-height: 1;
+    letter-spacing: -0.01em;
+}
+.help-chooser__list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    border-top: 6px solid var(--ink);
+}
+.help-chooser__list li { margin: 0; border-bottom: 1px solid var(--ink); }
+.help-chooser__list a {
+    display: grid;
+    grid-template-columns: 3.25rem minmax(0, 1fr) 2.75rem;
+    column-gap: clamp(1rem, 2.5vw, 1.75rem);
+    align-items: center;
+    padding: 1.35rem clamp(0.5rem, 1.5vw, 1rem);
+    color: var(--ink);
+    text-decoration: none;
+    transition: background-color 0.15s ease-out, color 0.15s ease-out;
+}
+.help-chooser__icon {
+    width: 3.25rem;
+    height: 3.25rem;
+    color: var(--ink);
+}
+.help-chooser__text { display: block; }
+.help-chooser__list strong {
+    display: block;
+    font-family: var(--font-display);
+    font-size: clamp(1.4rem, 2.6vw, 1.75rem);
+    font-weight: 800;
+    line-height: 1.1;
+    letter-spacing: -0.005em;
+}
+.help-chooser__sub {
+    display: block;
+    margin-top: 0.35rem;
+    font-size: 1.05rem;
+    line-height: 1.4;
+    color: var(--muted);
+}
+.help-chooser__go {
+    display: grid;
+    place-items: center;
+    width: 2.75rem;
+    height: 2.75rem;
+    border: 2px solid var(--ink);
+    border-radius: 50%;
+    font-size: 1.15rem;
+    font-weight: 800;
+    line-height: 1;
+    transition: transform 0.15s ease-out, background-color 0.15s ease-out, color 0.15s ease-out, border-color 0.15s ease-out;
+}
+.help-chooser__list a:hover,
+.help-chooser__list a:focus-visible {
+    background: var(--ink);
+    color: var(--cream);
+}
+.help-chooser__list a:hover .help-chooser__icon,
+.help-chooser__list a:focus-visible .help-chooser__icon { color: var(--cream); }
+.help-chooser__list a:hover .help-chooser__sub,
+.help-chooser__list a:focus-visible .help-chooser__sub { color: color-mix(in srgb, var(--cream) 80%, var(--ink)); }
+.help-chooser__list a:hover .help-chooser__go,
+.help-chooser__list a:focus-visible .help-chooser__go {
+    background: var(--signal);
+    border-color: var(--signal);
+    color: var(--ink);
+    transform: translateY(3px);
+}
+@media (max-width: 480px) {
+    .help-chooser__list a { grid-template-columns: 2.5rem minmax(0, 1fr) 2.25rem; padding: 1.1rem 0.25rem; }
+    .help-chooser__icon { width: 2.5rem; height: 2.5rem; }
+    .help-chooser__go { width: 2.25rem; height: 2.25rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+    .help-chooser__list a, .help-chooser__go { transition: none; }
+    .help-chooser__list a:hover .help-chooser__go { transform: none; }
+}
