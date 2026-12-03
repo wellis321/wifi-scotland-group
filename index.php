@@ -114,6 +114,30 @@ require_once __DIR__ . '/includes/header.php';
     </div>
 </section>
 
+<?php
+require_once __DIR__ . '/includes/scotland_map.php';
+$mapStats = council_coverage_stats();
+unset($mapStats['_meta']);
+uasort($mapStats, static fn($a, $b) => $a['gigabit_pct'] <=> $b['gigabit_pct']);
+$mapWorst = array_slice($mapStats, 0, 5, true);
+?>
+<section class="map-section" aria-labelledby="map-heading">
+    <div class="wrap map-section__grid">
+        <div>
+            <h2 id="map-heading">Where you live decides how connected you are.</h2>
+            <p class="map-section__lede">The darker the area, the more homes and businesses there cannot get gigabit broadband. Choose your council area to see its figures, and whether your council has a plan.</p>
+            <ol class="map-section__list" aria-label="The five council areas where most premises cannot get gigabit broadband">
+                <?php foreach ($mapWorst as $dataName => $row):
+                    $display = $dataName === 'Eilean Siar' ? 'Na h-Eileanan Siar' : $dataName; ?>
+                <li><a href="/council/<?= e(council_slug($display)) ?>"><?= e($display) ?></a><span><?= number_format(100 - (float) $row['gigabit_pct'], 0) ?>%</span></li>
+                <?php endforeach; ?>
+            </ol>
+            <p class="map-section__source">Share of premises that cannot get gigabit-capable broadband. Source: Ofcom, Connected Nations 2026, data for July 2026. <a href="/councils">See all 32 areas as a table</a>.</p>
+        </div>
+        <?php render_scotland_map('home-map'); ?>
+    </div>
+</section>
+
 <section class="arguments-section" aria-labelledby="arguments-heading">
     <div class="wrap">
         <h2 id="arguments-heading">Our case for change</h2>

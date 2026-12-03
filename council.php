@@ -115,17 +115,20 @@ require_once __DIR__ . '/includes/header.php';
             <h2>Broadband in <?= e($name) ?></h2>
             <p>Share of homes and businesses in <?= e($name) ?> that can get each kind of fixed broadband connection.</p>
             <dl class="record-list council-coverage">
-                <div class="record-row">
+                <div class="record-row meter-row">
                     <dt>Gigabit-capable broadband (the fastest)</dt>
                     <dd><?= e(number_format((float) $coverage['gigabit_pct'], 1)) ?>%</dd>
+                    <span class="meter" aria-hidden="true"><span class="meter__fill" style="width:<?= e(number_format(max(0, min(100, (float) $coverage['gigabit_pct'])), 1, '.', '')) ?>%"></span></span>
                 </div>
-                <div class="record-row">
+                <div class="record-row meter-row">
                     <dt>Full fibre</dt>
                     <dd><?= e(number_format((float) $coverage['full_fibre_pct'], 1)) ?>%</dd>
+                    <span class="meter" aria-hidden="true"><span class="meter__fill" style="width:<?= e(number_format(max(0, min(100, (float) $coverage['full_fibre_pct'])), 1, '.', '')) ?>%"></span></span>
                 </div>
-                <div class="record-row">
+                <div class="record-row meter-row">
                     <dt>Superfast broadband (30 Mbps or more)</dt>
                     <dd><?= e(number_format((float) $coverage['superfast_pct'], 1)) ?>%</dd>
+                    <span class="meter" aria-hidden="true"><span class="meter__fill" style="width:<?= e(number_format(max(0, min(100, (float) $coverage['superfast_pct'])), 1, '.', '')) ?>%"></span></span>
                 </div>
                 <div class="record-row">
                     <dt>Can't get a decent connection (10 Mbps) from any fixed or wireless network</dt>

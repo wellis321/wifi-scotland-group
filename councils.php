@@ -31,6 +31,11 @@ require_once __DIR__ . '/includes/header.php';
 
 <div class="section">
     <div class="wrap">
+        <div class="councils-map">
+            <?php require_once __DIR__ . '/includes/scotland_map.php'; render_scotland_map('councils-map'); ?>
+            <p class="meta">The darker the area, the more homes and businesses there cannot get gigabit broadband. Choose an area on the map, or find it in the table.</p>
+        </div>
+
         <table class="council-table">
             <caption class="visually-hidden">Scotland's 32 councils: plan status and gigabit broadband coverage</caption>
             <thead>
