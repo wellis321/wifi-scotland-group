@@ -4836,3 +4836,138 @@ html.js .fade-up.is-visible {
 }
 
 .councils-map { max-width: 30rem; margin: 0 auto 2.5rem; }
+
+
+/* ─── Help chooser: line drawings ───────────────────────────────────────── */
+.help-chooser__list a { padding-left: 4rem; }
+.help-chooser__icon {
+    position: absolute;
+    left: 1rem;
+    top: 0.95rem;
+    color: var(--signal-dark);
+}
+.help-chooser__list a:hover .help-chooser__icon,
+.help-chooser__list a:focus-visible .help-chooser__icon { color: var(--cream); }
+
+/* ─── Graphic: the plan's 12 actions ────────────────────────────────────── */
+.plan-graphic {
+    margin: 2.5rem 0;
+    padding: 1.25rem 0 1rem;
+    border-top: 6px solid var(--ink);
+    border-bottom: 1px solid var(--line);
+}
+.prose .plan-graphic > * { margin-left: 0; margin-right: 0; max-width: none; }
+.plan-graphic__title {
+    font-family: var(--font-display);
+    font-size: clamp(1.5rem, 2.6vw, 1.9rem);
+    font-weight: 800;
+    line-height: 1.1;
+    margin-bottom: 1rem;
+    color: var(--ink);
+}
+.prose .plan-graphic__actions,
+.plan-graphic__actions {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(9.5rem, 1fr));
+    gap: 0.5rem;
+    color: inherit;
+}
+.prose .plan-graphic__action,
+.plan-graphic__action {
+    margin: 0;
+    padding: 0.6rem 0.7rem 0.7rem;
+    min-height: 5.6rem;
+    border: 2px solid var(--ink);
+    display: flex;
+    flex-direction: column;
+    gap: 0.2rem;
+}
+.plan-graphic__action--gov { background: var(--ink); color: var(--cream); }
+.plan-graphic__action--dia { background: var(--cream); color: var(--ink); }
+.plan-graphic__num { font-family: var(--font-display); font-size: 1.5rem; font-weight: 800; line-height: 1; }
+.plan-graphic__label { font-size: 0.9rem; line-height: 1.25; }
+.prose .plan-graphic__key,
+.plan-graphic__key {
+    list-style: none; margin: 0.75rem 0 1.5rem; padding: 0;
+    display: flex; flex-wrap: wrap; gap: 0.3rem 1.25rem; font-size: 0.9rem; color: var(--ink);
+}
+.plan-graphic__key li { display: flex; align-items: center; gap: 0.4rem; margin: 0; }
+.plan-graphic__chip { width: 1rem; height: 1rem; border: 2px solid var(--ink); display: inline-block; }
+.plan-graphic__chip--gov { background: var(--ink); }
+.plan-graphic__chip--dia { background: var(--cream); }
+.prose .plan-graphic__sub { margin: 0 0 0.25rem; font-weight: 700; }
+.plan-graphic__tallies { margin: 0; }
+.plan-graphic__tally {
+    display: grid; grid-template-columns: 1fr; gap: 0.3rem;
+    padding: 0.7rem 0; border-top: 1px solid var(--line);
+}
+.plan-graphic__tally dt { margin: 0; font-size: 1.05rem; }
+.plan-graphic__tally dd { margin: 0; display: flex; align-items: center; gap: 0.9rem; }
+.plan-graphic__count {
+    font-family: var(--font-display); font-size: 2.6rem; font-weight: 800; line-height: 1;
+    color: var(--signal-dark); min-width: 1.4ch;
+}
+.plan-graphic__boxes { display: grid; grid-template-columns: repeat(12, 1fr); gap: 4px; flex: 1; max-width: 22rem; }
+.plan-graphic__boxes i { display: block; aspect-ratio: 1; border: 2px dashed color-mix(in srgb, var(--ink) 45%, transparent); }
+.plan-graphic__boxes i.is-on { background: var(--ink); border-style: solid; border-color: var(--ink); }
+.prose .plan-graphic__source { margin: 0.75rem 0 0; font-size: 0.85rem; color: var(--muted); }
+@media (prefers-reduced-motion: no-preference) {
+    .plan-graphic__action { animation: plan-pop 0.5s cubic-bezier(0.22, 1, 0.36, 1) both; }
+    .plan-graphic__action:nth-child(n+2)  { animation-delay: 0.05s; }
+    .plan-graphic__action:nth-child(n+4)  { animation-delay: 0.1s; }
+    .plan-graphic__action:nth-child(n+6)  { animation-delay: 0.15s; }
+    .plan-graphic__action:nth-child(n+8)  { animation-delay: 0.2s; }
+    .plan-graphic__action:nth-child(n+10) { animation-delay: 0.25s; }
+    @keyframes plan-pop { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+}
+
+/* ─── Graphic: timeline on the accountability tracker ───────────────────── */
+.timeline-graphic { margin: 1.5rem 0 2.5rem; }
+.prose .timeline-graphic > * { margin-left: 0; margin-right: 0; max-width: none; }
+.timeline-graphic__title {
+    font-family: var(--font-display);
+    font-size: clamp(1.4rem, 2.4vw, 1.75rem);
+    font-weight: 800;
+    margin-bottom: 1rem;
+    color: var(--ink);
+}
+.prose .timeline-graphic__list,
+.timeline-graphic__list {
+    list-style: none; margin: 0; padding: 0; color: inherit;
+    display: grid; gap: 0;
+}
+.prose .timeline-graphic__item,
+.timeline-graphic__item {
+    position: relative; margin: 0;
+    padding: 0 0 1.1rem 1.9rem;
+    border-left: 2px solid var(--ink);
+}
+.timeline-graphic__item::before {
+    content: ""; position: absolute; left: -8px; top: 0.2rem;
+    width: 14px; height: 14px; border-radius: 50%;
+    background: var(--ink); border: 2px solid var(--ink); box-sizing: border-box;
+}
+.timeline-graphic__item--missed::before { background: var(--signal-dark); border-color: var(--signal-dark); }
+.timeline-graphic__item--now::before    { background: var(--accent-dark); border-color: var(--accent-dark); box-shadow: 0 0 0 4px color-mix(in srgb, var(--accent) 25%, transparent); }
+.timeline-graphic__item--future         { border-left-style: dashed; }
+.timeline-graphic__item--future::before { background: var(--paper); }
+.timeline-graphic__item:last-child { padding-bottom: 0; border-left-color: transparent; }
+.timeline-graphic__when { display: block; font-family: var(--font-display); font-size: 1.15rem; font-weight: 800; line-height: 1.2; }
+.timeline-graphic__what { display: block; font-size: 0.95rem; line-height: 1.35; }
+.timeline-graphic__item--missed .timeline-graphic__when { color: var(--signal-dark); }
+
+@media (min-width: 900px) {
+    .timeline-graphic__list { grid-template-columns: repeat(7, 1fr); }
+    .prose .timeline-graphic__item,
+    .timeline-graphic__item {
+        padding: 1.4rem 0.75rem 0 0;
+        border-left: 0;
+        border-top: 2px solid var(--ink);
+    }
+    .timeline-graphic__item--future { border-top-style: dashed; }
+    .timeline-graphic__item:last-child { border-top-color: var(--ink); }
+    .timeline-graphic__item::before { left: 0; top: -8px; }
+}

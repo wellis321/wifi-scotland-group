@@ -117,7 +117,21 @@ require_once __DIR__ . '/includes/header.php';
                          loading="lazy">
                 <?php endif; ?>
 
-                <?= $article['body'] /* trusted HTML — admin-authored only */ ?>
+                <?php
+                // Graphics that belong inside a particular article: slug => [heading to sit before, include].
+                $articleGraphics = [
+                    'digital-inclusion-delivery-plan-published' => ['<h2>What the plan does not say</h2>', 'plan-actions.php'],
+                ];
+                $articleBody = (string) $article['body']; /* trusted HTML — admin-authored only */
+                $graphic = $articleGraphics[(string) $article['slug']] ?? null;
+                if ($graphic !== null && str_contains($articleBody, $graphic[0])) {
+                    ob_start();
+                    require __DIR__ . '/includes/graphics/' . $graphic[1];
+                    $pos = strpos($articleBody, $graphic[0]);
+                    $articleBody = substr($articleBody, 0, $pos) . ob_get_clean() . substr($articleBody, $pos);
+                }
+                echo $articleBody;
+                ?>
 
                 <?php
                 $shareUrl     = page_url('news-item?slug=' . rawurlencode((string) $article['slug']));
