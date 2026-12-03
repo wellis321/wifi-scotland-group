@@ -328,6 +328,16 @@ function seo_truncate(string $text, int $maxLength): string
     if (mb_strlen($text) <= $maxLength) {
         return $text;
     }
+    // Prefer to stop at the end of a sentence, so search snippets read as complete
+    // thoughts instead of trailing off in "…".
+    $window = mb_substr($text, 0, $maxLength);
+    if (preg_match_all('/[.!?](?=\s)/u', $window . ' ', $m, PREG_OFFSET_CAPTURE)) {
+        $last = end($m[0]);
+        $cut  = mb_strlen(substr($window, 0, $last[1])) + 1;
+        if ($cut >= (int) ($maxLength * 0.55)) {
+            return mb_substr($text, 0, $cut);
+        }
+    }
     $truncated = mb_substr($text, 0, $maxLength - 1);
     $lastSpace = mb_strrpos($truncated, ' ');
     if ($lastSpace !== false) {

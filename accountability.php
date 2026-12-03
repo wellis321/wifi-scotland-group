@@ -181,7 +181,7 @@ require_once __DIR__ . '/includes/header.php';
                     <?php if (!empty($c['note'])): ?>
                         <p class="council-entry__note"><?= e($c['note']) ?></p>
                         <?php if (!empty($c['url'])): ?>
-                            <a class="btn btn-ghost btn-sm" href="<?= e($c['url']) ?>"<?= external_link_attrs($c['url']) ?>>View source &rarr;</a>
+                            <a class="btn btn-ghost btn-sm" href="<?= e($c['url']) ?>"<?= external_link_attrs($c['url']) ?>><span class="visually-hidden"><?= e($c['name']) ?>: </span>View source &rarr;</a>
                         <?php endif; ?>
                     <?php endif; ?>
                 </div>

@@ -30,6 +30,7 @@ require_once __DIR__ . '/includes/header.php';
 
         <p>National campaigns only land if they are rooted in real places. A local group gives your area a voice: it maps the gaps, raises questions at council meetings, and gives your neighbours somewhere to go when they need help understanding their options.</p>
 
+        <h2 class="visually-hidden">Six steps to start a group</h2>
         <ol class="start-group-steps">
             <li class="start-group-step">
                 <div>

@@ -36,6 +36,7 @@ require_once __DIR__ . '/includes/header.php';
                 These entries are curated third-party sources with links to the original publishers—not campaign news posts from this site.
                 For editorials and updates published here, see <a href="/news">News</a>.
             </p>
+            <h2 class="visually-hidden">Stories</h2>
             <div class="card-grid cols-2 scotland-story-grid">
                 <?php foreach ($stories as $story): ?>
                     <article class="card scotland-story-card">

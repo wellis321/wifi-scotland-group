@@ -20,11 +20,8 @@ if (db_available()) {
     }
 }
 
-$pageOgImage    = image_asset('hero-laptop-home.jpg');
-$pageOgImageAlt = 'Person using a laptop in a home workspace—illustrating everyday reliance on connectivity.';
 
 /* Preload the hero image so it's the LCP candidate the browser fetches immediately */
-$pageExtraHead = '<link rel="preload" href="/images/hero-laptop-home-small.jpg" as="image">';
 
 require_once __DIR__ . '/includes/councils_data.php';
 $councilCounts = array_count_values(array_column(load_councils(), 'status')) + ['strategy' => 0, 'plan' => 0, 'none' => 0];

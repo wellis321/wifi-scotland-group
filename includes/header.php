@@ -11,7 +11,12 @@ declare(strict_types=1);
 $pageTitle       = $pageTitle       ?? SITE_BRAND;
 $pageDescription = $pageDescription ?? 'Web Infrastructure Rights for Everyone in Scotland — campaigning for affordable, reliable connectivity as essential public infrastructure.';
 $currentNav      = $currentNav      ?? '';
-$pageOgImage     = $pageOgImage     ?? null;
+// Pages without their own image share the branded card, so links posted to social
+// media or messaging apps always show a preview.
+if (($pageOgImage ?? null) === null) {
+    $pageOgImage    = '/images/share-card.png';
+    $pageOgImageAlt = 'WIRES: Internet access is essential infrastructure. Treat it like it.';
+}
 $pageOgImageAlt  = $pageOgImageAlt  ?? '';
 $pageOgType      = $pageOgType      ?? 'website';
 $pageRobots      = $pageRobots      ?? null;

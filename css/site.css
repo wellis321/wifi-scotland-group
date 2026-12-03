@@ -1214,9 +1214,24 @@ a:hover {
     width: 100%;
     padding: 0.65rem 0.75rem;
     border-radius: 10px;
-    border: 1px solid var(--line);
+    border: 1px solid #7b848e; /* 3:1+ against the page, so the field edge is visible */
     font: inherit;
     background: var(--cream);
+}
+
+.form-row input:focus-visible,
+.form-row textarea:focus-visible,
+.form-row select:focus-visible,
+.letter-form__input:focus-visible {
+    outline: 3px solid var(--accent-dark);
+    outline-offset: 2px;
+    border-color: var(--accent-dark);
+}
+
+.checkbox input {
+    min-width: 1.4rem;
+    min-height: 1.4rem;
+    margin-top: 0.15rem;
 }
 
 .form-row textarea {
@@ -4482,4 +4497,25 @@ html.js .fade-up.is-visible {
         color: var(--muted);
         font-size: 0.85rem;
     }
+}
+
+
+/* ─── News list on phones: a slim date strip, not a 260px date panel ─────── */
+@media (max-width: 700px) {
+    .news-card-thumb--datestamp,
+    .featured-article-img--datestamp {
+        display: none;
+    }
+    .news-card-body,
+    .featured-article-body {
+        padding: 1.25rem 1.1rem;
+    }
+}
+
+/* The whole news card is the link target, not only its title */
+.news-card { position: relative; }
+.news-card-body h3 a::after {
+    content: "";
+    position: absolute;
+    inset: 0;
 }
