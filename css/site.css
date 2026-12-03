@@ -24,6 +24,7 @@
     --btn-radius: 8px;
     --shadow: 0 18px 50px rgba(12, 17, 23, 0.12);
     --max: 1100px;
+    --measure: 42rem; /* one text-column width for every heading, paragraph and list, so their left edges line up */
     --font-body: "Source Sans 3", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
     --font-display: "Barlow Condensed", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
 }
@@ -991,7 +992,7 @@ a:hover {
 .prose blockquote,
 .prose .info-card,
 .prose .what-we-provide {
-    max-width: min(80ch, 100%);
+    max-width: min(var(--measure), 100%);
     margin-inline: auto;
 }
 
@@ -1001,7 +1002,7 @@ a:hover {
 }
 
 .prose .page-lede figcaption {
-    max-width: min(80ch, 100%);
+    max-width: min(var(--measure), 100%);
     margin-inline: auto;
 }
 
@@ -1084,7 +1085,7 @@ a:hover {
 }
 
 .prose .callout {
-    max-width: min(80ch, 100%);
+    max-width: min(var(--measure), 100%);
     margin-inline: auto;
 }
 
@@ -5133,12 +5134,12 @@ html.js .fade-up.is-visible {
 .line-art { display: block; color: var(--ink); overflow: visible; }
 .line-art .la-accent { stroke: var(--signal-dark); }
 @media (prefers-reduced-motion: no-preference) {
-    .js .line-art [pathLength] { stroke-dasharray: 1; stroke-dashoffset: 1; }
-    .js .line-art.is-drawn [pathLength] {
-        stroke-dashoffset: 0;
-        transition: stroke-dashoffset 1.1s cubic-bezier(0.65, 0, 0.35, 1);
+    .js .line-art .la { stroke-dasharray: 1; stroke-dashoffset: 1; }
+    .js .line-art.is-drawn .la {
+        animation: line-art-draw 1.1s cubic-bezier(0.65, 0, 0.35, 1) forwards;
     }
-    .js .line-art.is-drawn .la-accent { transition-delay: 0.45s; }
+    .js .line-art.is-drawn .la.la-accent { animation-delay: 0.45s; }
+    @keyframes line-art-draw { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }
 }
 
 /* Why it matters: everyday things that assume you're online */
@@ -5183,3 +5184,21 @@ html.js .fade-up.is-visible {
 .prose h2.step-heading,
 h2.step-heading { display: flex; align-items: center; gap: 0.85rem; }
 .step-heading__art { width: 2.4rem; height: 2.4rem; flex: none; }
+
+
+/* Everyday things online: two rows of three */
+.prose .online-life__list,
+.online-life__list { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+@media (max-width: 560px) {
+    .prose .online-life__list,
+    .online-life__list { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+/* Start a group: the opening line sits on the same text column */
+.prose .page-lede-text { max-width: min(var(--measure), 100%); margin: 0 auto 2rem; }
+
+
+/* 404: an unplugged cable */
+.notfound-header { display: grid; gap: 1.5rem 3rem; align-items: center; }
+@media (min-width: 760px) { .notfound-header { grid-template-columns: minmax(0, 1fr) 17rem; } }
+.notfound-art { width: 100%; max-width: 17rem; height: auto; }

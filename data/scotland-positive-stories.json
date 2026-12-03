@@ -115,7 +115,14 @@
     "primary_url": "https://www.gov.scot/news/more-than-60-000-households-helped-online",
     "secondary_label": "Phase 2 evaluation",
     "secondary_url": "https://www.gov.scot/publications/connecting-scotland-phase-2-evaluation/",
-    "caveat": "The figures are the Government's own."
+    "caveat": "The figures are the Government's own.",
+    "photo": "royal-mile",
+    "photo_alt": "Shoppers and visitors on the Royal Mile in Edinburgh, under banners of the saltire and the lion rampant",
+    "photo_caption": "The Royal Mile, Edinburgh",
+    "photo_author": "Lauren",
+    "photo_url": "https://www.geograph.org.uk/photo/7046883",
+    "photo_w": 416,
+    "photo_h": 312
   },
   {
     "place": "R100",

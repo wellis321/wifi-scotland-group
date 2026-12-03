@@ -14,9 +14,19 @@ $currentNav      = '';
 require_once __DIR__ . '/includes/header.php';
 ?>
 <header class="page-header">
-    <div class="wrap">
-        <h1>That page doesn't exist.</h1>
-        <p>The link might be out of date, or the page may have moved. Here's where to go instead.</p>
+    <div class="wrap notfound-header">
+        <div>
+            <h1>This page has come unplugged.</h1>
+            <p>The link might be out of date, or the page may have moved. Here's where to go instead.</p>
+        </div>
+        <svg class="line-art notfound-art" viewBox="0 0 240 100" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+            <path pathLength="1" class="la" d="M4 70 C 30 58, 46 88, 74 82 S 104 52, 122 50"/>
+            <rect pathLength="1" class="la" x="122" y="38" width="30" height="24" rx="4"/>
+            <path pathLength="1" class="la" d="M152 45 h12 M152 55 h12"/>
+            <rect pathLength="1" class="la" x="186" y="20" width="46" height="60" rx="6"/>
+            <path pathLength="1" class="la" d="M201 42 v10 M217 42 v10"/>
+            <path pathLength="1" class="la la-accent" d="M170 36 l4 -7 M171 50 h8 M170 64 l4 7"/>
+        </svg>
     </div>
 </header>
 

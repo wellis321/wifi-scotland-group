@@ -40,6 +40,10 @@ function line_art(string $name, string $class = ''): string
         return '';
     }
     // Every drawable element gets pathLength="1" for the draw-on effect.
-    $body = preg_replace('/<(path|rect|circle)\b/', '<$1 pathLength="1"', $art[$name]);
+    // Every stroke gets pathLength="1" and the class "la" (CSS matches the class:
+    // attribute selectors on SVG attributes are unreliable in Chrome).
+    $body = str_replace(' class="la-accent"', ' class="la la-accent"', $art[$name]);
+    $body = preg_replace('/<(path|rect|circle)\b(?![^>]*class=)/', '<$1 class="la"', $body);
+    $body = preg_replace('/<(path|rect|circle)\b/', '<$1 pathLength="1"', $body);
     return '<svg class="line-art ' . htmlspecialchars($class, ENT_QUOTES) . '" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">' . $body . '</svg>';
 }
